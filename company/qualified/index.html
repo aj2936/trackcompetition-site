@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qualified pricing: plans, free plan and price changes</title>
+<meta name="description" content="Qualified pricing as published on its own website, with free plan, pricing model, the date we last checked and every price change we have seen.">
+<link rel="canonical" href="https://aj2936.github.io/trackcompetition-site/company/qualified/">
+<meta property="og:title" content="Qualified pricing: plans, free plan and price changes"><meta property="og:description" content="Qualified pricing as published on its own website, with free plan, pricing model, the date we last checked and every price change we have seen.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aj2936.github.io/trackcompetition-site/company/qualified/">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="application/rss+xml" title="AI sales tool price and plan changes" href="../../changes/feed.xml">
+<style>
+:root { --navy:#14213D; --paper:#F7F6F2; --green:#1F6F5C; --ink:#1d2433; --muted:#4f586a; --line:#dedbd2; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--paper); color:var(--ink);
+       font:18px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+a { color:var(--green); }
+.wrap { max-width:1120px; margin:0 auto; padding:0 16px; }
+.top { background:var(--navy); color:#fff; }
+.top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:14px; padding-bottom:14px; flex-wrap:wrap; }
+.logo { color:#fff; text-decoration:none; font-weight:700; letter-spacing:-.02em; font-size:20px; }
+.logo b { color:#7fd1b3; }
+.top nav a { color:#fff; text-decoration:none; margin-left:18px; font-size:16px; }
+.top nav a:first-child { margin-left:0; }
+main { padding:36px 0 56px; }
+h1 { color:var(--navy); font-size:clamp(28px,4vw,40px); line-height:1.15; margin:0 0 12px; letter-spacing:-.01em; }
+h2 { color:var(--navy); font-size:24px; margin:36px 0 12px; }
+.lead { font-size:19px; max-width:760px; margin:0 0 16px; }
+.note { background:#fff; border:1px solid var(--line); border-left:5px solid var(--green); padding:12px 16px; margin:18px 0 24px; max-width:860px; }
+.filters { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 14px; }
+.filters label { font-size:15px; color:var(--muted); display:flex; flex-direction:column; gap:4px; }
+.filters select, .filters input { font:inherit; font-size:16px; padding:8px 10px; border:1px solid #c9c5b9; border-radius:4px; background:#fff; min-width:170px; }
+.count { color:var(--muted); font-size:15px; margin:0 0 8px; }
+.tablewrap { overflow-x:auto; background:#fff; border:1px solid var(--line); }
+table { border-collapse:collapse; width:100%; font-size:16px; }
+th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { background:#efede6; color:var(--navy); font-size:14px; text-transform:uppercase; letter-spacing:.04em; white-space:nowrap; }
+th button { all:unset; cursor:pointer; }
+th button::after { content:" ↕"; color:#9a9688; }
+th[aria-sort="ascending"] button::after { content:" ↑"; color:var(--navy); }
+th[aria-sort="descending"] button::after { content:" ↓"; color:var(--navy); }
+td.muted, .muted { color:var(--muted); }
+.pill { display:inline-block; font-size:13px; padding:1px 8px; border-radius:10px; background:#e7f1ec; color:var(--green); white-space:nowrap; }
+.pill.no { background:#eee; color:#555; }
+.feed article { background:#fff; border:1px solid var(--line); padding:16px 18px; margin:0 0 14px; }
+.feed h3 { margin:0 0 6px; font-size:19px; color:var(--navy); }
+.tag { display:inline-block; font-size:13px; font-weight:600; color:#fff; background:var(--green); padding:2px 8px; border-radius:3px; }
+.tag.deadline_or_sunset { background:#9b2c2c; }
+.diff { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; font-size:15px; }
+.diff div { border:1px solid var(--line); padding:8px 10px; overflow-wrap:anywhere; }
+.diff .b { background:#fbf3f2; } .diff .a { background:#f1f8f4; }
+.diff strong { display:block; font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+dl.facts { display:grid; grid-template-columns:max-content 1fr; gap:6px 18px; background:#fff; border:1px solid var(--line); padding:16px 18px; max-width:760px; }
+dl.facts dt { color:var(--muted); } dl.facts dd { margin:0; }
+footer { border-top:1px solid var(--line); padding:22px 0 40px; color:var(--muted); font-size:15px; }
+.cta { display:inline-block; background:var(--green); color:#fff; padding:11px 18px; border-radius:4px; text-decoration:none; font-weight:600; }
+@media (max-width:700px) {
+  body { font-size:16px; } .lead { font-size:17px; }
+  .diff { grid-template-columns:1fr; }
+  .filters label { flex:1 1 100%; } .filters select, .filters input { min-width:0; width:100%; }
+  table.index thead { display:none; }
+  table.index, table.index tbody, table.index tr, table.index td { display:block; width:100%; }
+  table.index tr { border-bottom:1px solid var(--line); padding:8px 0; }
+  table.index td { border:0; padding:3px 12px; }
+  table.index td[data-label]::before { content:attr(data-label) ": "; color:var(--muted); font-size:14px; }
+  table.index td.name { font-size:18px; font-weight:600; }
+}
+@media print { .top nav, .filters, footer .cta { display:none; } body { background:#fff; } }
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Qualified pricing", "url": "https://aj2936.github.io/trackcompetition-site/company/qualified/", "dateModified": "2026-12-19", "about": {"@type": "Organization", "name": "Qualified", "url": "https://www.qualified.com"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pricing index", "item": "https://aj2936.github.io/trackcompetition-site/pricing-index/"}, {"@type": "ListItem", "position": 2, "name": "Qualified", "item": "https://aj2936.github.io/trackcompetition-site/company/qualified/"}]}}</script>
+</head><body>
+<div class="top"><div class="wrap"><a class="logo" href="../../">track<b>competition</b></a>
+<nav><a href="../../pricing-index/">Pricing index</a><a href="../../changes/">Changes</a><a href="https://trackcompetition.com">About us</a></nav></div></div>
+<main><div class="wrap"><p class="muted"><a href="../../pricing-index/">Pricing index</a> › Inbound and routing</p>
+<h1>Qualified pricing</h1>
+<dl class="facts">
+<dt>Price</dt><dd><span class="muted">On their site, not yet checked by us</span></dd>
+<dt>Free plan</dt><dd><span class="pill no">No</span></dd>
+<dt>Pricing model</dt><dd>custom quote</dd>
+<dt>Category</dt><dd>Inbound and routing</dd>
+<dt>Last checked</dt><dd>2026-12-19</dd>
+<dt>Source</dt><dd><a href="https://www.qualified.com/pricing" rel="nofollow noopener">https://www.qualified.com/pricing</a></dd>
+<dt>Wrong?</dt><dd><a href="mailto:?subject=Correction%3A%20Qualified%20pricing&amp;body=Company%3A%20Qualified%0ASource%20page%3A%20https%3A//www.qualified.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></dd>
+</dl>
+<h2>Change history</h2>
+<div class="feed"><p class="muted">No price, plan or deadline changes seen yet. We check these pages every day.</p></div>
+<h2>Pages we check every day</h2><ul><li>Pricing page: <a href="https://www.qualified.com/pricing" rel="nofollow noopener">https://www.qualified.com/pricing</a></li><li>Blog page: <a href="https://www.qualified.com/plus/blog" rel="nofollow noopener">https://www.qualified.com/plus/blog</a></li></ul>
+<p class="muted">Prices as published by Qualified. We are not affiliated with Qualified.</p></div></main>
+<footer><div class="wrap">Prices as published by each company on the date shown. We check the pages every day.
+We are not affiliated with any company listed. Every row links to its source.
+<p><a class="cta" href="https://trackcompetition.com">Get a free report on your own competitors</a></p></div></footer>
+
+</body></html>

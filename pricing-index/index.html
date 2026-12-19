@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI sales tool pricing compared: 78 tools (updated weekly)</title>
+<meta name="description" content="Compare the published pricing of 78 AI sales, outbound and data tools: free plans, pricing models and a link to every source page. Checked every day.">
+<link rel="canonical" href="https://aj2936.github.io/trackcompetition-site/pricing-index/">
+<meta property="og:title" content="AI sales tool pricing compared: 78 tools (updated weekly)"><meta property="og:description" content="Compare the published pricing of 78 AI sales, outbound and data tools: free plans, pricing models and a link to every source page. Checked every day.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aj2936.github.io/trackcompetition-site/pricing-index/">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="application/rss+xml" title="AI sales tool price and plan changes" href="../changes/feed.xml">
+<style>
+:root { --navy:#14213D; --paper:#F7F6F2; --green:#1F6F5C; --ink:#1d2433; --muted:#4f586a; --line:#dedbd2; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--paper); color:var(--ink);
+       font:18px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+a { color:var(--green); }
+.wrap { max-width:1120px; margin:0 auto; padding:0 16px; }
+.top { background:var(--navy); color:#fff; }
+.top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:14px; padding-bottom:14px; flex-wrap:wrap; }
+.logo { color:#fff; text-decoration:none; font-weight:700; letter-spacing:-.02em; font-size:20px; }
+.logo b { color:#7fd1b3; }
+.top nav a { color:#fff; text-decoration:none; margin-left:18px; font-size:16px; }
+.top nav a:first-child { margin-left:0; }
+main { padding:36px 0 56px; }
+h1 { color:var(--navy); font-size:clamp(28px,4vw,40px); line-height:1.15; margin:0 0 12px; letter-spacing:-.01em; }
+h2 { color:var(--navy); font-size:24px; margin:36px 0 12px; }
+.lead { font-size:19px; max-width:760px; margin:0 0 16px; }
+.note { background:#fff; border:1px solid var(--line); border-left:5px solid var(--green); padding:12px 16px; margin:18px 0 24px; max-width:860px; }
+.filters { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 14px; }
+.filters label { font-size:15px; color:var(--muted); display:flex; flex-direction:column; gap:4px; }
+.filters select, .filters input { font:inherit; font-size:16px; padding:8px 10px; border:1px solid #c9c5b9; border-radius:4px; background:#fff; min-width:170px; }
+.count { color:var(--muted); font-size:15px; margin:0 0 8px; }
+.tablewrap { overflow-x:auto; background:#fff; border:1px solid var(--line); }
+table { border-collapse:collapse; width:100%; font-size:16px; }
+th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { background:#efede6; color:var(--navy); font-size:14px; text-transform:uppercase; letter-spacing:.04em; white-space:nowrap; }
+th button { all:unset; cursor:pointer; }
+th button::after { content:" ↕"; color:#9a9688; }
+th[aria-sort="ascending"] button::after { content:" ↑"; color:var(--navy); }
+th[aria-sort="descending"] button::after { content:" ↓"; color:var(--navy); }
+td.muted, .muted { color:var(--muted); }
+.pill { display:inline-block; font-size:13px; padding:1px 8px; border-radius:10px; background:#e7f1ec; color:var(--green); white-space:nowrap; }
+.pill.no { background:#eee; color:#555; }
+.feed article { background:#fff; border:1px solid var(--line); padding:16px 18px; margin:0 0 14px; }
+.feed h3 { margin:0 0 6px; font-size:19px; color:var(--navy); }
+.tag { display:inline-block; font-size:13px; font-weight:600; color:#fff; background:var(--green); padding:2px 8px; border-radius:3px; }
+.tag.deadline_or_sunset { background:#9b2c2c; }
+.diff { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; font-size:15px; }
+.diff div { border:1px solid var(--line); padding:8px 10px; overflow-wrap:anywhere; }
+.diff .b { background:#fbf3f2; } .diff .a { background:#f1f8f4; }
+.diff strong { display:block; font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+dl.facts { display:grid; grid-template-columns:max-content 1fr; gap:6px 18px; background:#fff; border:1px solid var(--line); padding:16px 18px; max-width:760px; }
+dl.facts dt { color:var(--muted); } dl.facts dd { margin:0; }
+footer { border-top:1px solid var(--line); padding:22px 0 40px; color:var(--muted); font-size:15px; }
+.cta { display:inline-block; background:var(--green); color:#fff; padding:11px 18px; border-radius:4px; text-decoration:none; font-weight:600; }
+@media (max-width:700px) {
+  body { font-size:16px; } .lead { font-size:17px; }
+  .diff { grid-template-columns:1fr; }
+  .filters label { flex:1 1 100%; } .filters select, .filters input { min-width:0; width:100%; }
+  table.index thead { display:none; }
+  table.index, table.index tbody, table.index tr, table.index td { display:block; width:100%; }
+  table.index tr { border-bottom:1px solid var(--line); padding:8px 0; }
+  table.index td { border:0; padding:3px 12px; }
+  table.index td[data-label]::before { content:attr(data-label) ": "; color:var(--muted); font-size:14px; }
+  table.index td.name { font-size:18px; font-weight:600; }
+}
+@media print { .top nav, .filters, footer .cta { display:none; } body { background:#fff; } }
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "AI sales tool pricing index", "description": "Published pricing pages of 78 AI sales, outbound and data tools, checked daily.", "url": "https://aj2936.github.io/trackcompetition-site/pricing-index/", "dateModified": "2026-12-19", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "trackcompetition", "url": "https://trackcompetition.com"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://aj2936.github.io/trackcompetition-site/data/price_index.csv"}], "variableMeasured": ["price", "free plan", "pricing model", "date checked"]}</script>
+</head><body>
+<div class="top"><div class="wrap"><a class="logo" href="../">track<b>competition</b></a>
+<nav><a href="../pricing-index/">Pricing index</a><a href="../changes/">Changes</a><a href="https://trackcompetition.com">About us</a></nav></div></div>
+<main><div class="wrap"><h1>AI sales tool pricing compared</h1>
+<p class="lead">78 AI sales, outbound and data tools, with a link to each company's own pricing page.
+We read every page each day and mark the date.</p>
+<div class="note"><strong>How to read this table.</strong> Prices are as published by each company. We show a price
+only after a person has checked it against the company's page; until then the row links to the page itself.
+"Free plan" and "Pricing model" are read automatically from the page. We are not affiliated with any company listed.
+See something wrong? Use "Report a correction".</div>
+<div class="filters">
+<label>Category<select id="f-cat"><option value="">All categories</option><option value="AI sales agents">AI sales agents</option><option value="Buyer intent and website visitors">Buyer intent and website visitors</option><option value="Calls and coaching">Calls and coaching</option><option value="Cold email">Cold email</option><option value="Data and enrichment">Data and enrichment</option><option value="Inbound and routing">Inbound and routing</option><option value="LinkedIn automation">LinkedIn automation</option><option value="Sales engagement">Sales engagement</option><option value="Sales workflows and AI">Sales workflows and AI</option></select></label>
+<label>Free plan<select id="f-free"><option value="">Any</option><option value="yes">Free plan</option><option value="trial only">Trial only</option><option value="no">No free plan</option></select></label>
+<label>Price<select id="f-price"><option value="">Any</option><option value="shown">Shown on their website</option><option value="not-public">Not public</option></select></label>
+<label>Search<input id="f-q" type="search" placeholder="Company name"></label>
+</div>
+<p class="count" id="count">78 companies</p>
+<div class="tablewrap"><table class="index" id="index"><thead><tr>
+<th aria-sort="ascending"><button>Company</button></th><th><button>Category</button></th><th><button>Price</button></th>
+<th><button>Free plan</button></th><th><button>Pricing model</button></th><th><button>Checked</button></th><th>Source</th><th>Wrong?</th>
+</tr></thead><tbody><tr data-name="11x" data-cat="AI sales agents" data-free="unknown" data-price="not-public">
+<td class="name" data-label="Company"><a href="../company/11x/">11x</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zz"><span class="muted">Not public</span></td>
+<td data-label="Free plan" data-sort=""><span class="muted">Unknown</span></td>
+<td data-label="Pricing model" class="muted">–</td>
+<td data-label="Checked" data-sort="">–</td>
+<td data-label="Source"><a href="https://www.11x.ai/blog" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%2011x%20pricing&amp;body=Company%3A%2011x%0ASource%20page%3A%20https%3A//www.11x.ai/blog%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="1mind" data-cat="AI sales agents" data-free="unknown" data-price="not-public">
+<td class="name" data-label="Company"><a href="../company/1mind/">1mind</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zz"><span class="muted">Not public</span></td>
+<td data-label="Free plan" data-sort=""><span class="muted">Unknown</span></td>
+<td data-label="Pricing model" class="muted">–</td>
+<td data-label="Checked" data-sort="">–</td>
+<td data-label="Source"><a href="https://www.1mind.com/blogs" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%201mind%20pricing&amp;body=Company%3A%201mind%0ASource%20page%3A%20https%3A//www.1mind.com/blogs%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="actively ai" data-cat="AI sales agents" data-free="unknown" data-price="not-public">
+<td class="name" data-label="Company"><a href="../company/actively-ai/">Actively AI</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zz"><span class="muted">Not public</span></td>
+<td data-label="Free plan" data-sort=""><span class="muted">Unknown</span></td>
+<td data-label="Pricing model" class="muted">–</td>
+<td data-label="Checked" data-sort="">–</td>
+<td data-label="Source"><a href="https://www.actively.ai/blog" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Actively%20AI%20pricing&amp;body=Company%3A%20Actively%20AI%0ASource%20page%3A%20https%3A//www.actively.ai/blog%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="aisdr" data-cat="AI sales agents" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/aisdr/">AiSDR</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://aisdr.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20AiSDR%20pricing&amp;body=Company%3A%20AiSDR%0ASource%20page%3A%20https%3A//aisdr.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="alta" data-cat="AI sales agents" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/alta/">Alta</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.altahq.com/plans" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Alta%20pricing&amp;body=Company%3A%20Alta%0ASource%20page%3A%20https%3A//www.altahq.com/plans%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="amplemarket" data-cat="Sales engagement" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/amplemarket/">Amplemarket</a></td>
+<td data-label="Category">Sales engagement</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.amplemarket.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Amplemarket%20pricing&amp;body=Company%3A%20Amplemarket%0ASource%20page%3A%20https%3A//www.amplemarket.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="apollo.io" data-cat="Sales engagement" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/apollo-io/">Apollo.io</a></td>
+<td data-label="Category">Sales engagement</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage, custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.apollo.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Apollo.io%20pricing&amp;body=Company%3A%20Apollo.io%0ASource%20page%3A%20https%3A//www.apollo.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="artisan" data-cat="AI sales agents" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/artisan/">Artisan</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.artisan.co/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Artisan%20pricing&amp;body=Company%3A%20Artisan%0ASource%20page%3A%20https%3A//www.artisan.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="bettercontact" data-cat="Data and enrichment" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/bettercontact/">BetterContact</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://bettercontact.rocks/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20BetterContact%20pricing&amp;body=Company%3A%20BetterContact%0ASource%20page%3A%20https%3A//bettercontact.rocks/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="bitscale" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/bitscale/">Bitscale</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://bitscale.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Bitscale%20pricing&amp;body=Company%3A%20Bitscale%0ASource%20page%3A%20https%3A//bitscale.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="breakcold" data-cat="LinkedIn automation" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/breakcold/">Breakcold</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.breakcold.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Breakcold%20pricing&amp;body=Company%3A%20Breakcold%0ASource%20page%3A%20https%3A//www.breakcold.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="cargo" data-cat="Sales workflows and AI" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/cargo/">Cargo</a></td>
+<td data-label="Category">Sales workflows and AI</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.getcargo.ai/pricing.md" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Cargo%20pricing&amp;body=Company%3A%20Cargo%0ASource%20page%3A%20https%3A//www.getcargo.ai/pricing.md%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="chili piper" data-cat="Inbound and routing" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/chili-piper/">Chili Piper</a></td>
+<td data-label="Category">Inbound and routing</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.chilipiper.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Chili%20Piper%20pricing&amp;body=Company%3A%20Chili%20Piper%0ASource%20page%3A%20https%3A//www.chilipiper.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="clay" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/clay/">Clay</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.clay.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Clay%20pricing&amp;body=Company%3A%20Clay%0ASource%20page%3A%20https%3A//www.clay.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="cognism" data-cat="Data and enrichment" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/cognism/">Cognism</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage, custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.cognism.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Cognism%20pricing&amp;body=Company%3A%20Cognism%0ASource%20page%3A%20https%3A//www.cognism.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="common room" data-cat="Buyer intent and website visitors" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/common-room/">Common Room</a></td>
+<td data-label="Category">Buyer intent and website visitors</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.commonroom.io/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Common%20Room%20pricing&amp;body=Company%3A%20Common%20Room%0ASource%20page%3A%20https%3A//www.commonroom.io/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="conversica" data-cat="AI sales agents" data-free="unknown" data-price="not-public">
+<td class="name" data-label="Company"><a href="../company/conversica/">Conversica</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zz"><span class="muted">Not public</span></td>
+<td data-label="Free plan" data-sort=""><span class="muted">Unknown</span></td>
+<td data-label="Pricing model" class="muted">–</td>
+<td data-label="Checked" data-sort="">–</td>
+<td data-label="Source"><a href="https://www.conversica.com/blog" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Conversica%20pricing&amp;body=Company%3A%20Conversica%0ASource%20page%3A%20https%3A//www.conversica.com/blog%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="copy.ai" data-cat="Sales workflows and AI" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/copy-ai/">Copy.ai</a></td>
+<td data-label="Category">Sales workflows and AI</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.copy.ai/prices" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Copy.ai%20pricing&amp;body=Company%3A%20Copy.ai%0ASource%20page%3A%20https%3A//www.copy.ai/prices%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="databar" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/databar/">Databar</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://databar.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Databar%20pricing&amp;body=Company%3A%20Databar%0ASource%20page%3A%20https%3A//databar.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="default" data-cat="Inbound and routing" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/default/">Default</a></td>
+<td data-label="Category">Inbound and routing</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.default.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Default%20pricing&amp;body=Company%3A%20Default%0ASource%20page%3A%20https%3A//www.default.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="demandbase" data-cat="Buyer intent and website visitors" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/demandbase/">Demandbase</a></td>
+<td data-label="Category">Buyer intent and website visitors</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">per seat</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.demandbase.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Demandbase%20pricing&amp;body=Company%3A%20Demandbase%0ASource%20page%3A%20https%3A//www.demandbase.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="dripify" data-cat="LinkedIn automation" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/dripify/">Dripify</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://dripify.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Dripify%20pricing&amp;body=Company%3A%20Dripify%0ASource%20page%3A%20https%3A//dripify.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="dropcontact" data-cat="Data and enrichment" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/dropcontact/">Dropcontact</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage, custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.dropcontact.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Dropcontact%20pricing&amp;body=Company%3A%20Dropcontact%0ASource%20page%3A%20https%3A//www.dropcontact.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="dux-soup" data-cat="LinkedIn automation" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/dux-soup/">Dux-Soup</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">per seat</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.dux-soup.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Dux-Soup%20pricing&amp;body=Company%3A%20Dux-Soup%0ASource%20page%3A%20https%3A//www.dux-soup.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="expandi" data-cat="LinkedIn automation" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/expandi/">Expandi</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://expandi.io/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Expandi%20pricing&amp;body=Company%3A%20Expandi%0ASource%20page%3A%20https%3A//expandi.io/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="floqer" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/floqer/">Floqer</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://floqer.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Floqer%20pricing&amp;body=Company%3A%20Floqer%0ASource%20page%3A%20https%3A//floqer.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="freckle" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/freckle/">Freckle</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.freckle.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Freckle%20pricing&amp;body=Company%3A%20Freckle%0ASource%20page%3A%20https%3A//www.freckle.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="fullenrich" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/fullenrich/">FullEnrich</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://fullenrich.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20FullEnrich%20pricing&amp;body=Company%3A%20FullEnrich%0ASource%20page%3A%20https%3A//fullenrich.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="gojiberry" data-cat="AI sales agents" data-free="unknown" data-price="not-public">
+<td class="name" data-label="Company"><a href="../company/gojiberry/">Gojiberry</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zz"><span class="muted">Not public</span></td>
+<td data-label="Free plan" data-sort=""><span class="muted">Unknown</span></td>
+<td data-label="Pricing model" class="muted">–</td>
+<td data-label="Checked" data-sort="">–</td>
+<td data-label="Source"><a href="https://gojiberry.ai/blog" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Gojiberry%20pricing&amp;body=Company%3A%20Gojiberry%0ASource%20page%3A%20https%3A//gojiberry.ai/blog%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="gong" data-cat="Calls and coaching" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/gong/">Gong</a></td>
+<td data-label="Category">Calls and coaching</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">per seat</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.gong.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Gong%20pricing&amp;body=Company%3A%20Gong%0ASource%20page%3A%20https%3A//www.gong.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="heyreach" data-cat="LinkedIn automation" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/heyreach/">HeyReach</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.heyreach.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20HeyReach%20pricing&amp;body=Company%3A%20HeyReach%0ASource%20page%3A%20https%3A//www.heyreach.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="hunter" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/hunter/">Hunter</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://hunter.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Hunter%20pricing&amp;body=Company%3A%20Hunter%0ASource%20page%3A%20https%3A//hunter.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="instantly" data-cat="Cold email" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/instantly/">Instantly</a></td>
+<td data-label="Category">Cold email</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://instantly.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Instantly%20pricing&amp;body=Company%3A%20Instantly%0ASource%20page%3A%20https%3A//instantly.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="jeeva ai" data-cat="AI sales agents" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/jeeva-ai/">Jeeva AI</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.jeeva.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Jeeva%20AI%20pricing&amp;body=Company%3A%20Jeeva%20AI%0ASource%20page%3A%20https%3A//www.jeeva.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="kaspr" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/kaspr/">Kaspr</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.kaspr.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Kaspr%20pricing&amp;body=Company%3A%20Kaspr%0ASource%20page%3A%20https%3A//www.kaspr.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="klenty" data-cat="Sales engagement" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/klenty/">Klenty</a></td>
+<td data-label="Category">Sales engagement</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.klenty.com/sales-engagement-platform/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Klenty%20pricing&amp;body=Company%3A%20Klenty%0ASource%20page%3A%20https%3A//www.klenty.com/sales-engagement-platform/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="la growth machine" data-cat="LinkedIn automation" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/la-growth-machine/">La Growth Machine</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://lagrowthmachine.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20La%20Growth%20Machine%20pricing&amp;body=Company%3A%20La%20Growth%20Machine%0ASource%20page%3A%20https%3A//lagrowthmachine.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="landbase" data-cat="AI sales agents" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/landbase/">Landbase</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.landbase.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Landbase%20pricing&amp;body=Company%3A%20Landbase%0ASource%20page%3A%20https%3A//www.landbase.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="lavender" data-cat="Calls and coaching" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/lavender/">Lavender</a></td>
+<td data-label="Category">Calls and coaching</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://lavender.ai/coach" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Lavender%20pricing&amp;body=Company%3A%20Lavender%0ASource%20page%3A%20https%3A//lavender.ai/coach%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leadbay" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/leadbay/">Leadbay</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://leadbay.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Leadbay%20pricing&amp;body=Company%3A%20Leadbay%0ASource%20page%3A%20https%3A//leadbay.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leandata" data-cat="Inbound and routing" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/leandata/">LeanData</a></td>
+<td data-label="Category">Inbound and routing</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">per seat, custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.leandata.com/platform/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20LeanData%20pricing&amp;body=Company%3A%20LeanData%0ASource%20page%3A%20https%3A//www.leandata.com/platform/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="lemlist" data-cat="Cold email" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/lemlist/">lemlist</a></td>
+<td data-label="Category">Cold email</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.lemlist.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20lemlist%20pricing&amp;body=Company%3A%20lemlist%0ASource%20page%3A%20https%3A//www.lemlist.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="lusha" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/lusha/">Lusha</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.lusha.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Lusha%20pricing&amp;body=Company%3A%20Lusha%0ASource%20page%3A%20https%3A//www.lusha.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="mailshake" data-cat="Cold email" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/mailshake/">Mailshake</a></td>
+<td data-label="Category">Cold email</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://mailshake.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Mailshake%20pricing&amp;body=Company%3A%20Mailshake%0ASource%20page%3A%20https%3A//mailshake.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="meetalfred" data-cat="LinkedIn automation" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/meetalfred/">MeetAlfred</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://meetalfred.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20MeetAlfred%20pricing&amp;body=Company%3A%20MeetAlfred%0ASource%20page%3A%20https%3A//meetalfred.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="mixmax" data-cat="Sales engagement" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/mixmax/">Mixmax</a></td>
+<td data-label="Category">Sales engagement</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.mixmax.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Mixmax%20pricing&amp;body=Company%3A%20Mixmax%0ASource%20page%3A%20https%3A//www.mixmax.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="monaco" data-cat="AI sales agents" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/monaco/">Monaco</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.monaco.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Monaco%20pricing&amp;body=Company%3A%20Monaco%0ASource%20page%3A%20https%3A//www.monaco.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="nooks" data-cat="Calls and coaching" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/nooks/">Nooks</a></td>
+<td data-label="Category">Calls and coaching</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">–</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.nooks.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Nooks%20pricing&amp;body=Company%3A%20Nooks%0ASource%20page%3A%20https%3A//www.nooks.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="octave" data-cat="Sales workflows and AI" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/octave/">Octave</a></td>
+<td data-label="Category">Sales workflows and AI</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.octavehq.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Octave%20pricing&amp;body=Company%3A%20Octave%0ASource%20page%3A%20https%3A//www.octavehq.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="orum" data-cat="Calls and coaching" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/orum/">Orum</a></td>
+<td data-label="Category">Calls and coaching</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.orum.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Orum%20pricing&amp;body=Company%3A%20Orum%0ASource%20page%3A%20https%3A//www.orum.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="outplay" data-cat="Sales engagement" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/outplay/">Outplay</a></td>
+<td data-label="Category">Sales engagement</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://outplay.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Outplay%20pricing&amp;body=Company%3A%20Outplay%0ASource%20page%3A%20https%3A//outplay.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="outreach" data-cat="Sales engagement" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/outreach/">Outreach</a></td>
+<td data-label="Category">Sales engagement</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage, custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.outreach.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Outreach%20pricing&amp;body=Company%3A%20Outreach%0ASource%20page%3A%20https%3A//www.outreach.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="phantombuster" data-cat="LinkedIn automation" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/phantombuster/">PhantomBuster</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://phantombuster.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20PhantomBuster%20pricing&amp;body=Company%3A%20PhantomBuster%0ASource%20page%3A%20https%3A//phantombuster.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="prospeo" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/prospeo/">Prospeo</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://prospeo.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Prospeo%20pricing&amp;body=Company%3A%20Prospeo%0ASource%20page%3A%20https%3A//prospeo.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="qualified" data-cat="Inbound and routing" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/qualified/">Qualified</a></td>
+<td data-label="Category">Inbound and routing</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.qualified.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Qualified%20pricing&amp;body=Company%3A%20Qualified%0ASource%20page%3A%20https%3A//www.qualified.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="quickmail" data-cat="Cold email" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/quickmail/">QuickMail</a></td>
+<td data-label="Category">Cold email</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">flat monthly</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://quickmail.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20QuickMail%20pricing&amp;body=Company%3A%20QuickMail%0ASource%20page%3A%20https%3A//quickmail.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="rb2b" data-cat="Buyer intent and website visitors" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/rb2b/">RB2B</a></td>
+<td data-label="Category">Buyer intent and website visitors</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://rb2b.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20RB2B%20pricing&amp;body=Company%3A%20RB2B%0ASource%20page%3A%20https%3A//rb2b.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="regie.ai" data-cat="AI sales agents" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/regie-ai/">Regie.ai</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://regie.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Regie.ai%20pricing&amp;body=Company%3A%20Regie.ai%0ASource%20page%3A%20https%3A//regie.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="relevance ai" data-cat="Sales workflows and AI" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/relevance-ai/">Relevance AI</a></td>
+<td data-label="Category">Sales workflows and AI</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage, custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://relevanceai.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Relevance%20AI%20pricing&amp;body=Company%3A%20Relevance%20AI%0ASource%20page%3A%20https%3A//relevanceai.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="reply.io" data-cat="Sales engagement" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/reply-io/">Reply.io</a></td>
+<td data-label="Category">Sales engagement</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://reply.io/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Reply.io%20pricing&amp;body=Company%3A%20Reply.io%0ASource%20page%3A%20https%3A//reply.io/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="rocketreach" data-cat="Data and enrichment" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/rocketreach/">RocketReach</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://rocketreach.co/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20RocketReach%20pricing&amp;body=Company%3A%20RocketReach%0ASource%20page%3A%20https%3A//rocketreach.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="rox" data-cat="AI sales agents" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/rox/">Rox</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.rox.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Rox%20pricing&amp;body=Company%3A%20Rox%0ASource%20page%3A%20https%3A//www.rox.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="salesforge" data-cat="Cold email" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/salesforge/">Salesforge</a></td>
+<td data-label="Category">Cold email</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.salesforge.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Salesforge%20pricing&amp;body=Company%3A%20Salesforge%0ASource%20page%3A%20https%3A//www.salesforge.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="saleshandy" data-cat="Cold email" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/saleshandy/">Saleshandy</a></td>
+<td data-label="Category">Cold email</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.saleshandy.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Saleshandy%20pricing&amp;body=Company%3A%20Saleshandy%0ASource%20page%3A%20https%3A//www.saleshandy.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="salesloft" data-cat="Sales engagement" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/salesloft/">Salesloft</a></td>
+<td data-label="Category">Sales engagement</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">per seat</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.salesloft.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Salesloft%20pricing&amp;body=Company%3A%20Salesloft%0ASource%20page%3A%20https%3A//www.salesloft.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="salesrobot" data-cat="LinkedIn automation" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/salesrobot/">SalesRobot</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.salesrobot.co/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20SalesRobot%20pricing&amp;body=Company%3A%20SalesRobot%0ASource%20page%3A%20https%3A//www.salesrobot.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="seamless.ai" data-cat="Data and enrichment" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/seamless-ai/">Seamless.AI</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">–</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://seamless.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Seamless.AI%20pricing&amp;body=Company%3A%20Seamless.AI%0ASource%20page%3A%20https%3A//seamless.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="smartlead" data-cat="Cold email" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/smartlead/">Smartlead</a></td>
+<td data-label="Category">Cold email</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.smartlead.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Smartlead%20pricing&amp;body=Company%3A%20Smartlead%0ASource%20page%3A%20https%3A//www.smartlead.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="snov.io" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/snov-io/">Snov.io</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://snov.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Snov.io%20pricing&amp;body=Company%3A%20Snov.io%0ASource%20page%3A%20https%3A//snov.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="surfe" data-cat="Data and enrichment" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/surfe/">Surfe</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.surfe.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Surfe%20pricing&amp;body=Company%3A%20Surfe%0ASource%20page%3A%20https%3A//www.surfe.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="topo" data-cat="AI sales agents" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/topo/">Topo</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.topo.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Topo%20pricing&amp;body=Company%3A%20Topo%0ASource%20page%3A%20https%3A//www.topo.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="unify" data-cat="Buyer intent and website visitors" data-free="yes" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/unify/">Unify</a></td>
+<td data-label="Category">Buyer intent and website visitors</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="yes"><span class="pill">Free plan</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.unifygtm.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Unify%20pricing&amp;body=Company%3A%20Unify%0ASource%20page%3A%20https%3A//www.unifygtm.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="usergems" data-cat="Buyer intent and website visitors" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/usergems/">UserGems</a></td>
+<td data-label="Category">Buyer intent and website visitors</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.usergems.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20UserGems%20pricing&amp;body=Company%3A%20UserGems%0ASource%20page%3A%20https%3A//www.usergems.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="valley" data-cat="AI sales agents" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/valley/">Valley</a></td>
+<td data-label="Category">AI sales agents</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.joinvalley.co/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Valley%20pricing&amp;body=Company%3A%20Valley%0ASource%20page%3A%20https%3A//www.joinvalley.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="waalaxy" data-cat="LinkedIn automation" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/waalaxy/">Waalaxy</a></td>
+<td data-label="Category">LinkedIn automation</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">per seat, credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.waalaxy.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Waalaxy%20pricing&amp;body=Company%3A%20Waalaxy%0ASource%20page%3A%20https%3A//www.waalaxy.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="warmly" data-cat="Buyer intent and website visitors" data-free="no" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/warmly/">Warmly</a></td>
+<td data-label="Category">Buyer intent and website visitors</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="no"><span class="pill no">No</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.warmly.ai/p/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Warmly%20pricing&amp;body=Company%3A%20Warmly%0ASource%20page%3A%20https%3A//www.warmly.ai/p/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="woodpecker" data-cat="Cold email" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/woodpecker/">Woodpecker</a></td>
+<td data-label="Category">Cold email</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">credits or usage, custom quote</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://woodpecker.co/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Woodpecker%20pricing&amp;body=Company%3A%20Woodpecker%0ASource%20page%3A%20https%3A//woodpecker.co/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="zoominfo" data-cat="Data and enrichment" data-free="trial only" data-price="shown">
+<td class="name" data-label="Company"><a href="../company/zoominfo/">ZoomInfo</a></td>
+<td data-label="Category">Data and enrichment</td>
+<td data-label="Price" data-sort="zy"><span class="muted">On their site, not yet checked by us</span></td>
+<td data-label="Free plan" data-sort="trial only"><span class="pill">Trial only</span></td>
+<td data-label="Pricing model" class="muted">credits or usage</td>
+<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source"><a href="https://www.zoominfo.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20ZoomInfo%20pricing&amp;body=Company%3A%20ZoomInfo%0ASource%20page%3A%20https%3A//www.zoominfo.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr></tbody></table></div>
+<p class="muted" style="margin-top:14px">Data: <a href="../data/price_index.csv">price_index.csv</a> · Updated 2026-12-19.</p></div></main>
+<footer><div class="wrap">Prices as published by each company on the date shown. We check the pages every day.
+We are not affiliated with any company listed. Every row links to its source.
+<p><a class="cta" href="https://trackcompetition.com">Get a free report on your own competitors</a></p></div></footer>
+<script>
+(function(){
+  var table=document.getElementById('index'); if(!table) return;
+  var body=table.tBodies[0], rows=[].slice.call(body.rows);
+  var f={cat:document.getElementById('f-cat'),free:document.getElementById('f-free'),
+         price:document.getElementById('f-price'),q:document.getElementById('f-q')};
+  var count=document.getElementById('count');
+  function apply(){
+    var n=0,q=(f.q.value||'').toLowerCase();
+    rows.forEach(function(r){
+      var ok=(!f.cat.value||r.dataset.cat===f.cat.value)&&(!f.free.value||r.dataset.free===f.free.value)
+        &&(!f.price.value||r.dataset.price===f.price.value)&&(!q||r.dataset.name.indexOf(q)>-1);
+      r.hidden=!ok; if(ok) n++;
+    });
+    count.textContent=n+' of '+rows.length+' companies shown';
+  }
+  ['cat','free','price'].forEach(function(k){f[k].addEventListener('change',apply);});
+  f.q.addEventListener('input',apply);
+  [].forEach.call(table.tHead.rows[0].cells,function(th,i){
+    var b=th.querySelector('button'); if(!b) return;
+    b.addEventListener('click',function(){
+      var asc=th.getAttribute('aria-sort')!=='ascending';
+      [].forEach.call(table.tHead.rows[0].cells,function(x){x.removeAttribute('aria-sort');});
+      th.setAttribute('aria-sort',asc?'ascending':'descending');
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.sort||a.cells[i].textContent, y=b.cells[i].dataset.sort||b.cells[i].textContent;
+        return (asc?1:-1)*x.localeCompare(y,undefined,{numeric:true,sensitivity:'base'});
+      });
+      rows.forEach(function(r){body.appendChild(r);});
+    });
+  });
+  apply();
+})();
+</script>
+</body></html>
