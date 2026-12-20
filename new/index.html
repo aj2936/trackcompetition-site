@@ -2,9 +2,9 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>trackcompetition: know when rivals&#x27; customers can be won</title>
-<meta name="description" content="We track about 90 AI sales tools daily: prices, plans and deadlines, with saved proof of every change. A free report on your 5 rivals, and a live data view.">
+<meta name="description" content="We track about 90 AI sales tools daily: prices, plans and deadlines, with saved proof of every change. A free report on your 5 rivals, and a live data terminal.">
 <link rel="canonical" href="https://aj2936.github.io/trackcompetition-site/new/">
-<meta property="og:title" content="trackcompetition: know when rivals&#x27; customers can be won"><meta property="og:description" content="We track about 90 AI sales tools daily: prices, plans and deadlines, with saved proof of every change. A free report on your 5 rivals, and a live data view.">
+<meta property="og:title" content="trackcompetition: know when rivals&#x27; customers can be won"><meta property="og:description" content="We track about 90 AI sales tools daily: prices, plans and deadlines, with saved proof of every change. A free report on your 5 rivals, and a live data terminal.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://aj2936.github.io/trackcompetition-site/new/">
 <meta property="og:site_name" content="trackcompetition">
 <meta name="twitter:card" content="summary">
@@ -224,154 +224,312 @@ footer p{margin:0 0 8px;max-width:48em}
   .amt{min-width:0;text-align:left;margin-right:6px}
 }
 @media print{.top nav,.status,.filters,footer .btn{display:none}body{background:#fff}}
-</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "trackcompetition", "url": "https://aj2936.github.io/trackcompetition-site/new/"}</script><meta name="robots" content="noindex"><style>
-html{--bg:var(--paper);--fg:var(--ink);--mut:var(--muted);--line:var(--rule);--panel:var(--sheet);--panel2:var(--paper2);
---c-hot:var(--hot);--c-warm:var(--warm);--c-up:var(--up);--c-down:var(--down);--inv-bg:var(--ink);--inv-fg:var(--on-ink)}
-html.term{--bg:var(--ink);--fg:var(--on-ink);--mut:var(--on-ink-muted);--line:var(--rule-ink);--panel:var(--ink2);--panel2:var(--ink3);
---c-hot:var(--hot-ink);--c-warm:var(--warm-ink);--c-up:var(--up-ink);--c-down:var(--down-ink);--inv-bg:var(--paper);--inv-fg:var(--ink)}
-body.draft{background:var(--bg);color:var(--fg)}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "trackcompetition", "url": "https://aj2936.github.io/trackcompetition-site/new/"}</script><meta name="robots" content="noindex"><link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin><style>/* ===== /new/ draft: PITCH (paper) and TERMINAL (machine). Spec: NOTES.md, "Phase A design spec". ===== */
+body.draft{background:var(--paper)}
 .draft main{padding:0}
-.draft .top{background:var(--bg);color:var(--fg)}
-.draft .logo,.draft .top nav a{color:var(--fg)}
-.draft .status{background:var(--panel);color:var(--mut);border-color:var(--line)}
-.draft .status b{color:var(--fg)}
-.draft .muted{color:var(--mut)}
-.draft .btn{background:var(--inv-bg);color:var(--inv-fg)}
-.draft .btn:hover{opacity:.9}
-.draft .u-hot{color:var(--c-hot)}.draft .u-warm{color:var(--c-warm)}.draft .p-up{color:var(--c-up)}.draft .p-down{color:var(--c-down)}
-html.js:not(.term) #terminal-view{display:none}
-html.js.term #pitch-view{display:none}
-html.novt body.draft,html.novt .draft .top,html.novt .draft .status,html.novt .modebar,html.novt .switch{transition:background-color .4s ease,color .4s ease,border-color .4s ease}
-html.novt .view{animation:viewin .4s ease both}
-@keyframes viewin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-::view-transition-old(root),::view-transition-new(root){animation-duration:.42s;animation-timing-function:ease}
-/* hero */
-.dhero{padding:44px 0 40px}
-.dhero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:end}
-.dhero h1{font-size:clamp(38px,4.7vw,60px);line-height:1;letter-spacing:-.04em;margin:0;max-width:none}
-.dhero .sub{color:var(--mut);font-size:20px;line-height:1.5;margin:0 0 24px;max-width:30em}
-.dhero .sub b{color:var(--fg);font-weight:600}
-.dhero .after{margin:14px 0 0;font-size:16px;color:var(--mut)}
-/* the mode switch: a full-width divider */
-.modebar{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
-.modebar .wrap{display:flex;align-items:center;gap:22px;padding-top:18px;padding-bottom:18px}
-.modebar .wrap::before,.modebar .wrap::after{content:"";flex:1 1 0;height:1px;background:var(--line)}
-.switch{all:unset;box-sizing:border-box;position:relative;display:grid;grid-template-columns:1fr 1fr;flex:0 1 460px;min-width:0;height:68px;
-border:2px solid var(--fg);border-radius:4px;cursor:pointer;font:600 19px/1 var(--mono);letter-spacing:.08em;user-select:none;-webkit-tap-highlight-color:transparent}
-.switch:focus-visible{outline:3px solid var(--fg);outline-offset:4px}
-.switch .thumb{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);background:var(--fg);border-radius:2px;
-transition:transform .34s cubic-bezier(.3,1.3,.5,1)}
-.switch[aria-checked="true"] .thumb{transform:translateX(100%)}
-.switch:active .thumb{width:calc(50% - 10px)}
-.switch[aria-checked="true"]:active .thumb{transform:translateX(calc(100% + 12px))}
-.switch .opt{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;color:var(--fg);margin:4px;border-radius:2px;
-background-color:transparent;transition:background-color 0s 0s}
-.switch[aria-checked="false"] .opt-p,.switch[aria-checked="true"] .opt-t{color:var(--bg);background-color:var(--fg);transition:background-color 0s .34s}
-.switch .key{font-size:12px;letter-spacing:0;opacity:.75;font-weight:500}
-.modehint{margin:0;font:13px/1.4 var(--mono);color:var(--mut);text-align:center;padding:0 16px 14px;background:var(--panel);border-bottom:1px solid var(--line)}
-/* pitch */
-.draft .sec{border-bottom:1px solid var(--line)}
-.draft .sec .intro{color:var(--mut)}
-.draft .cols{border-top:2px solid var(--fg)}
-.draft .cols>div{border-color:var(--line)}
-.draft .cols .n{color:var(--mut)}
+.draft .status{display:none}
+.draft .top{background:var(--paper);color:var(--ink);border-bottom:1px solid var(--rule)}
+.draft .logo,.draft .top nav a{color:var(--ink)}
+#terminal-view{display:none}
+/* ---------- PITCH: hero */
+.dhero{padding:64px 0 76px}
+.dhero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 56px;align-items:end}
+.dmeta{grid-column:1/-1;font:13px/1.5 var(--mono);font-variant-numeric:tabular-nums;color:var(--muted);margin:0 0 20px;padding:0 0 14px;border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:2px 26px}
+.dmeta b{color:var(--ink);font-weight:600}
+.dhero h1{font-size:clamp(44px,6.2vw,76px);line-height:.94;letter-spacing:-.045em;margin:0;max-width:11.5ch}
+.dhero .sub{font-size:21px;line-height:1.45;color:var(--muted);margin:0 0 26px;max-width:25em}
+.dhero .sub b{color:var(--ink);font-weight:600}
+.dhero .after{margin:14px 0 0;font-size:16px;color:var(--muted)}
+.draft .btn{padding:15px 22px;font-size:18px}
+/* ---------- the rail and the switch */
+.rail{display:none;background:var(--ink);color:var(--on-ink);border-top:1px solid #03060c;border-bottom:1px solid #03060c;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.08),inset 0 -1px 0 rgba(255,255,255,.04)}
+html.js .rail{display:block}
+.rail .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:24px;min-height:124px}
+.lcd{font:13px/1.6 var(--mono);font-variant-numeric:tabular-nums;color:var(--on-ink-muted);display:flex;flex-wrap:wrap;gap:0 18px;min-width:0;text-transform:uppercase;letter-spacing:.04em}
+.lcd .h{flex-basis:100%;font-size:11px;letter-spacing:.12em}
+.lcd b{color:var(--on-ink);font-weight:600}
+.lcd .d{font-weight:600;color:var(--on-ink)}
+.lcd .u-hot .d{color:var(--hot-ink)}.lcd .u-warm .d{color:var(--warm-ink)}
+.lcd .passed{display:none}
+.swbox{display:flex;align-items:center;gap:18px}
+.swl{font:600 14px/1 var(--mono);letter-spacing:.14em;color:#8491ad}
+html:not(.term) .swl-p,html.term .swl-t{color:var(--on-ink)}
+.psw{all:unset;box-sizing:border-box;position:relative;display:block;flex:none;width:156px;height:64px;border-radius:11px;cursor:pointer;
+background:linear-gradient(#2a3552,#141c30);border:1px solid #03060c;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(0,0,0,.5),0 1px 0 rgba(255,255,255,.06),0 10px 20px -8px rgba(0,0,0,.8);
+-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.psw:focus-visible{outline:2px solid var(--on-ink);outline-offset:5px}
+.psw .slot{position:absolute;left:11px;right:11px;top:11px;bottom:11px;border-radius:6px;background:#02040a;box-shadow:inset 0 2px 5px #000,inset 0 -1px 0 rgba(255,255,255,.09)}
+.psw .knob{position:absolute;top:6px;left:7px;width:72px;height:50px;border-radius:6px;
+background:linear-gradient(#fdfbf6,#dcd7c9 55%,#c2bcab);
+box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(0,0,0,.2),0 3px 0 #69645a,0 8px 10px rgba(0,0,0,.6);
+transition:transform .14s cubic-bezier(.35,1.6,.5,1)}
+.psw .knob::before{content:"";position:absolute;left:50%;top:12px;bottom:12px;width:27px;margin-left:-13px;
+background:repeating-linear-gradient(90deg,rgba(0,0,0,.36) 0 2px,rgba(255,255,255,.75) 2px 3px,transparent 3px 6px)}
+.psw[aria-checked="true"] .knob{transform:translateX(70px)}
+.psw:active .knob{top:8px;box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 rgba(0,0,0,.2),0 1px 0 #69645a,0 2px 4px rgba(0,0,0,.6)}
+.led{flex:none;width:9px;height:9px;border-radius:50%;background:#18241d;box-shadow:inset 0 1px 1px rgba(0,0,0,.9),0 0 0 1px #03060c}
+html.term .led{background:#37d283;box-shadow:0 0 0 1px #03060c,0 0 10px 1px rgba(55,210,131,.75)}
+.railhint{justify-self:end;margin:0;font:13px/1.5 var(--mono);color:var(--on-ink-muted);text-align:right;max-width:22em}
+.railhint b{color:var(--on-ink);font-weight:600}
+/* ---------- PITCH: sections */
+.draft .sec{padding:88px 0;border-bottom:1px solid var(--rule)}
+.draft .sec h2,.pcta h2{font-size:clamp(30px,3.6vw,44px);line-height:1;letter-spacing:-.035em;margin:0 0 14px;max-width:20ch;text-wrap:balance}
+.draft .sec .intro{font-size:20px;line-height:1.5;max-width:34em;margin:0 0 40px}
+.draft .cols>div{padding:18px 24px 4px}
+.draft .cols>div:first-child{padding-left:0}
+.draft .cols h3{font-size:22px;line-height:1.2;letter-spacing:-.015em;margin:0 0 10px}
+.draft .cols .n{font-size:13px;margin:0 0 14px}
 .cols ul{margin:0 0 10px;padding-left:20px;font-size:17px}
 .cols li{margin:0 0 2px}
-.draft .record{border-color:var(--line);background:var(--panel)}
-.draft .record dt{color:var(--mut)}
-.pcta{padding:60px 0}
+.draft .record{margin-top:40px;padding:18px 20px}
+.pcta{padding:88px 0}
 .pcta .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
-.pcta h2{font-size:clamp(30px,3.6vw,46px);line-height:1.02;letter-spacing:-.035em;margin:0 0 14px;max-width:16ch}
-.pcta p{color:var(--mut);font-size:19px;max-width:34em;margin:0}
+.pcta p{color:var(--muted);font-size:20px;line-height:1.5;max-width:32em;margin:0}
 .pcta .act p{font-size:16px;margin:12px 0 0}
-/* terminal */
-.term-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:16px;padding:20px 0 28px;align-items:start}
-.term-grid>div{display:grid;gap:16px;min-width:0}
-.panel{border:1px solid var(--line);background:var(--panel);min-width:0}
-.panel-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding:9px 12px;border-bottom:1px solid var(--line)}
-.panel-h h2{font-size:16px;letter-spacing:0;margin:0;font-weight:650}
-.panel-h p{margin:0;font:12.5px var(--mono);color:var(--mut)}
-.panel table{font-size:14.5px;background:transparent}
-.panel th,.panel td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:baseline}
-.panel thead th{background:transparent;color:var(--mut);font-weight:500;font-size:12.5px}
-.panel tbody tr:hover{background:var(--panel2)}
-.panel tbody tr:last-child td{border-bottom:0}
-.panel td.days{font:600 22px/1.1 var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;width:1%}
-.panel td.days small{display:block;font:500 11.5px var(--mono);color:var(--mut);margin-top:2px}
-.panel td.date{font-size:13px;color:var(--mut)}
-.panel .co{font-weight:650}
-.panel td.co{white-space:nowrap}
-.panel.prices td.co{white-space:normal}
-.panel td.cat{white-space:nowrap;font-size:13px;color:var(--mut)}
-.panel td.price{min-width:11em}
-html.term .modehint{display:none}
-.panel .amt{float:left;line-height:1.5}
-.panel .unit{display:block;overflow:hidden;line-height:1.6}
-.panel .src{font:12.5px var(--mono);color:var(--mut)}
-.panel a.src{display:inline-block;margin-top:2px}
-.panel .amt{min-width:7.5ch;font-size:14.5px}
-.panel .unit{font-size:13.5px;color:var(--mut)}
-.panel td.move{font:600 13px var(--mono);white-space:nowrap;text-align:right}
-.panel.chg thead{display:none}
-.panel.chg table,.panel.chg tbody{display:block}
-.panel.chg tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:8px 10px;border-bottom:1px solid var(--line)}
-.panel.chg tr:last-child{border-bottom:0}
-.panel.chg td{display:block;padding:0;border:0}
-.panel.chg td.what{grid-column:1/-1;grid-row:2}
-.tools{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:9px 12px;border-bottom:1px solid var(--line)}
-.tools input{font:15px var(--mono);color:var(--fg);background:var(--bg);border:1px solid var(--mut);border-radius:2px;padding:8px 10px;flex:1 1 180px;min-width:0}
-.tools input::placeholder{color:var(--mut);opacity:1}
-.sortset{display:flex;align-items:center;gap:6px;font:12.5px var(--mono);color:var(--mut)}
-.sortset button{all:unset;box-sizing:border-box;cursor:pointer;min-height:36px;padding:0 10px;display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:2px;font:500 13px var(--mono);color:var(--fg)}
-.sortset button span{margin-left:5px}
-.sortset button span:empty{display:none}
-.sortset button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-.sortset button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
-.panel-f{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 14px;padding:9px 12px;border-top:1px solid var(--line);font:12.5px var(--mono);color:var(--mut)}
-.panel-f button{all:unset;box-sizing:border-box;cursor:pointer;min-height:36px;padding:0 12px;display:inline-flex;align-items:center;border:1px solid var(--fg);border-radius:2px;font:600 13px var(--mono);color:var(--fg)}
-.panel-f button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
-.locked td.n{font:600 22px/1.1 var(--mono);text-align:right;width:1%;white-space:nowrap}
-.locked .bar{display:block;height:.7em;width:6.5em;background:repeating-linear-gradient(90deg,var(--mut) 0 6px,transparent 6px 9px);opacity:.55;margin-top:5px}
-.locked td.lock{font:12.5px var(--mono);color:var(--mut);white-space:nowrap;text-align:right}
-.locked .panel-f a{color:var(--fg);display:inline-block;padding:5px 0}
-.term-note{font:12.5px/1.6 var(--mono);color:var(--mut);margin:0;padding:0 0 28px}
+/* ---------- TERMINAL */
+.t{--bg:#04070d;--panel:#080c15;--row:#0e1422;--line:#1a2438;--soft:#111827;--fg:#d3dae8;--dim:#8793ad;--hi:#fff;--red:#ff5d52;--amb:#ffb224;--grn:#37d283;
+font:13px/1.4 var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-feature-settings:"zero";color:var(--fg);background:var(--bg);letter-spacing:0}
+html.term,html.term body{overflow:hidden;background:#04070d}
+html.term .top,html.term .dhero,html.term #pitch-view,html.term footer,html.term .skip{display:none}
+html.term #terminal-view{display:grid;position:fixed;inset:0;height:100vh;height:100dvh;grid-template-rows:34px 30px minmax(0,1fr) 34px;z-index:20}
+html.term .rail{position:fixed;top:0;right:0;z-index:40;background:none;border:0;box-shadow:none}
+html.term .rail .wrap{display:flex;min-height:34px;padding:0 12px;gap:0;max-width:none}
+html.term .lcd,html.term .railhint,html.term .swl-t{display:none}
+html.term .swbox{gap:9px}
+html.term .swl{font-size:11px;letter-spacing:.1em;color:#8793ad}
+html.term .psw{width:58px;height:24px;border-radius:5px;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(0,0,0,.5)}
+html.term .psw:focus-visible{outline:2px solid #d3dae8;outline-offset:2px}
+html.term .psw .slot{left:4px;right:4px;top:4px;bottom:4px;border-radius:3px}
+html.term .psw .knob{top:2px;left:3px;width:26px;height:18px;border-radius:3px;box-shadow:inset 0 1px 0 #fff,0 1px 0 #69645a,0 2px 3px rgba(0,0,0,.6)}
+html.term .psw .knob::before{top:4px;bottom:4px;width:9px;margin-left:-4px}
+html.term .psw[aria-checked="true"] .knob{transform:translateX(26px)}
+html.term .psw:active .knob{top:3px}
+.t a{color:var(--fg);text-underline-offset:2px}
+.t a:hover{color:var(--hi)}
+.t :focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
+.t kbd{font:600 10.5px/1 var(--mono);background:var(--fg);color:var(--bg);padding:2px 4px;border-radius:1px;letter-spacing:0}
+.t .u-hot{color:var(--red)}.t .u-warm{color:var(--amb)}.t .p-up{color:var(--grn)}.t .p-down{color:var(--red)}
+.t .passed{display:none}
+.t-status{display:flex;align-items:stretch;padding:0 150px 0 0;border-bottom:1px solid var(--line);background:var(--panel);font-size:12px;letter-spacing:.06em;white-space:nowrap;overflow:hidden;text-transform:uppercase;color:var(--dim)}
+.t-status>*{display:flex;align-items:center;padding:0 14px;border-right:1px solid var(--line)}
+.t-brand{color:var(--hi);font-weight:600;letter-spacing:.1em}
+.t-brand .sm{display:none}
+.t-clock{color:var(--hi);min-width:15ch}
+.t-status b{color:var(--hi);font-weight:600}
+.t-status .sep{padding:0 7px;border:0;color:var(--dim)}
+.t-ticker{display:flex;align-items:stretch;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.04em;overflow:hidden;text-transform:uppercase}
+#t-pause{all:unset;box-sizing:border-box;flex:none;cursor:pointer;width:68px;border-right:1px solid var(--line);background:var(--panel);color:var(--dim);font:600 10.5px/1 var(--mono);letter-spacing:.1em;display:flex;align-items:center;justify-content:center}
+#t-pause:hover{color:var(--hi)}
+.t-tape{flex:1;min-width:0;overflow:hidden;display:flex;align-items:center}
+.t-run{display:inline-flex;white-space:nowrap;animation:t-tick var(--dur,70s) linear infinite}
+.t-tape:hover .t-run,.t-ticker.paused .t-run{animation-play-state:paused}
+@keyframes t-tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.t-it{padding:0 20px;border-right:1px solid var(--line);color:var(--dim)}
+.t-it b{color:var(--hi);font-weight:600}
+.t-it .d{font-weight:600;color:var(--fg)}
+.t-it.u-hot .d{color:var(--red)}.t-it.u-warm .d{color:var(--amb)}
+.t-it.u-hot,.t-it.u-warm{color:var(--dim)}
+.t-grid{display:grid;grid-template-columns:26fr 46fr 28fr;gap:1px;background:var(--line);min-height:0}
+.t-col{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:1px;min-height:0;min-width:0;background:var(--line)}
+.t-panel{background:var(--panel);display:flex;flex-direction:column;min-height:0;min-width:0}
+.t-panel:focus{outline:0}
+.t-ph{flex:none;display:flex;justify-content:space-between;align-items:center;gap:10px;height:26px;padding:0 10px;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.t-ph h2{font:600 11px/1 var(--mono);letter-spacing:.1em;margin:0;color:var(--fg);display:flex;gap:8px;align-items:center;max-width:none}
+.t-pb{flex:1;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.t-pb::-webkit-scrollbar{width:8px;height:8px}.t-pb::-webkit-scrollbar-thumb{background:var(--line)}
+html[data-p="1"] .p-prices .t-ph,html[data-p="2"] .p-deadlines .t-ph,html[data-p="3"] .p-changes .t-ph,html[data-p="4"] .p-locked .t-ph{background:var(--fg);color:var(--bg)}
+html[data-p="1"] .p-prices .t-ph h2,html[data-p="2"] .p-deadlines .t-ph h2,html[data-p="3"] .p-changes .t-ph h2,html[data-p="4"] .p-locked .t-ph h2{color:var(--bg)}
+html[data-p="1"] .p-prices .t-ph kbd,html[data-p="2"] .p-deadlines .t-ph kbd,html[data-p="3"] .p-changes .t-ph kbd,html[data-p="4"] .p-locked .t-ph kbd{background:var(--bg);color:var(--fg)}
+.t-empty{margin:0;padding:22px 10px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;font-size:12px}
+.t-empty::before{content:"> ";color:var(--fg)}
+.t ol,.t ul{list-style:none;margin:0;padding:0}
+.t p{margin:0}
+/* deadlines */
+.t-dl{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 14px;padding:16px 12px 16px 10px;border-bottom:1px solid var(--line)}
+.t-dl:hover{background:var(--row)}
+.t-days{text-align:right}
+.t-days b{display:block;font:600 58px/.86 var(--mono);letter-spacing:-.06em;color:var(--hi)}
+.t-dl.u-hot .t-days b{color:var(--red)}.t-dl.u-warm .t-days b{color:var(--amb)}
+.t-dl.u-hot,.t-dl.u-warm{color:var(--fg)}
+.t-days span{display:block;font-size:10.5px;letter-spacing:.14em;color:var(--dim);margin-top:8px}
+.t-dlh{display:flex;justify-content:space-between;gap:8px;margin:0 0 5px;text-transform:uppercase;letter-spacing:.04em}
+.t-dlh strong{color:var(--hi);font-weight:600}
+.t-dlh time{color:var(--dim);white-space:nowrap}
+.t-what{color:var(--fg);line-height:1.45;margin:0 0 7px}
+.t-src,.t-also,.t-prf{font-size:11.5px;color:var(--dim);letter-spacing:.03em;line-height:1.55}
+.t-src,.t-prf{text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t-prf .hash{text-transform:none;letter-spacing:0}
+.t-also{margin-top:5px}
+.t-hz{padding:14px 12px 16px 10px;border-bottom:1px solid var(--line)}
+.t-hz h3{font:600 11px/1 var(--mono);letter-spacing:.1em;color:var(--dim);margin:0 0 12px;text-transform:uppercase}
+.t-hzr{display:grid;grid-template-columns:11ch minmax(0,1fr) 4ch;gap:10px;align-items:center;height:20px;font-size:11.5px;text-transform:uppercase;color:var(--dim)}
+.t-hzr .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--fg)}
+.t-hzr .n{text-align:right;font-weight:600;color:var(--hi)}
+.t-hzr.u-hot .n{color:var(--red)}.t-hzr.u-warm .n{color:var(--amb)}
+.t-hzt{position:relative;height:9px;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/25% 100%;border-right:1px solid var(--line)}
+.t-hzb{position:absolute;left:0;top:3px;height:3px;width:var(--w,0%);max-width:100%;background:var(--fg)}
+.t-hzb::after{content:"";position:absolute;right:-1px;top:-3px;width:2px;height:9px;background:inherit}
+.t-hzr.u-hot .t-hzb{background:var(--red)}.t-hzr.u-warm .t-hzb{background:var(--amb)}
+.t-hzs{display:grid;grid-template-columns:11ch minmax(0,1fr) 4ch;gap:10px;font-size:10.5px;color:var(--dim);margin-top:5px;letter-spacing:.04em}
+.t-hzs div{position:relative;height:14px}
+.t-hzs div span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.t-hzs div span:first-child{transform:none}.t-hzs div span:last-child{transform:translateX(-100%)}
+.t-cov{padding:14px 12px 16px 10px}
+.t-cov h3{font:600 11px/1 var(--mono);letter-spacing:.1em;color:var(--dim);margin:0 0 10px;text-transform:uppercase}
+.t-cov dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;margin:0;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--dim)}
+.t-cov dt,.t-cov dd{margin:0}
+.t-cov dd{text-align:right;color:var(--hi);font-weight:600}
+.t-cov .sum{border-top:1px solid var(--line);padding-top:5px;margin-top:3px;color:var(--fg)}
+/* price board */
+.t-cmd{flex:none;display:flex;align-items:center;gap:8px;height:34px;padding:0 10px;border-bottom:1px solid var(--line);cursor:text}
+.t-cmd:focus-within{background:var(--row);box-shadow:inset 0 0 0 1px var(--fg)}
+.t-cmd label{color:var(--hi);font-weight:600}
+.t-cmd input{all:unset;flex:1;min-width:0;height:32px;font:13px/32px var(--mono);color:var(--hi);caret-color:var(--hi);text-transform:uppercase;letter-spacing:.02em}
+.t-cmd input::placeholder{color:var(--dim);opacity:1}
+.t-cmd input::-webkit-search-cancel-button{display:none}
+.t-cmd .hint{color:var(--dim);font-size:11px;letter-spacing:.08em;white-space:nowrap}
+table.t-tb{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12.5px;background:transparent}
+.t-tb th{position:sticky;top:0;z-index:1;background:var(--panel);text-align:left;text-transform:uppercase;padding:0 8px;height:24px;border-bottom:1px solid var(--line);font:600 10.5px/1 var(--mono);letter-spacing:.1em;color:var(--dim);white-space:nowrap;overflow:hidden}
+.t-tb td{padding:0 8px;height:24px;border-bottom:1px solid var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:middle;font-family:var(--mono);font-size:12.5px}
+.t-tb tbody tr:hover{background:var(--row)}
+.t-tb th button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;height:24px;color:inherit}
+.t-tb th button:hover{color:var(--hi)}
+.t-tb th button::after{content:""}
+.t-tb th[aria-sort="ascending"] button,.t-tb th[aria-sort="descending"] button{color:var(--hi)}
+.t-tb th[aria-sort="ascending"] button::after{content:"\25B2";font-size:8px}
+.t-tb th[aria-sort="descending"] button::after{content:"\25BC";font-size:8px}
+.t-tb .c-tool{width:20%;padding-left:10px}.t-tb .c-cat{width:23%}.t-tb .c-price{width:11%;text-align:right}.t-tb .c-chk{width:66px}.t-tb .c-src{width:48px;text-align:right;padding-right:10px}
+.t-tb td.c-tool a{color:var(--hi);text-decoration:none;text-transform:uppercase;font-weight:600}
+.t-tb td.c-tool a:hover{text-decoration:underline}
+.t-tb td.c-cat{color:var(--dim);text-transform:uppercase;font-size:11.5px;letter-spacing:.02em}
+.t-tb td.c-price{color:var(--hi);font-weight:600}
+.t-tb td.c-price.np{color:var(--dim);font-weight:400}
+.t-tb td.c-plan,.t-tb td.c-model,.t-tb td.c-free{color:var(--dim)}
+.t-tb td.c-chk{color:var(--dim);text-transform:uppercase}
+.t-tb .c-model,.t-tb .c-free{display:none}
+.t-pf{flex:none;height:24px;display:flex;align-items:center;padding:0 10px;border-top:1px solid var(--line);font-size:10.5px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase;white-space:nowrap;overflow:hidden}
+/* changes */
+.t-ch{padding:10px 10px 11px;border-bottom:1px solid var(--line)}
+.t-ch:hover{background:var(--row)}
+.t-chh{display:flex;gap:10px;align-items:baseline;text-transform:uppercase;letter-spacing:.04em;margin:0 0 4px}
+.t-chh time{color:var(--dim);white-space:nowrap}
+.t-chh strong{color:var(--hi);font-weight:600}
+.t-chh .mv{margin-left:auto;font-weight:600;white-space:nowrap;color:var(--dim)}
+.t-chh .mv.p-up{color:var(--grn)}.t-chh .mv.p-down{color:var(--red)}
+.t-ch .t-what{margin:0 0 5px}
+/* locked */
+.t-lk{display:grid;grid-template-columns:3ch minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:8px 10px;border-bottom:1px solid var(--line)}
+.t-lk b{font:600 20px/1 var(--mono);color:var(--hi);text-align:right}
+.t-lk .lb{text-transform:uppercase;letter-spacing:.04em;line-height:1.35}
+.t-blur{display:block;filter:blur(3.2px);color:var(--hi);user-select:none;-webkit-user-select:none;letter-spacing:.08em;font-size:13px;font-weight:600;margin-top:3px}
+.t-lock{font-size:10px;letter-spacing:.12em;color:var(--dim);border:1px solid var(--line);padding:2px 5px;white-space:nowrap}
+.t-access{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;padding:10px}
+.t-access span{font-size:11px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+.t-access a{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 12px;background:var(--fg);color:var(--bg);font-weight:600;letter-spacing:.08em;text-decoration:none;text-transform:uppercase;font-size:12px;white-space:nowrap}
+.t-access a:hover{background:var(--hi);color:var(--bg)}
+.t-access a:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+.t-access a kbd{background:var(--bg);color:var(--fg)}
+/* key bar */
+.t-keys{display:flex;align-items:stretch;border-top:1px solid var(--line);background:var(--panel);font-size:12px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+.t-keys button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:8px;padding:0 16px 0 10px;border-right:1px solid var(--line);color:var(--fg)}
+.t-keys button:hover{background:var(--row);color:var(--hi)}
+.t-keys button:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}
+.t-keys button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.t-keys button[aria-pressed="true"] kbd{background:var(--bg);color:var(--fg)}
+.t-note{margin-left:auto;display:flex;align-items:center;padding:0 12px;color:var(--dim);font-size:10.5px;letter-spacing:.08em;overflow:hidden}
+/* the flip: one 600 ms transition (skipped with reduced motion) */
+#crt{position:fixed;inset:0;z-index:60;pointer-events:none;display:none}
+#crt.on{display:block}
+#crt::before,#crt::after{content:"";position:absolute;left:0;right:0;height:50.2%;background:#000;transform:scaleY(0)}
+#crt::before{top:0;transform-origin:50% 0}#crt::after{bottom:0;transform-origin:50% 100%}
+#crt i{position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:#fff;box-shadow:0 0 22px 4px rgba(255,255,255,.8);opacity:0}
+#crt.shut::before,#crt.shut::after{animation:crt-shut .23s .1s cubic-bezier(.55,0,.9,.35) forwards}
+#crt.shut i{animation:crt-line .23s .1s ease-in forwards}
+#crt.open::before,#crt.open::after{transform:scaleY(1);animation:crt-open .27s cubic-bezier(.2,.7,.2,1) forwards}
+#crt.open i{opacity:1;animation:crt-dot .13s ease-in forwards}
+@keyframes crt-shut{to{transform:scaleY(1)}}
+@keyframes crt-line{0%{opacity:0}70%{opacity:.25}100%{opacity:1}}
+@keyframes crt-open{to{transform:scaleY(0)}}
+@keyframes crt-dot{to{transform:scaleX(0);opacity:0}}
+html.booting .t-status,html.booting .t-ticker,html.booting .t-panel,html.booting .t-keys{animation:t-boot .24s cubic-bezier(.2,.7,.2,1) both}
+html.booting .t-grid,html.booting .t-col{background:var(--bg)}
+html.booting .t-ticker{animation-delay:.03s}html.booting .p-deadlines{animation-delay:.06s}html.booting .p-prices{animation-delay:.1s}
+html.booting .p-changes{animation-delay:.14s}html.booting .p-locked{animation-delay:.18s}html.booting .t-keys{animation-delay:.2s}
+@keyframes t-boot{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+html.waking .top,html.waking .dhero,html.waking .rail,html.waking #pitch-view,html.waking footer{animation:t-wake .27s ease-out both}
+@keyframes t-wake{from{opacity:0}to{opacity:1}}
+@media (min-width:1700px){
+  .t-grid{grid-template-columns:22fr 55fr 23fr}
+  .t-tb .c-model,.t-tb .c-free{display:table-cell}
+  .t-tb .c-tool{width:15%}.t-tb .c-cat{width:17%}.t-tb .c-price{width:8%}.t-tb .c-plan{width:20%}.t-tb .c-model{width:auto}.t-tb .c-free{width:14%}
+  .t{font-size:13.5px}.t-tb,.t-tb td{font-size:13px}
+  .t-tb td,.t-tb th{height:26px}
+}
+@media (max-width:1099px){
+  html.term #terminal-view{grid-template-rows:auto 30px minmax(0,1fr) auto}
+  .t-status{display:grid;grid-template-columns:auto auto 1fr;padding:0;font-size:11px;letter-spacing:.05em}
+  .t-status>*{height:28px;padding:0 10px}
+  .t-status .t-brand{padding-left:10px}
+  .t-brand .lg{display:none}.t-brand .sm{display:inline}
+  .t-clock{min-width:0;border-right:0}
+  .t-status .t-date,.t-upd .lg{display:none}
+  .t-status .t-counts{grid-column:1/3;grid-row:2;border-top:1px solid var(--line);border-right:0}
+  .t-status .t-upd{grid-column:3;grid-row:2;border-top:1px solid var(--line);border-right:0;justify-content:flex-end}
+  html.term .rail .wrap{min-height:28px;padding:0 8px}
+  html.term .swl-p{display:none}
+  .t-grid{display:block;background:var(--panel)}
+  .t-col{display:contents}
+  .t-panel{display:none;height:100%}
+  html[data-p="1"] .p-prices,html[data-p="2"] .p-deadlines,html[data-p="3"] .p-changes,html[data-p="4"] .p-locked{display:flex}
+  .t-keys{padding-bottom:env(safe-area-inset-bottom)}
+  .t-keys button{flex:1 1 0;min-width:0;height:52px;flex-direction:column;justify-content:center;gap:5px;padding:0 2px;font-size:10.5px;letter-spacing:.06em}
+  .t-keys .k-esc,.t-note{display:none}
+  .t-keys button:last-of-type{border-right:0}
+  .t-cmd .hint{display:none}
+  .t-dl{grid-template-columns:86px minmax(0,1fr);padding:16px 12px 16px 8px}
+  .t-days b{font-size:50px}
+  .t-tb thead{display:none}
+  .t-tb,.t-tb tbody{display:block}
+  .t-tb tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 10px;padding:7px 10px 8px;border-bottom:1px solid var(--line)}
+  .t-tb tr[hidden]{display:none}
+  .t-tb td{display:block;height:auto;padding:0!important;border:0;font-size:13px;width:auto!important}
+  .t-tb td.c-tool{grid-column:1;grid-row:1}
+  .t-tb td.c-price{grid-column:2;grid-row:1;text-align:right}
+  .t-tb td.c-plan{grid-column:1/-1;grid-row:2;font-size:12px;white-space:normal}
+  .t-tb td.c-cat{grid-column:1;grid-row:3;font-size:11px;letter-spacing:.04em}
+  .t-tb td.c-chk{grid-column:2;grid-row:3;font-size:11px;text-align:right}
+  .t-tb td.c-chk::before{content:"CHK ";}
+  .t-tb td.c-src{display:none}
+  .t-tb td.c-tool a{display:inline-block;padding:2px 0}
+  .t-keys .lg{display:none}
+  .t-pf{white-space:normal;height:auto;padding:6px 10px;line-height:1.5}
+}
 @media (max-width:900px){
-  .dhero .wrap,.pcta .wrap{grid-template-columns:1fr;gap:26px;align-items:start}
-  .term-grid{grid-template-columns:1fr}
+  .dhero .wrap,.pcta .wrap{grid-template-columns:1fr;gap:22px;align-items:start}
+  .rail .wrap{grid-template-columns:1fr;justify-items:center;gap:14px;padding-top:22px;padding-bottom:20px}
+  .lcd{justify-content:center;text-align:center;order:2}
+  .lcd .h{text-align:center}
+  .railhint{display:none}
 }
 @media (max-width:700px){
-  .dhero{padding:34px 0 36px}
-  .dhero h1{font-size:42px}
-  .dhero .sub,.pcta p{font-size:17px}
-  .modebar .wrap{gap:0;padding-top:14px;padding-bottom:14px}
-  .modebar .wrap::before,.modebar .wrap::after{display:none}
-  .switch{flex:1 1 100%;height:64px;font-size:17px}
-  .switch .key{display:none}
-  .term-grid{padding:14px 0 20px;gap:12px}
-  .term-grid>div{gap:12px}
-  .panel.prices thead{display:none}
-  .panel.prices table,.panel.prices tbody{display:block}
-  .panel.prices tr[hidden]{display:none}
-  .panel.prices td.price{min-width:0}
-  .panel .amt{float:none}.panel .unit{display:inline}
-  html.term .dhero{padding:18px 0 16px}
-  html.term .dhero h1{font-size:24px;letter-spacing:-.02em;line-height:1.15}
-  html.term .dhero .wrap>div{display:none}
-  .panel td.cat{white-space:normal}
-  .panel.prices tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 10px;padding:8px 12px;border-bottom:1px solid var(--line)}
-  .panel.prices td{display:block;padding:0;border:0}
-  .panel.prices td.co{grid-column:1;white-space:normal}
-  .panel.prices td.cat{grid-column:1;grid-row:2;font-size:13px;color:var(--mut)}
-  .panel.prices td.price{grid-column:1/-1;grid-row:3}
-  .panel.prices td.date{grid-column:2;grid-row:1;text-align:right}
-  .panel.prices td.link{grid-column:2;grid-row:2;text-align:right}
-  .panel .amt{min-width:0;text-align:left}
-  .panel td.days{font-size:20px}
-  .locked td.lock{display:none}
+  .dhero{padding:34px 0 44px}
+  .dhero h1{font-size:44px}
+  .dhero .sub,.pcta p,.draft .sec .intro{font-size:17px}
+  .dmeta{font-size:12px;gap:2px 16px;margin-bottom:8px}
+  .draft .sec,.pcta{padding:56px 0}
+  .draft .cols>div,.draft .cols>div:nth-child(3){padding:18px 0 6px}
+  .swbox{gap:14px}
+  .draft .btn{display:block;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){
-  .draft *,.draft *::before,.draft *::after{transition:none!important;animation:none!important}
-  ::view-transition-old(root),::view-transition-new(root){animation:none!important}
+  .t-run{animation:none}
+  .t-run .dup{display:none}
+  .t-tape{overflow-x:auto}
+  .psw .knob{transition:none}
+  #crt{display:none!important}
+  html.booting *,html.waking *{animation:none!important}
 }
 </style><script>(function(){var d=document.documentElement;d.className+=' js';if(location.hash==='#terminal')d.className+=' term';})();</script>
 </head><body class="draft">
@@ -380,6 +538,8 @@ html.term .modehint{display:none}
 <nav aria-label="Main"><a href="../pricing-index/">Price index</a><a href="../category/">Cheapest by job</a><a href="../deadlines/">Deadlines</a><a href="../how-we-verify/">How we check</a></nav></div></header>
 <div class="status"><div class="wrap"><span><b>92</b> tools read daily</span><span><b>80</b> prices checked</span><span><b>3</b> open deadlines</span><span>Next: <b>Clay</b> in <b>11</b> days</span><span>Updated <b>20 Dec 2026</b></span></div></div>
 <main id="main"><section class="dhero"><div class="wrap">
+<p class="dmeta"><span><b>92</b> tools read daily</span><span><b>80</b> prices checked</span>
+<span><b>3</b> open deadlines</span><span>updated <b>20 Dec 2026</b></span></p>
 <h1>Know when your rivals’ customers can be won.</h1>
 <div><p class="sub">We track about 90 AI sales tools every day: <b>prices, plans, deadlines</b> and
 <b>new pages that attack you</b>. Every change comes with saved proof.</p>
@@ -387,14 +547,16 @@ html.term .modehint{display:none}
 <p class="after">Free, with no commitment.</p></div>
 </div></section>
 
-<div class="modebar"><div class="wrap">
-<button type="button" class="switch" id="mode" role="switch" aria-checked="false" aria-label="Terminal mode: show the live public data" aria-describedby="mode-hint">
-<span class="thumb" aria-hidden="true"></span><span class="opt opt-p">PITCH</span><span class="opt opt-t">TERMINAL</span></button>
+<div class="rail" id="rail"><div class="wrap">
+<p class="lcd" id="lcd"><span class="h">Next deadlines</span><span class="u-hot" data-date="2026-12-31"><b>Clay</b> <span class="d" data-days="d">11D</span></span><span class="u-hot" data-date="2026-12-31"><b>Lavender</b> <span class="d" data-days="d">11D</span></span><span class="u-warm" data-date="2027-01-31"><b>Salesloft</b> <span class="d" data-days="d">42D</span></span></p>
+<div class="swbox"><span class="swl swl-p" aria-hidden="true">PITCH</span>
+<button type="button" class="psw" id="mode" role="switch" aria-checked="false" aria-label="Terminal mode: the live public data" aria-describedby="railhint">
+<span class="slot" aria-hidden="true"></span><span class="knob" aria-hidden="true"></span></button>
+<span class="swl swl-t" aria-hidden="true">TERMINAL</span><span class="led" aria-hidden="true"></span></div>
+<p class="railhint" id="railhint">Flip the switch to see the <b>live data</b> behind this page.</p>
 </div></div>
-<p class="modehint" id="mode-hint">Pitch shows what you get. Terminal shows the live public data.</p>
-<noscript><style>.modebar,.modehint{display:none}</style></noscript>
 
-<div class="view" id="pitch-view">
+<div id="pitch-view">
 <section class="sec" aria-labelledby="get-h"><div class="wrap">
 <h2 id="get-h">What you get</h2>
 <p class="intro">A short report for your sales team. It covers the rivals you name, and only what we can show on their own pages.</p>
@@ -427,7 +589,7 @@ html.term .modehint{display:none}
 <dt>SHA-256</dt><dd><code>1626360bf9d410c7819fd0f35c3dcd7c661a5c96e465cf414b779b4985cc7e80</code></dd>
 <dt>Price</dt><dd>Clay: $50 a month (Flex, monthly billing only), checked 2026-12-20</dd>
 </dl></div>
-<p style="margin-top:18px"><a href="../how-we-verify/">How we check, in full</a></p>
+<p style="margin-top:20px"><a href="../how-we-verify/">How we check, in full</a></p>
 </div></section>
 
 <section class="pcta" aria-labelledby="cta-h"><div class="wrap">
@@ -437,297 +599,478 @@ html.term .modehint{display:none}
 </div></section>
 </div>
 
-<div class="view" id="terminal-view"><div class="wrap">
-<div class="term-grid">
-<div><section class="panel" aria-labelledby="t-dl"><div class="panel-h"><h2 id="t-dl">Deadline countdown</h2>
-<p>3 open</p></div>
-<table><thead><tr><th scope="col" style="text-align:right">Left</th><th scope="col">Company, what ends, source</th></tr></thead>
-<tbody><tr><td class="days u-hot">11<small>days left</small></td>
-<td><span class="co">Clay</span> <span class="src">31 Dec 2026</span><br>
-The free, limited-time access to modern-plan features on legacy plans ends.<br>
-<a class="src" href="https://university.clay.com/docs/legacy-plans" rel="nofollow noopener">Source: university.clay.com</a></td></tr><tr><td class="days u-hot">11<small>days left</small></td>
-<td><span class="co">Lavender</span> <span class="src">31 Dec 2026</span><br>
-“The email coach retires December 31, 2026”<br>
-<a class="src" href="https://lavender.ai/coach" rel="nofollow noopener">Source: lavender.ai</a></td></tr><tr><td class="days u-warm">42<small>days left</small></td>
-<td><span class="co">Salesloft</span> <span class="src">31 Jan 2027</span><br>
-“Salesloft is retiring Drift, its conversational marketing product, on January 31, 2027.”<br>
-<a class="src" href="https://help.salesloft.com/s/article/Drift-Sunset-FAQ" rel="nofollow noopener">Source: help.salesloft.com</a></td></tr></tbody></table></section><section class="panel chg" aria-labelledby="t-ch"><div class="panel-h"><h2 id="t-ch">Latest confirmed changes</h2>
-<p>4 shown</p></div>
-<table><thead><tr><th scope="col">Date</th><th scope="col">Company, what changed, source</th><th scope="col" style="text-align:right">Type</th></tr></thead>
-<tbody><tr><td class="date">16 Dec 2026</td>
-<td class="what"><span class="co">Regie.ai</span><br>Credit prices now shown before enrichment runs<br>
-<a class="src" href="https://regie.ai/pricing" rel="nofollow noopener">Source: regie.ai</a></td>
-<td class="move ">change</td></tr><tr><td class="date">08 Dec 2026</td>
-<td class="what"><span class="co">Clay</span><br>Flex plan introduced at $50 a month<br>
-<a class="src" href="https://www.clay.com/pricing" rel="nofollow noopener">Source: clay.com</a></td>
-<td class="move ">new plan</td></tr><tr><td class="date">by 07 Dec 2026</td>
-<td class="what"><span class="co">Valley</span><br>Self-serve price cut to $149 a month (was $500 for the first seat)<br>
-<a class="src" href="https://www.joinvalley.co/pricing" rel="nofollow noopener">Source: joinvalley.co</a></td>
-<td class="move p-down">▼ price cut</td></tr><tr><td class="date">07 Dec 2026</td>
-<td class="what"><span class="co">Monaco</span><br>Pricing explained publicly: $10,000 upfront, then usage<br>
-<a class="src" href="https://www.monaco.com/pricing" rel="nofollow noopener">Source: monaco.com</a></td>
-<td class="move ">change</td></tr></tbody></table></section><section class="panel locked" aria-labelledby="t-lk"><div class="panel-h"><h2 id="t-lk">Found this week, not public</h2>
-<p>counts only</p></div>
-<table><tbody><tr><td class="n">2</td><td>pricing pages showing two versions<span class="bar" aria-hidden="true"></span></td>
-<td class="lock">names hidden</td></tr><tr><td class="n">1</td><td>new comparison page this week<span class="bar" aria-hidden="true"></span></td>
-<td class="lock">names hidden</td></tr><tr><td class="n">1</td><td>wrong price claim found this week<span class="bar" aria-hidden="true"></span></td>
-<td class="lock">names hidden</td></tr><tr><td class="n">1</td><td>new page not linked yet, found this week<span class="bar" aria-hidden="true"></span></td>
-<td class="lock">names hidden</td></tr></tbody></table>
-<div class="panel-f"><span>Names and details for clients.</span><a href="https://trackcompetition.com">Get a free report on your 5 rivals</a></div></section></div>
-<div><section class="panel prices" aria-labelledby="t-pr"><div class="panel-h"><h2 id="t-pr">Entry prices</h2>
-<p>80 checked against each company's own pricing page</p></div>
-<div class="tools"><input id="pt-q" type="search" placeholder="Search company or category" aria-label="Search company or category">
-<div class="sortset" role="group" aria-label="Sort the price table"><span>Sort</span>
-<button type="button" data-sort-by="name" aria-pressed="true">Name<span>↑</span></button>
-<button type="button" data-sort-by="cat" aria-pressed="false">Category<span></span></button>
-<button type="button" data-sort-by="price" aria-pressed="false">Price<span></span></button></div></div>
-<table><thead><tr><th scope="col">Company</th><th scope="col">Category</th><th scope="col">Entry price, as published</th>
-<th scope="col">Checked</th><th scope="col">Proof</th></tr></thead><tbody id="pt-body"><tr data-name="11x" data-cat="AI sales agents" data-price="00000002417.00">
-<td class="co"><a href="../company/11x/">11x</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$2,417</span> <span class="unit">a month (Inbound Chat, billed annually)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://11x.ai/products/julian/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="1mind" data-cat="AI sales agents" data-price="zz">
-<td class="co"><a href="../company/1mind/">1mind</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.1mind.com/" rel="nofollow noopener">Source</a></td></tr><tr data-name="actively ai" data-cat="AI sales agents" data-price="zz">
-<td class="co"><a href="../company/actively-ai/">Actively AI</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.actively.ai/" rel="nofollow noopener">Source</a></td></tr><tr data-name="aisdr" data-cat="AI sales agents" data-price="00000000001.50">
-<td class="co"><a href="../company/aisdr/">AiSDR</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$1.50</span> <span class="unit">per person prospected</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://aisdr.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="alta" data-cat="AI sales agents" data-price="zz">
-<td class="co"><a href="../company/alta/">Alta</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.altahq.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="amplemarket" data-cat="Sales engagement" data-price="00000000600.00">
-<td class="co"><a href="../company/amplemarket/">Amplemarket</a></td><td class="cat">Sales engagement</td>
-<td class="price"><span class="amt">$600</span> <span class="unit">a month (Startup, 2 users, annual term)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.amplemarket.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="apollo.io" data-cat="Sales engagement" data-price="00000000049.00">
-<td class="co"><a href="../company/apollo-io/">Apollo.io</a></td><td class="cat">Sales engagement</td>
-<td class="price"><span class="amt">$49</span> <span class="unit">per seat a month (Basic, billed annually)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.apollo.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="artisan" data-cat="AI sales agents" data-price="00000000250.00">
-<td class="co"><a href="../company/artisan/">Artisan</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$250</span> <span class="unit">a month (Intern, billed annually)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.artisan.co/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="bettercontact" data-cat="Data and enrichment" data-price="00000000015.00">
-<td class="co"><a href="../company/bettercontact/">BetterContact</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$15</span> <span class="unit">a month (Starter, 200 credits)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://bettercontact.rocks/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="bitscale" data-cat="Data and enrichment" data-price="00000000349.00">
-<td class="co"><a href="../company/bitscale/">Bitscale</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$349</span> <span class="unit">a month (Growth, billed monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.bitscale.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="clay" data-cat="Data and enrichment" data-price="00000000050.00">
-<td class="co"><a href="../company/clay/">Clay</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$50</span> <span class="unit">a month (Flex, monthly billing only)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.clay.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="cognism" data-cat="Data and enrichment" data-price="zz">
-<td class="co"><a href="../company/cognism/">Cognism</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.cognism.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="common room" data-cat="Buyer intent and website visitors" data-price="00000002500.00">
-<td class="co"><a href="../company/common-room/">Common Room</a></td><td class="cat">Buyer intent and website visitors</td>
-<td class="price"><span class="amt">$2,500</span> <span class="unit">a month (Essential, 5 seats, billed annually)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.commonroom.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="databar" data-cat="Data and enrichment" data-price="00000000099.00">
-<td class="co"><a href="../company/databar/">Databar</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$99</span> <span class="unit">a month (Build, 5,000 credits)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://databar.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="default" data-cat="Inbound and routing" data-price="00000001000.00">
-<td class="co"><a href="../company/default/">Default</a></td><td class="cat">Inbound and routing</td>
-<td class="price"><span class="amt">$12,000</span> <span class="unit">a year (Growth), plus seats from $240 per user a year</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://default.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="demandbase" data-cat="Buyer intent and website visitors" data-price="zz">
-<td class="co"><a href="../company/demandbase/">Demandbase</a></td><td class="cat">Buyer intent and website visitors</td>
-<td class="price"><span class="muted">Not public</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.demandbase.com/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="dripify" data-cat="LinkedIn automation" data-price="00000000059.00">
-<td class="co"><a href="../company/dripify/">Dripify</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$59</span> <span class="unit">per user a month (Pro, billed annually; $79 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://dripify.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="dropcontact" data-cat="Data and enrichment" data-price="zz">
-<td class="co"><a href="../company/dropcontact/">Dropcontact</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="muted">Not public</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.dropcontact.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="dux-soup" data-cat="LinkedIn automation" data-price="00000000041.25">
-<td class="co"><a href="../company/dux-soup/">Dux-Soup</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$41.25</span> <span class="unit">per seat a month (Stacked local, billed annually; $55 monthly)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.dux-soup.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="expandi" data-cat="LinkedIn automation" data-price="00000000079.00">
-<td class="co"><a href="../company/expandi/">Expandi</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$79</span> <span class="unit">per LinkedIn account a month (Solo, billed annually; $99 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://expandi.io/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="factors.ai" data-cat="Buyer intent and website visitors" data-price="00000000199.00">
-<td class="co"><a href="../company/factors-ai/">Factors.ai</a></td><td class="cat">Buyer intent and website visitors</td>
-<td class="price"><span class="amt">$199</span> <span class="unit">a month (Lite)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.factors.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="floqer" data-cat="Data and enrichment" data-price="00000000049.00">
-<td class="co"><a href="../company/floqer/">Floqer</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$49</span> <span class="unit">a month (3,630 credits)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://floqer.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="freckle" data-cat="Data and enrichment" data-price="00000000099.00">
-<td class="co"><a href="../company/freckle/">Freckle</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$99</span> <span class="unit">a month (Build, starting price)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.freckle.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="fullenrich" data-cat="Data and enrichment" data-price="00000000026.00">
-<td class="co"><a href="../company/fullenrich/">FullEnrich</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$26</span> <span class="unit">a month (Pro, 500 credits, billed annually; $29 monthly)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://fullenrich.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="gojiberry" data-cat="AI sales agents" data-price="00000000099.00">
-<td class="co"><a href="../company/gojiberry/">Gojiberry</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$99</span> <span class="unit">a month (Pro, billed monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://gojiberry.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="gong" data-cat="Calls and coaching" data-price="zz">
-<td class="co"><a href="../company/gong/">Gong</a></td><td class="cat">Calls and coaching</td>
-<td class="price"><span class="muted">Not public</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.gong.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="heyreach" data-cat="LinkedIn automation" data-price="00000000064.00">
-<td class="co"><a href="../company/heyreach/">HeyReach</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$64</span> <span class="unit">per sender a month (Growth, billed yearly; $79 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.heyreach.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="hubspot data enrichment (breeze, formerly clearbit)" data-cat="Data and enrichment" data-price="00000000020.00">
-<td class="co"><a href="../company/hubspot-data-enrichment-breeze-formerly-clearbit/">HubSpot data enrichment (Breeze, formerly Clearbit)</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$20</span> <span class="unit">per seat a month (Starter Core Seat, includes enriched data)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://legal.hubspot.com/hubspot-product-and-services-catalog" rel="nofollow noopener">Source</a></td></tr><tr data-name="instantly" data-cat="Cold email" data-price="00000000047.00">
-<td class="co"><a href="../company/instantly/">Instantly</a></td><td class="cat">Cold email</td>
-<td class="price"><span class="amt">$47</span> <span class="unit">a month (Growth, billed monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://instantly.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="jeeva ai" data-cat="AI sales agents" data-price="00000000095.00">
-<td class="co"><a href="../company/jeeva-ai/">Jeeva AI</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$95</span> <span class="unit">a month (Growth, 1 seat, billed annually)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.jeeva.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="kaspr" data-cat="Data and enrichment" data-price="00000000059.00">
-<td class="co"><a href="../company/kaspr/">Kaspr</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">€59</span> <span class="unit">per user a month (Starter)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.kaspr.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="klenty" data-cat="Sales engagement" data-price="00000000100.00">
-<td class="co"><a href="../company/klenty/">Klenty</a></td><td class="cat">Sales engagement</td>
-<td class="price"><span class="amt">$100</span> <span class="unit">a month (Business, 8,000 prospects, billed annually)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.klenty.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="la growth machine" data-cat="LinkedIn automation" data-price="00000000050.00">
-<td class="co"><a href="../company/la-growth-machine/">La Growth Machine</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">€50</span> <span class="unit">per identity a month (Basic, billed yearly; €60 monthly)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://lagrowthmachine.com/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="landbase" data-cat="AI sales agents" data-price="00000000049.00">
-<td class="co"><a href="../company/landbase/">Landbase</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$49</span> <span class="unit">a month (Personal, 1,000 credits)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://landbase.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="leadbay" data-cat="Data and enrichment" data-price="00000000016.00">
-<td class="co"><a href="../company/leadbay/">Leadbay</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$16</span> <span class="unit">a month (More, billed yearly; $20 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://leadbay.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="leadfeeder (dealfront)" data-cat="Buyer intent and website visitors" data-price="00000000079.00">
-<td class="co"><a href="../company/leadfeeder-dealfront/">Leadfeeder (Dealfront)</a></td><td class="cat">Buyer intent and website visitors</td>
-<td class="price"><span class="amt">€79</span> <span class="unit">a month (Discover, up to 50 companies, annual; €113 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.leadfeeder.com/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="leadiq" data-cat="Data and enrichment" data-price="00000000015.00">
-<td class="co"><a href="../company/leadiq/">LeadIQ</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$15</span> <span class="unit">a month (Pro, 2,400 credits a year, billed annually; $20 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://leadiq.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="leandata" data-cat="Inbound and routing" data-price="zz">
-<td class="co"><a href="../company/leandata/">LeanData</a></td><td class="cat">Inbound and routing</td>
-<td class="price"><span class="muted">Not public</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.leandata.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="lemlist" data-cat="Cold email" data-price="00000000055.00">
-<td class="co"><a href="../company/lemlist/">lemlist</a></td><td class="cat">Cold email</td>
-<td class="price"><span class="amt">$55</span> <span class="unit">a month (Email, billed yearly; $69 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.lemlist.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="linked helper" data-cat="LinkedIn automation" data-price="00000000008.25">
-<td class="co"><a href="../company/linked-helper/">Linked Helper</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$8.25</span> <span class="unit">per license a month (local storage, starting price); cloud from $16.50</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.linkedhelper.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="lusha" data-cat="Data and enrichment" data-price="00000000037.45">
-<td class="co"><a href="../company/lusha/">Lusha</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$37.45</span> <span class="unit">a month (Starter, billed annually; $49.90 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.lusha.com/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="mailshake" data-cat="Cold email" data-price="00000000029.00">
-<td class="co"><a href="../company/mailshake/">Mailshake</a></td><td class="cat">Cold email</td>
-<td class="price"><span class="amt">$29</span> <span class="unit">a month (Starter, billed monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://mailshake.com/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="marketbetter" data-cat="AI sales agents" data-price="00000000999.00">
-<td class="co"><a href="../company/marketbetter/">MarketBetter</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$999</span> <span class="unit">a month (Growth; $11,988 a year billed annually)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://marketbetter.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="meetalfred" data-cat="LinkedIn automation" data-price="00000000039.00">
-<td class="co"><a href="../company/meetalfred/">MeetAlfred</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$39</span> <span class="unit">per seat a month (LinkedIn Only, billed annually; $59 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://meetalfred.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="monaco" data-cat="AI sales agents" data-price="zw">
-<td class="co"><a href="../company/monaco/">Monaco</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$10,000</span> <span class="unit">upfront commit (1,000,000 credits)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.monaco.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="nooks" data-cat="Calls and coaching" data-price="zz">
-<td class="co"><a href="../company/nooks/">Nooks</a></td><td class="cat">Calls and coaching</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.nooks.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="ocean.io" data-cat="Data and enrichment" data-price="zz">
-<td class="co"><a href="../company/ocean-io/">Ocean.io</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://ocean.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="octave" data-cat="Sales workflows and AI" data-price="zz">
-<td class="co"><a href="../company/octave/">Octave</a></td><td class="cat">Sales workflows and AI</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.octavehq.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="origami" data-cat="AI sales agents" data-price="00000000099.00">
-<td class="co"><a href="../company/origami/">Origami</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$99</span> <span class="unit">a month (Starter)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://origami.chat/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="orum" data-cat="Calls and coaching" data-price="zz">
-<td class="co"><a href="../company/orum/">Orum</a></td><td class="cat">Calls and coaching</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.orum.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="outreach" data-cat="Sales engagement" data-price="zz">
-<td class="co"><a href="../company/outreach/">Outreach</a></td><td class="cat">Sales engagement</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.outreach.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="overloop" data-cat="Sales engagement" data-price="00000000069.00">
-<td class="co"><a href="../company/overloop/">Overloop</a></td><td class="cat">Sales engagement</td>
-<td class="price"><span class="amt">$69</span> <span class="unit">per user a month (Starter)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://overloop.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="phantombuster" data-cat="LinkedIn automation" data-price="00000000056.00">
-<td class="co"><a href="../company/phantombuster/">PhantomBuster</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$56</span> <span class="unit">a month (Start, $672 billed annually)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://phantombuster.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="prospeo" data-cat="Data and enrichment" data-price="00000000037.00">
-<td class="co"><a href="../company/prospeo/">Prospeo</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$37</span> <span class="unit">per user a month (Starter, billed yearly; $49 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://prospeo.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="qualified" data-cat="Inbound and routing" data-price="zz">
-<td class="co"><a href="../company/qualified/">Qualified</a></td><td class="cat">Inbound and routing</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.qualified.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="quickmail" data-cat="Cold email" data-price="00000000049.00">
-<td class="co"><a href="../company/quickmail/">QuickMail</a></td><td class="cat">Cold email</td>
-<td class="price"><span class="amt">$49</span> <span class="unit">a month (Starter)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://quickmail.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="rb2b" data-cat="Buyer intent and website visitors" data-price="00000000079.00">
-<td class="co"><a href="../company/rb2b/">RB2B</a></td><td class="cat">Buyer intent and website visitors</td>
-<td class="price"><span class="amt">$79</span> <span class="unit">a month (Starter, 300 resolutions)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.rb2b.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="regie.ai" data-cat="AI sales agents" data-price="00000000041.00">
-<td class="co"><a href="../company/regie-ai/">Regie.ai</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$41</span> <span class="unit">a month (Pro, 1 person, billed annually; $49 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://regie.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="relevance ai" data-cat="Sales workflows and AI" data-price="00000000019.00">
-<td class="co"><a href="../company/relevance-ai/">Relevance AI</a></td><td class="cat">Sales workflows and AI</td>
-<td class="price"><span class="amt">$19</span> <span class="unit">a month (Pro, billed annually; $29 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://relevanceai.com/docs/get-started/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="reply.io" data-cat="Sales engagement" data-price="00000000049.00">
-<td class="co"><a href="../company/reply-io/">Reply.io</a></td><td class="cat">Sales engagement</td>
-<td class="price"><span class="amt">$49</span> <span class="unit">per user a month (Email Volume, billed annually; $59 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://reply.io/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="rocketreach" data-cat="Data and enrichment" data-price="00000000033.00">
-<td class="co"><a href="../company/rocketreach/">RocketReach</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$33</span> <span class="unit">a month (Essentials, $399 billed annually; $69 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://rocketreach.co/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="salesforge" data-cat="Cold email" data-price="00000000048.00">
-<td class="co"><a href="../company/salesforge/">Salesforge</a></td><td class="cat">Cold email</td>
-<td class="price"><span class="amt">$48</span> <span class="unit">a month (Pro, billed monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.salesforge.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="saleshandy" data-cat="Cold email" data-price="00000000034.00">
-<td class="co"><a href="../company/saleshandy/">Saleshandy</a></td><td class="cat">Cold email</td>
-<td class="price"><span class="amt">$34</span> <span class="unit">a month (Starter, 1 user, billed annually; $41 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.saleshandy.com/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="salesloft" data-cat="Sales engagement" data-price="zz">
-<td class="co"><a href="../company/salesloft/">Salesloft</a></td><td class="cat">Sales engagement</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.salesloft.com/plans" rel="nofollow noopener">Source</a></td></tr><tr data-name="salesrobot" data-cat="LinkedIn automation" data-price="00000000039.00">
-<td class="co"><a href="../company/salesrobot/">SalesRobot</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$39</span> <span class="unit">per LinkedIn account a month (Basic, billed annually; $59 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.salesrobot.co/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="seamless.ai" data-cat="Data and enrichment" data-price="zz">
-<td class="co"><a href="../company/seamless-ai/">Seamless.AI</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="muted">Not public (demo only)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://seamless.ai/pricing-inquiry" rel="nofollow noopener">Source</a></td></tr><tr data-name="skylead" data-cat="LinkedIn automation" data-price="00000000100.00">
-<td class="co"><a href="../company/skylead/">Skylead</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$100</span> <span class="unit">per seat a month (All-in-one)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://skylead.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="smartlead" data-cat="Cold email" data-price="00000000039.00">
-<td class="co"><a href="../company/smartlead/">Smartlead</a></td><td class="cat">Cold email</td>
-<td class="price"><span class="amt">$39</span> <span class="unit">a month (Base, billed monthly)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.smartlead.ai/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="smartreach.io" data-cat="Sales engagement" data-price="00000000029.00">
-<td class="co"><a href="../company/smartreach-io/">SmartReach.io</a></td><td class="cat">Sales engagement</td>
-<td class="price"><span class="amt">$29</span> <span class="unit">a month (Email Outreach Basic, billed monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://smartreach.io/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="snov.io" data-cat="Data and enrichment" data-price="00000000049.00">
-<td class="co"><a href="../company/snov-io/">Snov.io</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$49</span> <span class="unit">a month (Starter, billed monthly; $36.75 with the 25% annual discount)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://snov.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="surfe" data-cat="Data and enrichment" data-price="00000000039.00">
-<td class="co"><a href="../company/surfe/">Surfe</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$39</span> <span class="unit">per user a month (Essential, billed annually; $49 monthly)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.surfe.com/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="topo" data-cat="AI sales agents" data-price="00000000129.00">
-<td class="co"><a href="../company/topo/">Topo</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$129</span> <span class="unit">per seat a month (Team, 3 seats minimum)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.topo.io/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="unify" data-cat="Buyer intent and website visitors" data-price="00000000020.00">
-<td class="co"><a href="../company/unify/">Unify</a></td><td class="cat">Buyer intent and website visitors</td>
-<td class="price"><span class="amt">$20</span> <span class="unit">per seat a month (Base)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.unifygtm.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="usergems" data-cat="Buyer intent and website visitors" data-price="00000003333.33">
-<td class="co"><a href="../company/usergems/">UserGems</a></td><td class="cat">Buyer intent and website visitors</td>
-<td class="price"><span class="amt">$40,000</span> <span class="unit">a year (Core), plus $3,000 implementation</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.usergems.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="valley" data-cat="AI sales agents" data-price="00000000149.00">
-<td class="co"><a href="../company/valley/">Valley</a></td><td class="cat">AI sales agents</td>
-<td class="price"><span class="amt">$149</span> <span class="unit">a month (self-serve)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.joinvalley.co/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="vector" data-cat="Buyer intent and website visitors" data-price="00000003000.00">
-<td class="co"><a href="../company/vector/">Vector</a></td><td class="cat">Buyer intent and website visitors</td>
-<td class="price"><span class="amt">$36,000</span> <span class="unit">a year (starting price)</span></td><td class="date" title="2026-12-20">20 Dec</td>
-<td class="link"><a class="src" href="https://www.vector.co/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="waalaxy" data-cat="LinkedIn automation" data-price="00000000019.00">
-<td class="co"><a href="../company/waalaxy/">Waalaxy</a></td><td class="cat">LinkedIn automation</td>
-<td class="price"><span class="amt">$19</span> <span class="unit">per user a month (Pro, billed monthly, US price)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.waalaxy.com/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="warmly" data-cat="Buyer intent and website visitors" data-price="00000000833.33">
-<td class="co"><a href="../company/warmly/">Warmly</a></td><td class="cat">Buyer intent and website visitors</td>
-<td class="price"><span class="amt">$10,000</span> <span class="unit">a year (AI Web-Deanonymization, starting price; or $4,875 a quarter)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.warmly.ai/p/pricing" rel="nofollow noopener">Source</a></td></tr><tr data-name="woodpecker" data-cat="Cold email" data-price="00000000029.00">
-<td class="co"><a href="../company/woodpecker/">Woodpecker</a></td><td class="cat">Cold email</td>
-<td class="price"><span class="amt">$29</span> <span class="unit">a month (LinkedIn, billed monthly); email from $39</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://woodpecker.co/pricing/" rel="nofollow noopener">Source</a></td></tr><tr data-name="zoominfo" data-cat="Data and enrichment" data-price="00000000250.00">
-<td class="co"><a href="../company/zoominfo/">ZoomInfo</a></td><td class="cat">Data and enrichment</td>
-<td class="price"><span class="amt">$3,000</span> <span class="unit">a year (Starter, starting price)</span></td><td class="date" title="2026-12-19">19 Dec</td>
-<td class="link"><a class="src" href="https://www.zoominfo.com/pricing" rel="nofollow noopener">Source</a></td></tr></tbody></table>
-<div class="panel-f"><span id="pt-count" aria-live="polite">80 shown</span><button type="button" id="pt-more" aria-expanded="false">Show all 80</button></div>
-</section></div>
+<div id="terminal-view" class="t">
+<div class="t-status"><strong class="t-brand"><span class="lg">Trackcompetition</span><span class="sm">TC</span>&nbsp;Terminal</strong>
+<span class="t-clock"><time id="t-clock">--:--:-- UTC</time></span><span class="t-date" id="t-date">20 Dec 2026</span>
+<span class="t-upd">Upd&nbsp;<b><span class="lg">20 Dec 2026 </span>23:21 UTC</b></span>
+<span class="t-counts"><b>92</b>&nbsp;tools<span class="sep">·</span><b>80</b>&nbsp;prices<span class="sep">·</span><b data-open>3</b>&nbsp;deadlines</span></div>
+<div class="t-ticker" id="t-ticker"><button type="button" id="t-pause" aria-pressed="false" aria-label="Pause the ticker">PAUSE</button>
+<div class="t-tape" aria-hidden="true"><div class="t-run" id="t-run"><span><span class="t-it u-hot" data-date="2026-12-31"><b>Clay</b> <span class="d" data-days="d">11D</span> · 31 Dec 2026 · The free, limited-time access to modern-plan features on legacy plans ends.</span><span class="t-it u-hot" data-date="2026-12-31"><b>Lavender</b> <span class="d" data-days="d">11D</span> · 31 Dec 2026 · The email coach retires December 31, 2026</span><span class="t-it u-warm" data-date="2027-01-31"><b>Salesloft</b> <span class="d" data-days="d">42D</span> · 31 Jan 2027 · Salesloft is retiring Drift, its conversational marketing product, on January 31, 2027.</span><span class="t-it"><b>Regie.ai</b> <span class="d ">change</span> · 16 Dec 2026 · Credit prices now shown before enrichment runs</span><span class="t-it"><b>Clay</b> <span class="d ">new plan</span> · 08 Dec 2026 · Flex plan introduced at $50 a month</span><span class="t-it"><b>Valley</b> <span class="d p-down">▼ price cut</span> · by 07 Dec 2026 · Self-serve price cut to $149 a month (was $500 for the first seat)</span><span class="t-it"><b>Monaco</b> <span class="d ">change</span> · 07 Dec 2026 · Pricing explained publicly: $10,000 upfront, then usage</span></span><span class="dup"><span class="t-it u-hot" data-date="2026-12-31"><b>Clay</b> <span class="d" data-days="d">11D</span> · 31 Dec 2026 · The free, limited-time access to modern-plan features on legacy plans ends.</span><span class="t-it u-hot" data-date="2026-12-31"><b>Lavender</b> <span class="d" data-days="d">11D</span> · 31 Dec 2026 · The email coach retires December 31, 2026</span><span class="t-it u-warm" data-date="2027-01-31"><b>Salesloft</b> <span class="d" data-days="d">42D</span> · 31 Jan 2027 · Salesloft is retiring Drift, its conversational marketing product, on January 31, 2027.</span><span class="t-it"><b>Regie.ai</b> <span class="d ">change</span> · 16 Dec 2026 · Credit prices now shown before enrichment runs</span><span class="t-it"><b>Clay</b> <span class="d ">new plan</span> · 08 Dec 2026 · Flex plan introduced at $50 a month</span><span class="t-it"><b>Valley</b> <span class="d p-down">▼ price cut</span> · by 07 Dec 2026 · Self-serve price cut to $149 a month (was $500 for the first seat)</span><span class="t-it"><b>Monaco</b> <span class="d ">change</span> · 07 Dec 2026 · Pricing explained publicly: $10,000 upfront, then usage</span></span></div></div></div>
+<div class="t-grid"><section class="t-panel p-deadlines" data-panel="2" tabindex="-1" aria-labelledby="t-dl">
+<header class="t-ph"><h2 id="t-dl"><kbd>F2</kbd>Deadlines</h2><span><span data-open>3</span> open · facts and source only</span></header>
+<div class="t-pb"><ol><li class="t-dl u-hot" data-date="2026-12-31" data-count>
+<div class="t-days"><b data-days="n">11</b><span data-unit>DAYS LEFT</span></div>
+<div><p class="t-dlh"><strong>Clay</strong><time datetime="2026-12-31">31 Dec 2026</time></p>
+<p class="t-what">The free, limited-time access to modern-plan features on legacy plans ends.</p>
+<p class="t-src"><a href="https://university.clay.com/docs/legacy-plans" rel="nofollow noopener">Source: university.clay.com</a></p>
+<p class="t-prf">Checked 2026-12-20 · SHA-256 <span class="hash" title="cfe861adb63b24e498175438ff07ce8766a2fbb10da426b1dc74d303fdaca4b8">cfe861adb63b24e4…</span></p></div></li><li class="t-dl u-hot" data-date="2026-12-31" data-count>
+<div class="t-days"><b data-days="n">11</b><span data-unit>DAYS LEFT</span></div>
+<div><p class="t-dlh"><strong>Lavender</strong><time datetime="2026-12-31">31 Dec 2026</time></p>
+<p class="t-what">“The email coach retires December 31, 2026”</p>
+<p class="t-src"><a href="https://lavender.ai/coach" rel="nofollow noopener">Source: lavender.ai</a></p>
+<p class="t-prf">Checked 2026-12-20 · SHA-256 <span class="hash" title="b0afbd03d53de2f1bfbfc0323e685f29e676068f8263ecb15f480b4e80adf37b">b0afbd03d53de2f1…</span></p></div></li><li class="t-dl u-warm" data-date="2027-01-31" data-count>
+<div class="t-days"><b data-days="n">42</b><span data-unit>DAYS LEFT</span></div>
+<div><p class="t-dlh"><strong>Salesloft</strong><time datetime="2027-01-31">31 Jan 2027</time></p>
+<p class="t-what">“Salesloft is retiring Drift, its conversational marketing product, on January 31, 2027.”</p>
+<p class="t-src"><a href="https://help.salesloft.com/s/article/Drift-Sunset-FAQ" rel="nofollow noopener">Source: help.salesloft.com</a></p>
+<p class="t-prf">Checked 2026-12-20 · SHA-256 <span class="hash" title="5c3b80cfce378dac9da2a94f0251e5269d8d5ac9923662f9ad578e966620ec34">5c3b80cfce378dac…</span></p><p class="t-also">ALSO 30 APR 2027 · “We will continue to store your data offline through April 30, 2027, giving you additional time to submit an export request (should you need it).”</p></div></li></ol>
+<p class="t-empty" id="t-dl-none" hidden>No open deadlines · watching 195 pages</p><div class="t-hz" aria-hidden="true"><h3>Horizon · next 120 days</h3><div class="t-hzr u-hot" data-date="2026-12-31"><span class="nm">Clay</span>
+<span class="t-hzt"><span class="t-hzb" data-w style="--w:9.2%"></span></span><span class="n" data-days="n">11</span></div><div class="t-hzr u-hot" data-date="2026-12-31"><span class="nm">Lavender</span>
+<span class="t-hzt"><span class="t-hzb" data-w style="--w:9.2%"></span></span><span class="n" data-days="n">11</span></div><div class="t-hzr u-warm" data-date="2027-01-31"><span class="nm">Salesloft</span>
+<span class="t-hzt"><span class="t-hzb" data-w style="--w:35.0%"></span></span><span class="n" data-days="n">42</span></div>
+<div class="t-hzs"><span></span><div><span style="left:0">0</span><span style="left:25%">+30</span><span style="left:50%">+60</span><span style="left:75%">+90</span><span style="left:100%">+120</span></div><span></span></div></div><div class="t-cov"><h3>Coverage · read every day</h3><dl><dt>pricing pages</dt><dd>86</dd><dt>blog pages</dt><dd>78</dd><dt>changelog pages</dt><dd>26</dd><dt>docs pages</dt><dd>3</dd><dt>help pages</dt><dd>2</dd>
+<dt class="sum">Pages read daily</dt><dd class="sum">195</dd>
+<dt>Tools tracked</dt><dd>92</dd><dt>Prices checked</dt><dd>80</dd></dl></div></div></section><section class="t-panel p-prices" data-panel="1" tabindex="-1" aria-labelledby="t-pr">
+<header class="t-ph"><h2 id="t-pr"><kbd>F1</kbd>Price board</h2><span><span id="pt-count" aria-live="polite">80/80</span> · entry prices as published</span></header>
+<div class="t-cmd" id="t-cmd"><label for="pt-q" aria-hidden="true">&gt;</label>
+<input id="pt-q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type to filter: tool, category, price" aria-label="Filter the price board: tool, category or price">
+<span class="hint">/ to focus · Esc to clear</span></div>
+<div class="t-pb"><table class="t-tb" id="pt-table"><thead><tr>
+<th class="c-tool" data-sort="name" aria-sort="ascending" scope="col"><button type="button">Tool</button></th>
+<th class="c-cat" data-sort="cat" scope="col"><button type="button">Category</button></th>
+<th class="c-price" data-sort="price" scope="col"><button type="button" title="Sorted by rough monthly cost">Entry</button></th>
+<th class="c-plan" scope="col">Plan, as published</th><th class="c-model" scope="col">Pricing model</th><th class="c-free" scope="col">Free plan or trial</th>
+<th class="c-chk" data-sort="chk" scope="col"><button type="button">Chk</button></th><th class="c-src" scope="col">Src</th>
+</tr></thead><tbody><tr data-price="00000002417.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/11x/">11x</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$2,417</td><td class="c-plan">a month (Inbound Chat, billed annually)</td>
+<td class="c-model">Annual, priced per product: outbound (Alice) from $36,000 a year, inbound voice from $5,333 a month, inbound chat from $2,417 a month</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://11x.ai/products/julian/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/1mind/">1mind</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">Not published; no pricing page on site</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.1mind.com/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/actively-ai/">Actively AI</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">Not published; no pricing page on site</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.actively.ai/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000001.50" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/aisdr/">AiSDR</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$1.50</td><td class="c-plan">per person prospected</td>
+<td class="c-model">Pay as you go, billed daily; custom team plans (1,000+ people a month) on quarterly contracts</td><td class="c-free">No free plan; sign-up without a card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://aisdr.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/alta/">Alta</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">Usage-based, by quote</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.altahq.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000600.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/amplemarket/">Amplemarket</a></td><td class="c-cat">Sales engagement</td>
+<td class="c-price">$600</td><td class="c-plan">a month (Startup, 2 users, annual term)</td>
+<td class="c-model">Annual plans by team size: Startup $600 a month; Growth and Elite custom</td><td class="c-free">7-day trial on request</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.amplemarket.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000049.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/apollo-io/">Apollo.io</a></td><td class="c-cat">Sales engagement</td>
+<td class="c-price">$49</td><td class="c-plan">per seat a month (Basic, billed annually)</td>
+<td class="c-model">Per seat with credits: Free, Basic $49, Professional $79 billed annually, Organization custom</td><td class="c-free">Free plan (900 credits); 14-day trial on Professional</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.apollo.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000250.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/artisan/">Artisan</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$250</td><td class="c-plan">a month (Intern, billed annually)</td>
+<td class="c-model">Credits: Free, Intern $250, Employee $600 a month billed annually; larger teams by quote</td><td class="c-free">Free plan (300 credits a month); trial on paid plans</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.artisan.co/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000015.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/bettercontact/">BetterContact</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$15</td><td class="c-plan">a month (Starter, 200 credits)</td>
+<td class="c-model">Credits, charged only for valid data: Starter $15, Pro from $49, Enterprise from $799 a month; 2 months free on annual</td><td class="c-free">50 free credits, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://bettercontact.rocks/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000349.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/bitscale/">Bitscale</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$349</td><td class="c-plan">a month (Growth, billed monthly)</td>
+<td class="c-model">Credits: Free, Growth $349, Booster $799 a month, Enterprise custom ($15,000 a year and up); 10% off annual</td><td class="c-free">Free plan (200 credits)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.bitscale.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000050.00" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/clay/">Clay</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$50</td><td class="c-plan">a month (Flex, monthly billing only)</td>
+<td class="c-model">Actions plus data credits: Free, Flex $50, Launch $167, Growth $446 a month (Launch and Growth at the annual-discount rate), Enterprise custom</td><td class="c-free">Free plan (500 actions, 100 data credits a month); 14-day trial</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.clay.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/cognism/">Cognism</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">By quote: Standard and Pro, 5 seats included, credits per revealed contact</td><td class="c-free">None listed (free data sample)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.cognism.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000002500.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/common-room/">Common Room</a></td><td class="c-cat">Buyer intent and website visitors</td>
+<td class="c-price">$2,500</td><td class="c-plan">a month (Essential, 5 seats, billed annually)</td>
+<td class="c-model">Annual plans with seats and credits: Essential $2,500 a month, Advanced and Enterprise custom</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.commonroom.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000099.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/databar/">Databar</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$99</td><td class="c-plan">a month (Build, 5,000 credits)</td>
+<td class="c-model">Credits: Free, Build $99, Scale $495 a month, Enterprise custom; 12% off annual</td><td class="c-free">Free plan (150 credits); 14-day trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://databar.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000001000.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/default/">Default</a></td><td class="c-cat">Inbound and routing</td>
+<td class="c-price">$12,000</td><td class="c-plan">a year (Growth), plus seats from $240 per user a year</td>
+<td class="c-model">Annual platform fee plus seats: Growth $12,000, Enterprise $25,000; seats $240 or $540 per user a year</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://default.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/demandbase/">Demandbase</a></td><td class="c-cat">Buyer intent and website visitors</td>
+<td class="c-price np">–</td><td class="c-plan">Not public</td>
+<td class="c-model">–</td><td class="c-free">–</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.demandbase.com/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000059.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/dripify/">Dripify</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$59</td><td class="c-plan">per user a month (Pro, billed annually; $79 monthly)</td>
+<td class="c-model">Per user: Pro $59, Advanced $79 a month billed annually, Enterprise custom</td><td class="c-free">7-day trial, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://dripify.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/dropcontact/">Dropcontact</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price np">–</td><td class="c-plan">Not public</td>
+<td class="c-model">–</td><td class="c-free">–</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.dropcontact.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000041.25" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/dux-soup/">Dux-Soup</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$41.25</td><td class="c-plan">per seat a month (Stacked local, billed annually; $55 monthly)</td>
+<td class="c-model">Per seat: Stacked local $41.25, Stacked cloud $74.17 a month billed annually</td><td class="c-free">Free trial (length not stated)</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.dux-soup.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000079.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/expandi/">Expandi</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$79</td><td class="c-plan">per LinkedIn account a month (Solo, billed annually; $99 monthly)</td>
+<td class="c-model">Per LinkedIn account, cheaper with volume: $69 at 2 to 10 accounts, $49 at 25 to 50 (billed annually)</td><td class="c-free">7-day trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://expandi.io/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000199.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/factors-ai/">Factors.ai</a></td><td class="c-cat">Buyer intent and website visitors</td>
+<td class="c-price">$199</td><td class="c-plan">a month (Lite)</td>
+<td class="c-model">Flat: Lite $199 a month; Basic $6,000, Growth $20,000, Enterprise from $36,000 a year</td><td class="c-free">Free trial on Lite, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.factors.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000049.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/floqer/">Floqer</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$49</td><td class="c-plan">a month (3,630 credits)</td>
+<td class="c-model">Credits, unlimited seats: $49 to $999 a month; Enterprise custom; 10% off annual</td><td class="c-free">Free with 100 credits</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://floqer.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000099.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/freckle/">Freckle</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$99</td><td class="c-plan">a month (Build, starting price)</td>
+<td class="c-model">Credits: Free, Build from $99, Scale from $699, Enterprise custom</td><td class="c-free">Free plan with 250 credits</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.freckle.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000026.00" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/fullenrich/">FullEnrich</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$26</td><td class="c-plan">a month (Pro, 500 credits, billed annually; $29 monthly)</td>
+<td class="c-model">Credits: Pro scales from 500 to 100,000 credits a month, Enterprise custom</td><td class="c-free">Free trial (50 credits, no card)</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://fullenrich.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000099.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/gojiberry/">Gojiberry</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$99</td><td class="c-plan">a month (Pro, billed monthly)</td>
+<td class="c-model">Flat: Pro $99 a month, Custom by quote; 20% off annual</td><td class="c-free">Free trial (length not stated)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://gojiberry.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/gong/">Gong</a></td><td class="c-cat">Calls and coaching</td>
+<td class="c-price np">–</td><td class="c-plan">Not public</td>
+<td class="c-model">–</td><td class="c-free">–</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.gong.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000064.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/heyreach/">HeyReach</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$64</td><td class="c-plan">per sender a month (Growth, billed yearly; $79 monthly)</td>
+<td class="c-model">Per LinkedIn sender; $59 per sender at 10+ senders; Agency from $999, Unlimited $2,999 a month</td><td class="c-free">14-day trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.heyreach.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000020.00" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/hubspot-data-enrichment-breeze-formerly-clearbit/">HubSpot data enrichment (Breeze, formerly Clearbit)</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$20</td><td class="c-plan">per seat a month (Starter Core Seat, includes enriched data)</td>
+<td class="c-model">Per seat: Starter $20, Professional $50, Enterprise $75 a month; extra HubSpot Credits $0.01 each</td><td class="c-free">–</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://legal.hubspot.com/hubspot-product-and-services-catalog" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000047.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/instantly/">Instantly</a></td><td class="c-cat">Cold email</td>
+<td class="c-price">$47</td><td class="c-plan">a month (Growth, billed monthly)</td>
+<td class="c-model">Flat plans by volume; lead credits sold separately from $47 a month; bundles from $94 a month</td><td class="c-free">None listed on the pricing page</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://instantly.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000095.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/jeeva-ai/">Jeeva AI</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$95</td><td class="c-plan">a month (Growth, 1 seat, billed annually)</td>
+<td class="c-model">Per seat with credits: Free, Growth $95, Scale $239 a month billed annually, Enterprise custom</td><td class="c-free">Free plan</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.jeeva.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000059.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/kaspr/">Kaspr</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">€59</td><td class="c-plan">per user a month (Starter)</td>
+<td class="c-model">Per user with credits: Free, Starter €59, Business €99 a month, Enterprise by quote</td><td class="c-free">Free plan (15 B2B email, 5 phone credits a month)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.kaspr.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000100.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/klenty/">Klenty</a></td><td class="c-cat">Sales engagement</td>
+<td class="c-price">$100</td><td class="c-plan">a month (Business, 8,000 prospects, billed annually)</td>
+<td class="c-model">By prospect volume, unlimited users: $100 (8,000 prospects) to $1,200 a month (150,000); dialer add-on from $100 a month</td><td class="c-free">14-day trial, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.klenty.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000050.00" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/la-growth-machine/">La Growth Machine</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">€50</td><td class="c-plan">per identity a month (Basic, billed yearly; €60 monthly)</td>
+<td class="c-model">Per identity: Basic €50, Pro €100, Ultimate €150 a month billed yearly, excluding VAT</td><td class="c-free">14-day trial, no card</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://lagrowthmachine.com/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000049.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/landbase/">Landbase</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$49</td><td class="c-plan">a month (Personal, 1,000 credits)</td>
+<td class="c-model">Credits: Personal $49, Business $499 a month, Enterprise custom</td><td class="c-free">1,000 free credits, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://landbase.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000016.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/leadbay/">Leadbay</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$16</td><td class="c-plan">a month (More, billed yearly; $20 monthly)</td>
+<td class="c-model">Usage-based with per-record prices: Free, More $16, Much More $80, Mad Max $160 a month billed yearly</td><td class="c-free">Free plan ($10 of data a month, no card)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://leadbay.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000079.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/leadfeeder-dealfront/">Leadfeeder (Dealfront)</a></td><td class="c-cat">Buyer intent and website visitors</td>
+<td class="c-price">€79</td><td class="c-plan">a month (Discover, up to 50 companies, annual; €113 monthly)</td>
+<td class="c-model">By identified companies: Lite free, Discover from €79, Activate from €369, Scale from €599 a month on annual billing, Enterprise custom</td><td class="c-free">Free plan (Lite); 14-day trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.leadfeeder.com/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000015.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/leadiq/">LeadIQ</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$15</td><td class="c-plan">a month (Pro, 2,400 credits a year, billed annually; $20 monthly)</td>
+<td class="c-model">Credits, up to 5 users included: Free, Pro from $15 a month billed annually, Enterprise by quote</td><td class="c-free">Free plan (50 credits); 30-day trial on any plan</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://leadiq.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/leandata/">LeanData</a></td><td class="c-cat">Inbound and routing</td>
+<td class="c-price np">–</td><td class="c-plan">Not public</td>
+<td class="c-model">–</td><td class="c-free">–</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.leandata.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000055.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/lemlist/">lemlist</a></td><td class="c-cat">Cold email</td>
+<td class="c-price">$55</td><td class="c-plan">a month (Email, billed yearly; $69 monthly)</td>
+<td class="c-model">Flat plans: Email $55, Multichannel $87 a month billed yearly, Enterprise custom; data and signals as add-ons</td><td class="c-free">14-day trial (30-day promo running)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.lemlist.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000008.25" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/linked-helper/">Linked Helper</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$8.25</td><td class="c-plan">per license a month (local storage, starting price); cloud from $16.50</td>
+<td class="c-model">Per license, prepaid: Standard or Pro for 1 to 12 months, up to 45% off at 12 months; Standard is $15 month to month</td><td class="c-free">14-day trial, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.linkedhelper.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000037.45" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/lusha/">Lusha</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$37.45</td><td class="c-plan">a month (Starter, billed annually; $49.90 monthly)</td>
+<td class="c-model">Credits: Free, Starter $37.45, Pro $52.45, Premium $299.95 a month billed annually, Scale custom</td><td class="c-free">Free plan (40 credits a month)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.lusha.com/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000029.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/mailshake/">Mailshake</a></td><td class="c-cat">Cold email</td>
+<td class="c-price">$29</td><td class="c-plan">a month (Starter, billed monthly)</td>
+<td class="c-model">Flat plans: Starter $29, Email Outreach $49, Sales Engagement $99 a month; Agency by quote; cheaper on annual</td><td class="c-free">None (payment upfront)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://mailshake.com/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000999.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/marketbetter/">MarketBetter</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$999</td><td class="c-plan">a month (Growth; $11,988 a year billed annually)</td>
+<td class="c-model">Flat with unlimited users plus AI and enrichment credits: Growth $999, Scale $2,499 a month, Enterprise custom</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://marketbetter.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000039.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/meetalfred/">MeetAlfred</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$39</td><td class="c-plan">per seat a month (LinkedIn Only, billed annually; $59 monthly)</td>
+<td class="c-model">Per seat: LinkedIn Only $39, Multi-Channel $49, Agency $59 a month billed annually (3 seats minimum on Agency), Unlimited custom</td><td class="c-free">7-day trial (30-day promo in December)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://meetalfred.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zw" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/monaco/">Monaco</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$10,000</td><td class="c-plan">upfront commit (1,000,000 credits)</td>
+<td class="c-model">Usage-based: $10,000 in credits upfront, then monthly pay as you go; no seat or platform fee</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.monaco.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/nooks/">Nooks</a></td><td class="c-cat">Calls and coaching</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">Custom quote</td><td class="c-free">None listed</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.nooks.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/ocean-io/">Ocean.io</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">Annual plans by market size: Starter, Growth, Enterprise; no prices shown</td><td class="c-free">Free trial (Starter)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://ocean.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/octave/">Octave</a></td><td class="c-cat">Sales workflows and AI</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">Flat annual platform fee plus metered credits; no prices shown</td><td class="c-free">Trial on request</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.octavehq.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000099.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/origami/">Origami</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$99</td><td class="c-plan">a month (Starter)</td>
+<td class="c-model">Monthly plans with usage included: Starter $99, Pro $299, Max $499 a month</td><td class="c-free">7-day trial, card required</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://origami.chat/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/orum/">Orum</a></td><td class="c-cat">Calls and coaching</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">By quote, per package and number of users; 9 seats minimum</td><td class="c-free">Free trial (500 dials)</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.orum.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/outreach/">Outreach</a></td><td class="c-cat">Sales engagement</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">Per user by quote, no platform fee; four Amplify packages with AI credits</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.outreach.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000069.00" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/overloop/">Overloop</a></td><td class="c-cat">Sales engagement</td>
+<td class="c-price">$69</td><td class="c-plan">per user a month (Starter)</td>
+<td class="c-model">Per user with credits: Starter $69, Growth $99 a month, Enterprise custom</td><td class="c-free">7-day trial, no card</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://overloop.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000056.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/phantombuster/">PhantomBuster</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$56</td><td class="c-plan">a month (Start, $672 billed annually)</td>
+<td class="c-model">Flat with unlimited users, by automation slots and run time: Start $56, Grow $128, Scale $352 a month billed annually</td><td class="c-free">14-day trial, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://phantombuster.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000037.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/prospeo/">Prospeo</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$37</td><td class="c-plan">per user a month (Starter, billed yearly; $49 monthly)</td>
+<td class="c-model">Per user with credits: Free, Starter $37, Growth $74, Pro $187 a month billed yearly</td><td class="c-free">Free plan (100 credits a month)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://prospeo.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/qualified/">Qualified</a></td><td class="c-cat">Inbound and routing</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">By quote: Premier, Enterprise, Ultimate, sized by web sessions and email contacts</td><td class="c-free">None listed</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.qualified.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000049.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/quickmail/">QuickMail</a></td><td class="c-cat">Cold email</td>
+<td class="c-price">$49</td><td class="c-plan">a month (Starter)</td>
+<td class="c-model">Flat monthly plans by volume: Starter $49, Growth $99, Agency $299 a month</td><td class="c-free">14-day trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://quickmail.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000079.00" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/rb2b/">RB2B</a></td><td class="c-cat">Buyer intent and website visitors</td>
+<td class="c-price">$79</td><td class="c-plan">a month (Starter, 300 resolutions)</td>
+<td class="c-model">By monthly resolutions: Free, Starter $79, Pro from $149, Pro+ from $199 a month</td><td class="c-free">Free plan (150 company-level resolutions a month); 7-day Pro+ trial</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.rb2b.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000041.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/regie-ai/">Regie.ai</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$41</td><td class="c-plan">a month (Pro, 1 person, billed annually; $49 monthly)</td>
+<td class="c-model">Credits: Free, Pro $41, Team $125 per seat a month billed annually (2 seats minimum), Enterprise custom</td><td class="c-free">Free plan (1,000 one-time credits per person)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://regie.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000019.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/relevance-ai/">Relevance AI</a></td><td class="c-cat">Sales workflows and AI</td>
+<td class="c-price">$19</td><td class="c-plan">a month (Pro, billed annually; $29 monthly)</td>
+<td class="c-model">Actions plus vendor credits: Pro $19, Team $234 a month billed annually, Enterprise custom</td><td class="c-free">No free plan (retired)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://relevanceai.com/docs/get-started/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000049.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/reply-io/">Reply.io</a></td><td class="c-cat">Sales engagement</td>
+<td class="c-price">$49</td><td class="c-plan">per user a month (Email Volume, billed annually; $59 monthly)</td>
+<td class="c-model">Per user: Email Volume $49, Multichannel $89 billed annually; Jason AI SDR from $500 a month; Christmas promo running (Email Volume $35)</td><td class="c-free">14-day trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://reply.io/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000033.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/rocketreach/">RocketReach</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$33</td><td class="c-plan">a month (Essentials, $399 billed annually; $69 monthly)</td>
+<td class="c-model">Per user with lookups: Essentials $33, Pro $75, Ultimate $142 a month billed annually, Enterprise custom</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://rocketreach.co/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000048.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/salesforge/">Salesforge</a></td><td class="c-cat">Cold email</td>
+<td class="c-price">$48</td><td class="c-plan">a month (Pro, billed monthly)</td>
+<td class="c-model">Flat plans: Pro $48, Growth $96 a month; AI SDR Agent Frank from $499 a month; 39% annual promo running (Pro $29.20)</td><td class="c-free">14-day trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.salesforge.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000034.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/saleshandy/">Saleshandy</a></td><td class="c-cat">Cold email</td>
+<td class="c-price">$34</td><td class="c-plan">a month (Starter, 1 user, billed annually; $41 monthly)</td>
+<td class="c-model">Flat plans by volume: Starter $34, Pro $76, Scale $149 a month billed annually, Enterprise custom</td><td class="c-free">7-day trial, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.saleshandy.com/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/salesloft/">Salesloft</a></td><td class="c-cat">Sales engagement</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">Per user by quote: three packages plus per-seat add-ons</td><td class="c-free">None listed</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.salesloft.com/plans" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000039.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/salesrobot/">SalesRobot</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$39</td><td class="c-plan">per LinkedIn account a month (Basic, billed annually; $59 monthly)</td>
+<td class="c-model">Per LinkedIn account: Basic, Advanced, Professional; separate email plans from $43 per user a month</td><td class="c-free">14-day trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.salesrobot.co/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="zz" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/seamless-ai/">Seamless.AI</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price np">–</td><td class="c-plan">Not public (demo only)</td>
+<td class="c-model">By quote; no prices on the pricing page</td><td class="c-free">Free sign-up (terms not on the pricing page)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://seamless.ai/pricing-inquiry" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000100.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/skylead/">Skylead</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$100</td><td class="c-plan">per seat a month (All-in-one)</td>
+<td class="c-model">Per seat: All-in-one $100; Agency promo $999 for 25 seats or $1,999 unlimited seats a month; 2 months free on annual</td><td class="c-free">7-day trial, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://skylead.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000039.00" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/smartlead/">Smartlead</a></td><td class="c-cat">Cold email</td>
+<td class="c-price">$39</td><td class="c-plan">a month (Base, billed monthly)</td>
+<td class="c-model">Flat plans by volume: Base $39, Pro $94, Unlimited Smart $174, Unlimited Prime $379 a month; 17% off annual</td><td class="c-free">Free trial, no card (length not stated)</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.smartlead.ai/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000029.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/smartreach-io/">SmartReach.io</a></td><td class="c-cat">Sales engagement</td>
+<td class="c-price">$29</td><td class="c-plan">a month (Email Outreach Basic, billed monthly)</td>
+<td class="c-model">Flat plans: Email Outreach from $29, Sales Engagement from $39 a month; up to 11% off annual</td><td class="c-free">14-day trial, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://smartreach.io/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000049.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/snov-io/">Snov.io</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$49</td><td class="c-plan">a month (Starter, billed monthly; $36.75 with the 25% annual discount)</td>
+<td class="c-model">Credits and recipients: Starter $49, Pro from $119, Ultra $799 a month; LinkedIn add-on from $69 per slot a month</td><td class="c-free">Free trial plan (50 credits, renews monthly)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://snov.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000039.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/surfe/">Surfe</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$39</td><td class="c-plan">per user a month (Essential, billed annually; $49 monthly)</td>
+<td class="c-model">Per user: Free, Essential $39, Pro $79 a month billed annually, Enterprise custom</td><td class="c-free">Free plan (20 emails, 5 mobiles a month)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.surfe.com/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000129.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/topo/">Topo</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$129</td><td class="c-plan">per seat a month (Team, 3 seats minimum)</td>
+<td class="c-model">Per seat with credits, billed annually per Topo&#x27;s own comparison page: Team $129, Enterprise custom (10+ seats)</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.topo.io/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000020.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/unify/">Unify</a></td><td class="c-cat">Buyer intent and website visitors</td>
+<td class="c-price">$20</td><td class="c-plan">per seat a month (Base)</td>
+<td class="c-model">Per seat: Free, Base $20, Pro $60, Business custom</td><td class="c-free">Free for up to 3 seats; 14-day Pro trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.unifygtm.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000003333.33" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/usergems/">UserGems</a></td><td class="c-cat">Buyer intent and website visitors</td>
+<td class="c-price">$40,000</td><td class="c-plan">a year (Core), plus $3,000 implementation</td>
+<td class="c-model">Annual plans with credits: Core $40,000, Advanced $75,000, Elite $150,000 a year</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.usergems.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000149.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/valley/">Valley</a></td><td class="c-cat">AI sales agents</td>
+<td class="c-price">$149</td><td class="c-plan">a month (self-serve)</td>
+<td class="c-model">Flat monthly, paid upfront; done-for-you Valley Studios $1,000 a month plus $50 per interested reply</td><td class="c-free">None (7-day money-back guarantee)</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.joinvalley.co/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000003000.00" data-chk="2026-12-20">
+<td class="c-tool"><a href="../company/vector/">Vector</a></td><td class="c-cat">Buyer intent and website visitors</td>
+<td class="c-price">$36,000</td><td class="c-plan">a year (starting price)</td>
+<td class="c-model">Annual contract, unlimited seats, priced by site traffic and ad spend</td><td class="c-free">None listed</td>
+<td class="c-chk">20 Dec</td>
+<td class="c-src"><a href="https://www.vector.co/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000019.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/waalaxy/">Waalaxy</a></td><td class="c-cat">LinkedIn automation</td>
+<td class="c-price">$19</td><td class="c-plan">per user a month (Pro, billed monthly, US price)</td>
+<td class="c-model">Per user: Pro $19, Advanced $39, Business $69 a month (US prices; euro prices differ), 20% off yearly; Enterprise by quote</td><td class="c-free">14-day trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.waalaxy.com/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000833.33" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/warmly/">Warmly</a></td><td class="c-cat">Buyer intent and website visitors</td>
+<td class="c-price">$10,000</td><td class="c-plan">a year (AI Web-Deanonymization, starting price; or $4,875 a quarter)</td>
+<td class="c-model">Priced per product: web ID from $10,000, inbound chat from $20,000, inbound autopilot from $30,000 a year</td><td class="c-free">None listed</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.warmly.ai/p/pricing" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000029.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/woodpecker/">Woodpecker</a></td><td class="c-cat">Cold email</td>
+<td class="c-price">$29</td><td class="c-plan">a month (LinkedIn, billed monthly); email from $39</td>
+<td class="c-model">By channel and volume: LinkedIn $29, Email $39, Multichannel $68 a month, Scale custom; 40% annual promo running</td><td class="c-free">14-day trial, no card</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://woodpecker.co/pricing/" rel="nofollow noopener">SRC</a></td></tr><tr data-price="00000000250.00" data-chk="2026-12-19">
+<td class="c-tool"><a href="../company/zoominfo/">ZoomInfo</a></td><td class="c-cat">Data and enrichment</td>
+<td class="c-price">$3,000</td><td class="c-plan">a year (Starter, starting price)</td>
+<td class="c-model">Annual credit packages with unlimited users: Starter from $3,000, Pro from $10,000 a year, Enterprise by quote; unmetered option</td><td class="c-free">Free trial</td>
+<td class="c-chk">19 Dec</td>
+<td class="c-src"><a href="https://www.zoominfo.com/pricing" rel="nofollow noopener">SRC</a></td></tr></tbody></table>
+<p class="t-empty" id="pt-none" hidden>No match · 80 prices on the board</p>
 </div>
-<p class="term-note">Public data only. Every row links to the company's own page. Prices as published by each company. We are not affiliated with any company listed.</p>
-</div></div></main>
+<p class="t-pf">Checked against each company's own pricing page · not affiliated with any company listed</p></section><div class="t-col"><section class="t-panel p-changes" data-panel="3" tabindex="-1" aria-labelledby="t-ch">
+<header class="t-ph"><h2 id="t-ch"><kbd>F3</kbd>Changes</h2><span>4 confirmed</span></header>
+<div class="t-pb"><ol><li class="t-ch"><p class="t-chh"><time>16 Dec 2026</time><strong>Regie.ai</strong><span class="mv ">change</span></p>
+<p class="t-what">Credit prices now shown before enrichment runs</p>
+<p class="t-src"><a href="https://regie.ai/pricing" rel="nofollow noopener">Source: regie.ai</a></p></li><li class="t-ch"><p class="t-chh"><time>08 Dec 2026</time><strong>Clay</strong><span class="mv ">new plan</span></p>
+<p class="t-what">Flex plan introduced at $50 a month</p>
+<p class="t-src"><a href="https://www.clay.com/pricing" rel="nofollow noopener">Source: clay.com</a></p></li><li class="t-ch"><p class="t-chh"><time>by 07 Dec 2026</time><strong>Valley</strong><span class="mv p-down">▼ price cut</span></p>
+<p class="t-what">Self-serve price cut to $149 a month (was $500 for the first seat)</p>
+<p class="t-src"><a href="https://www.joinvalley.co/pricing" rel="nofollow noopener">Source: joinvalley.co</a></p></li><li class="t-ch"><p class="t-chh"><time>07 Dec 2026</time><strong>Monaco</strong><span class="mv ">change</span></p>
+<p class="t-what">Pricing explained publicly: $10,000 upfront, then usage</p>
+<p class="t-src"><a href="https://www.monaco.com/pricing" rel="nofollow noopener">Source: monaco.com</a></p></li></ol></div></section><section class="t-panel p-locked" data-panel="4" tabindex="-1" aria-labelledby="t-lk">
+<header class="t-ph"><h2 id="t-lk"><kbd>F4</kbd>Locked</h2><span>private findings · counts only</span></header>
+<div><ul><li class="t-lk"><b>2</b><span class="lb">pricing pages showing two versions
+<span class="t-blur" aria-hidden="true">KXQVRMTZ · ZRMQXVKW</span></span><span class="t-lock">LOCKED</span></li><li class="t-lk"><b>1</b><span class="lb">new comparison page this week
+<span class="t-blur" aria-hidden="true">ZRMQXVKW</span></span><span class="t-lock">LOCKED</span></li><li class="t-lk"><b>1</b><span class="lb">wrong price claim found this week
+<span class="t-blur" aria-hidden="true">MTKZQXV</span></span><span class="t-lock">LOCKED</span></li><li class="t-lk"><b>1</b><span class="lb">new page not linked yet, found this week
+<span class="t-blur" aria-hidden="true">VQKXZRMTW</span></span><span class="t-lock">LOCKED</span></li></ul>
+<div class="t-access"><span>Names and details: client access</span><a id="t-access" href="https://trackcompetition.com"><kbd>F4</kbd>Client access</a></div></div></section></div></div>
+<nav class="t-keys" aria-label="Terminal keys">
+<button type="button" data-key="1" aria-pressed="false"><kbd>F1</kbd>Prices</button>
+<button type="button" data-key="2" aria-pressed="true"><kbd>F2</kbd>Deadlines</button>
+<button type="button" data-key="3" aria-pressed="false"><kbd>F3</kbd>Changes</button>
+<button type="button" data-key="4" aria-pressed="false"><kbd>F4</kbd><span>Client<span class="lg"> access</span></span></button>
+<button type="button" data-key="esc" class="k-esc"><kbd>ESC</kbd>Pitch</button>
+<span class="t-note">Keys 1 to 4 · public data only</span></nav></div>
+<div id="crt" aria-hidden="true"><i></i></div>
+<noscript><style>.rail{display:none}</style></noscript></main>
 <footer><div class="wrap">
 <p class="stamp">Prices last checked against each company's own pricing page on 2026-12-20. Every price links to its source.</p>
 <p>Prices as published by each company, checked against the company's own pricing page on the date shown.
@@ -735,67 +1078,151 @@ We are not affiliated with any company listed.</p>
 <div class="row"><p><a href="../how-we-verify/">How we check</a> · <a href="../pricing-index/">Price index</a> ·
 <a href="../data/price_index.csv">Download the data</a> · <a href="../feed.xml">Feed</a></p>
 </div></div></footer>
-<script>
-(function(){
-  var d=document.documentElement, sw=document.getElementById('mode'), theme=document.querySelector('meta[name="theme-color"]');
-  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(!document.startViewTransition) d.classList.add('novt');
+<script>(function(){
+  var d=document.documentElement, sw=document.getElementById('mode'), crt=document.getElementById('crt'),
+      theme=document.querySelector('meta[name="theme-color"]');
+  if(!sw) return;
+  function mm(q){return window.matchMedia?window.matchMedia(q):{matches:false};}
+  var still=mm('(prefers-reduced-motion: reduce)'), narrow=mm('(max-width:1099px)');
+  var busy=false, timer=null, pitchY=0;
+  var clockEl=document.getElementById('t-clock'), dateEl=document.getElementById('t-date');
+  var DAYS=['SUN','MON','TUE','WED','THU','FRI','SAT'], MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+  function p2(n){return (n<10?'0':'')+n;}
+  function isTerm(){return d.classList.contains('term');}
+
+  /* live numbers: days left are worked out from the dates, in UTC, in the reader's browser */
+  function live(){
+    var n=new Date(), t0=Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()), open=0;
+    [].forEach.call(document.querySelectorAll('[data-date]'),function(el){
+      var p=el.getAttribute('data-date').split('-'), left=Math.round((Date.UTC(+p[0],p[1]-1,+p[2])-t0)/864e5);
+      el.classList.remove('u-hot','u-warm');
+      if(left>=0&&left<=14) el.classList.add('u-hot'); else if(left>14&&left<=60) el.classList.add('u-warm');
+      el.classList.toggle('passed',left<0);
+      if(left>=0&&el.hasAttribute('data-count')) open++;
+      [].forEach.call(el.querySelectorAll('[data-days]'),function(x){
+        var f=x.getAttribute('data-days'); x.textContent=f==='d'?left+'D':String(left);
+      });
+      [].forEach.call(el.querySelectorAll('[data-unit]'),function(x){x.textContent=left===1?'DAY LEFT':'DAYS LEFT';});
+      [].forEach.call(el.querySelectorAll('[data-w]'),function(x){x.style.setProperty('--w',Math.max(0,Math.min(100,left/1.2))+'%');});
+    });
+    [].forEach.call(document.querySelectorAll('[data-open]'),function(x){x.textContent=String(open);});
+    var none=document.getElementById('t-dl-none'); if(none) none.hidden=open>0;
+  }
+  function tick(){
+    var n=new Date();
+    if(clockEl) clockEl.textContent=p2(n.getUTCHours())+':'+p2(n.getUTCMinutes())+':'+p2(n.getUTCSeconds())+' UTC';
+    if(dateEl) dateEl.textContent=DAYS[n.getUTCDay()]+' '+p2(n.getUTCDate())+' '+MON[n.getUTCMonth()]+' '+n.getUTCFullYear();
+    if(n.getUTCHours()===0&&n.getUTCMinutes()===0&&n.getUTCSeconds()===0) live();
+  }
+  function fitTicker(){
+    var run=document.getElementById('t-run');
+    if(run&&run.scrollWidth) run.style.setProperty('--dur',Math.max(40,Math.round(run.scrollWidth/2/48))+'s');
+  }
   function apply(term){
+    if(term&&!isTerm()) pitchY=window.pageYOffset||0;
     d.classList.toggle('term',term);
     sw.setAttribute('aria-checked',term?'true':'false');
-    if(theme) theme.setAttribute('content',term?'#0b1830':'#f6f4ee');
+    if(theme) theme.setAttribute('content',term?'#04070d':'#f6f4ee');
+    if(term){ if(!timer){tick(); timer=setInterval(tick,1000);} fitTicker(); }
+    else { if(timer){clearInterval(timer); timer=null;} window.scrollTo(0,pitchY); }
   }
-  function set(term,animate,write){
-    if(term===d.classList.contains('term')&&sw.getAttribute('aria-checked')===String(term)) return;
-    var before=sw.getBoundingClientRect().top;
-    function go(){apply(term); var moved=sw.getBoundingClientRect().top-before; if(moved) window.scrollBy(0,moved);}
-    if(animate&&!reduce&&document.startViewTransition) document.startViewTransition(go);
-    else go();
-    if(write&&window.history&&history.replaceState)
-      history.replaceState(null,'',term?'#terminal':location.pathname+location.search);
+  function flip(term,animate){
+    if(busy||term===isTerm()) return;
+    if(!animate||still.matches||!crt){ apply(term); return; }
+    busy=true;
+    sw.setAttribute('aria-checked',term?'true':'false');          /* the knob travels first */
+    crt.className='on shut';                                       /* the screen powers down */
+    setTimeout(function(){ apply(term); d.classList.add(term?'booting':'waking'); crt.className='on open'; },330);
+    setTimeout(function(){ crt.className=''; d.classList.remove('booting','waking'); busy=false; },600);
   }
-  sw.addEventListener('click',function(){set(!d.classList.contains('term'),true,true);});
-  window.addEventListener('hashchange',function(){set(location.hash==='#terminal',true,false);});
-  apply(location.hash==='#terminal');
+  function go(term){
+    flip(term,true);
+    if(window.history&&history.replaceState) history.replaceState(null,'',term?'#terminal':location.pathname+location.search);
+  }
+  sw.addEventListener('click',function(){ go(!(sw.getAttribute('aria-checked')==='true')); });
+  window.addEventListener('hashchange',function(){ flip(location.hash==='#terminal',true); });
 
-  /* price table: search, sort, show all */
-  var body=document.getElementById('pt-body'); if(!body) return;
-  var rows=[].slice.call(body.rows), q=document.getElementById('pt-q'), count=document.getElementById('pt-count'),
-      more=document.getElementById('pt-more'), sorts=[].slice.call(document.querySelectorAll('[data-sort-by]'));
-  var key='name', asc=true, all=false,
-      LIMIT=(window.matchMedia&&window.matchMedia('(max-width:900px)').matches)?12:20;
-  function val(r){return key==='price'?r.dataset.price:key==='cat'?r.dataset.cat+' '+r.dataset.name:r.dataset.name;}
+  /* panels and keys */
+  var keys=[].slice.call(document.querySelectorAll('.t-keys [data-key]')), q=document.getElementById('pt-q');
+  function show(n){
+    d.setAttribute('data-p',n);
+    keys.forEach(function(b){ if(b.hasAttribute('aria-pressed')) b.setAttribute('aria-pressed',b.getAttribute('data-key')===n?'true':'false'); });
+  }
+  function key(n){
+    if(n==='esc'){ go(false); sw.focus(); return; }
+    show(n);
+    if(n==='4'&&!narrow.matches){ var a=document.getElementById('t-access'); if(a) window.location.href=a.href; return; }
+    if(n==='1'&&q&&!narrow.matches){ q.focus(); return; }
+    var p=document.querySelector('.t-panel[data-panel="'+n+'"]'); if(p) p.focus({preventScroll:true});
+  }
+  keys.forEach(function(b){ b.addEventListener('click',function(){ key(b.getAttribute('data-key')); }); });
+  [].forEach.call(document.querySelectorAll('.t-panel'),function(p){
+    p.addEventListener('pointerdown',function(){ show(p.getAttribute('data-panel')); });
+    p.addEventListener('focusin',function(){ show(p.getAttribute('data-panel')); });
+  });
+  document.addEventListener('keydown',function(e){
+    if(!isTerm()||e.metaKey||e.ctrlKey||e.altKey) return;
+    var field=/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName||'');
+    if(e.key==='Escape'){
+      e.preventDefault();
+      if(field){ if(e.target.value){ e.target.value=''; draw(); } else e.target.blur(); return; }
+      key('esc'); return;
+    }
+    if(field) return;
+    if(e.key>='1'&&e.key<='4'){ e.preventDefault(); key(e.key); }
+    else if(e.key==='/'&&q){ e.preventDefault(); show('1'); q.focus(); }
+  });
+
+  /* ticker pause */
+  var pause=document.getElementById('t-pause'), tk=document.getElementById('t-ticker');
+  if(pause) pause.addEventListener('click',function(){
+    var on=tk.classList.toggle('paused');
+    pause.setAttribute('aria-pressed',on?'true':'false'); pause.textContent=on?'PLAY':'PAUSE';
+  });
+
+  /* price board: command line filter and sorting */
+  var body=document.querySelector('#pt-table tbody'), rows=body?[].slice.call(body.rows):[], count=document.getElementById('pt-count'),
+      none=document.getElementById('pt-none'), heads=[].slice.call(document.querySelectorAll('.t-tb th[data-sort]'));
+  var by='name', asc=true;
+  rows.forEach(function(r){                      /* search and sort keys come from the row's own text */
+    r._name=r.cells[0].textContent.toLowerCase(); r._cat=r.cells[1].textContent.toLowerCase();
+    r._find=r.textContent.toLowerCase().replace(/\s+/g,' ');
+    [1,3,4,5].forEach(function(i){ r.cells[i].title=r.cells[i].textContent; });
+    var a=r.cells[7].querySelector('a'); if(a) a.setAttribute('aria-label','Source: '+r.cells[0].textContent+' pricing page');
+  });
+  function val(r){ return by==='price'?r.getAttribute('data-price'):by==='cat'?r._cat+' '+r._name:by==='chk'?r.getAttribute('data-chk')+' '+r._name:r._name; }
   function draw(){
-    var text=(q.value||'').toLowerCase().trim(), shown=0, match=0;
+    if(!body) return;
+    var words=(q&&q.value||'').toLowerCase().split(/\s+/).filter(Boolean), shown=0;
     rows.sort(function(a,b){
       var x=val(a), y=val(b);
-      if(key==='price'){var lx=x.charAt(0)==='z', ly=y.charAt(0)==='z'; if(lx!==ly) return lx?1:-1;}
+      if(by==='price'){ var lx=x.charAt(0)==='z', ly=y.charAt(0)==='z'; if(lx!==ly) return lx?1:-1; }
       return (asc?1:-1)*x.localeCompare(y,undefined,{numeric:true,sensitivity:'base'});
     });
     rows.forEach(function(r){
-      var ok=!text||r.dataset.name.indexOf(text)>-1||r.dataset.cat.toLowerCase().indexOf(text)>-1;
-      if(ok) match++;
-      var show=ok&&(all||text||shown<LIMIT);
-      r.hidden=!show; if(show) shown++;
+      var ok=words.every(function(w){return r._find.indexOf(w)>-1;});
+      r.hidden=!ok; if(ok) shown++;
       body.appendChild(r);
     });
-    count.textContent=shown+' of '+match+(text?' matching':'')+' shown';
-    more.hidden=!!text||match<=LIMIT;
-    more.textContent=all?'Show fewer':'Show all '+match;
-    more.setAttribute('aria-expanded',all?'true':'false');
+    if(count) count.textContent=shown+'/'+rows.length;
+    if(none) none.hidden=shown>0;
   }
-  sorts.forEach(function(b){b.addEventListener('click',function(){
-    var k=b.getAttribute('data-sort-by');
-    if(k===key) asc=!asc; else {key=k; asc=true;}
-    sorts.forEach(function(x){
-      var on=x===b; x.setAttribute('aria-pressed',on?'true':'false');
-      x.querySelector('span').textContent=on?(asc?'\u2191':'\u2193'):'';
+  heads.forEach(function(th){
+    var b=th.querySelector('button'); if(!b) return;
+    b.addEventListener('click',function(){
+      var k=th.getAttribute('data-sort');
+      if(k===by) asc=!asc; else { by=k; asc=true; }
+      heads.forEach(function(x){x.removeAttribute('aria-sort');});
+      th.setAttribute('aria-sort',asc?'ascending':'descending');
+      draw();
     });
-    draw();
-  });});
-  q.addEventListener('input',draw);
-  more.addEventListener('click',function(){all=!all; draw();});
-  draw();
+  });
+  if(q) q.addEventListener('input',draw);
+  var cmd=document.getElementById('t-cmd'); if(cmd&&q) cmd.addEventListener('click',function(){q.focus();});
+
+  show(d.getAttribute('data-p')||'2');
+  live(); draw();
+  apply(location.hash==='#terminal');
 })();
 </script>
 </body></html>
