@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orum pricing: plans and price history</title>
+<meta name="description" content="Orum pricing, checked by a person on 2026-12-20: entry price Not public (demo only), pricing model and price history.">
+<link rel="canonical" href="https://aj2936.github.io/trackcompetition-site/company/orum/">
+<meta property="og:title" content="Orum pricing: plans and price history"><meta property="og:description" content="Orum pricing, checked by a person on 2026-12-20: entry price Not public (demo only), pricing model and price history.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aj2936.github.io/trackcompetition-site/company/orum/">
+<meta property="og:site_name" content="trackcompetition">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#14213D">
+<link rel="alternate" type="application/atom+xml" title="AI sales tool price changes and deadlines" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="AI sales tool price and plan changes" href="../../changes/feed.xml">
+<style>
+:root { --navy:#14213D; --paper:#F7F6F2; --green:#1F6F5C; --ink:#1d2433; --muted:#4f586a; --line:#dedbd2; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--paper); color:var(--ink);
+       font:18px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+a { color:var(--green); }
+.wrap { max-width:1120px; margin:0 auto; padding:0 16px; }
+.top { background:var(--navy); color:#fff; }
+.top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:14px; padding-bottom:14px; flex-wrap:wrap; }
+.logo { color:#fff; text-decoration:none; font-weight:700; letter-spacing:-.02em; font-size:20px; }
+.logo b { color:#7fd1b3; }
+.top nav { display:flex; flex-wrap:wrap; gap:4px 18px; }
+.top nav a { color:#fff; text-decoration:none; font-size:16px; padding:6px 0; }
+main { padding:36px 0 56px; }
+h1 { color:var(--navy); font-size:clamp(28px,4vw,40px); line-height:1.15; margin:0 0 12px; letter-spacing:-.01em; }
+h2 { color:var(--navy); font-size:24px; margin:36px 0 12px; }
+.lead { font-size:19px; max-width:760px; margin:0 0 16px; }
+.note { background:#fff; border:1px solid var(--line); border-left:5px solid var(--green); padding:12px 16px; margin:18px 0 24px; max-width:860px; }
+.filters { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 14px; }
+.filters label { font-size:15px; color:var(--muted); display:flex; flex-direction:column; gap:4px; }
+.filters select, .filters input { font:inherit; font-size:16px; padding:8px 10px; border:1px solid #c9c5b9; border-radius:4px; background:#fff; min-width:170px; }
+.count { color:var(--muted); font-size:15px; margin:0 0 8px; }
+.tablewrap { overflow-x:auto; background:#fff; border:1px solid var(--line); }
+table { border-collapse:collapse; width:100%; font-size:16px; }
+th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { background:#efede6; color:var(--navy); font-size:14px; text-transform:uppercase; letter-spacing:.04em; white-space:nowrap; }
+th button { all:unset; cursor:pointer; }
+th button::after { content:" ↕"; color:#9a9688; }
+th[aria-sort="ascending"] button::after { content:" ↑"; color:var(--navy); }
+th[aria-sort="descending"] button::after { content:" ↓"; color:var(--navy); }
+td.muted, .muted { color:var(--muted); }
+td.small { font-size:14px; min-width:180px; max-width:300px; }
+.pill { display:inline-block; font-size:13px; padding:1px 8px; border-radius:10px; background:#e7f1ec; color:var(--green); white-space:nowrap; }
+.pill.no { background:#eee; color:#555; }
+.feed article { background:#fff; border:1px solid var(--line); padding:16px 18px; margin:0 0 14px; }
+.feed h3 { margin:0 0 6px; font-size:19px; color:var(--navy); }
+.tag { display:inline-block; font-size:13px; font-weight:600; color:#fff; background:var(--green); padding:2px 8px; border-radius:3px; }
+.tag.deadline_or_sunset { background:#9b2c2c; }
+.diff { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; font-size:15px; }
+.diff div { border:1px solid var(--line); padding:8px 10px; overflow-wrap:anywhere; }
+.diff .b { background:#fbf3f2; } .diff .a { background:#f1f8f4; }
+.diff strong { display:block; font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+dl.facts { display:grid; grid-template-columns:max-content 1fr; gap:6px 18px; background:#fff; border:1px solid var(--line); padding:16px 18px; max-width:760px; box-sizing:border-box; }
+dl.facts dt { color:var(--muted); } dl.facts dd { margin:0; min-width:0; overflow-wrap:anywhere; }
+.skip { position:absolute; left:-9999px; top:0; background:#fff; color:var(--navy); padding:8px 12px; z-index:10; }
+.skip:focus { left:8px; top:8px; }
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible { outline:3px solid #f0b429; outline-offset:2px; }
+.stampline { font-size:16px; color:var(--muted); margin:-4px 0 16px; }
+.stamp { color:var(--ink); }
+ul.proof { background:#fff; border:1px solid var(--line); padding:12px 16px 12px 34px; max-width:760px; font-size:15px; }
+ul.proof code { overflow-wrap:anywhere; word-break:break-all; font-size:13px; }
+ul.plain li { margin:0 0 8px; }
+main li { overflow-wrap:anywhere; }
+.small { font-size:14px; }
+details summary { cursor:pointer; color:var(--green); font-size:14px; padding:4px 0; min-height:24px; }
+footer { border-top:1px solid var(--line); padding:22px 0 40px; color:var(--muted); font-size:15px; }
+.cta { display:inline-block; background:var(--green); color:#fff; padding:11px 18px; border-radius:4px; text-decoration:none; font-weight:600; }
+@media (max-width:700px) {
+  body { font-size:16px; } .lead { font-size:17px; }
+  .diff { grid-template-columns:1fr; }
+  .filters label { flex:1 1 100%; } .filters select, .filters input { min-width:0; width:100%; }
+  table.index thead { display:none; }
+  table.index, table.index tbody, table.index tr, table.index td { display:block; width:100%; }
+  table.index tr { border-bottom:1px solid var(--line); padding:8px 0; }
+  table.index td { border:0; padding:3px 12px; }
+  table.index td[data-label]::before { content:attr(data-label) ": "; color:var(--muted); font-size:14px; }
+  table.index td.name { font-size:18px; font-weight:600; }
+}
+@media print { .top nav, .filters, footer .cta { display:none; } body { background:#fff; } }
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Orum pricing", "url": "https://aj2936.github.io/trackcompetition-site/company/orum/", "dateModified": "2026-12-20", "about": {"@type": "Organization", "name": "Orum", "url": "https://www.orum.com"}, "citation": "https://www.orum.com/pricing", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pricing index", "item": "https://aj2936.github.io/trackcompetition-site/pricing-index/"}, {"@type": "ListItem", "position": 2, "name": "Orum", "item": "https://aj2936.github.io/trackcompetition-site/company/orum/"}]}}</script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="logo" href="../../">track<b>competition</b></a>
+<nav aria-label="Main"><a href="../../pricing-index/">Pricing index</a><a href="../../category/">Cheapest by job</a><a href="../../deadlines/">Deadlines</a><a href="../../changes/">Changes</a><a href="../../how-we-verify/">How we check</a></nav></div></header>
+<main id="main"><div class="wrap"><p class="muted"><a href="../../pricing-index/">Pricing index</a> › Calls and coaching</p>
+<h1>Orum pricing</h1>
+<p class="stampline">Checked by a person on 2026-12-20 against
+<a href="https://www.orum.com/pricing" rel="nofollow noopener">Orum's own pricing page</a>.</p>
+<dl class="facts">
+<dt>Entry price</dt><dd><span class="muted">Not public (demo only)</span></dd>
+<dt>Pricing model</dt><dd>By quote, per package and number of users; 9 seats minimum</dd>
+<dt>Free plan or trial</dt><dd>Free trial (500 dials)</dd>
+<dt>Channels</dt><dd>Calls</dd>
+<dt>Latest change</dt><dd>Scout AI acquired; phone-data agent Scout by Orum launched <span class="muted">(2026-07-15)</span></dd>
+<dt>Category</dt><dd>Calls and coaching</dd>
+<dt>Compare with</dt><dd><a href="../../category/ai-dialer/">AI dialer tools, cheapest first</a></dd>
+<dt>Last checked</dt><dd>2026-12-20</dd>
+<dt>Source</dt><dd><a href="https://www.orum.com/pricing" rel="nofollow noopener">https://www.orum.com/pricing</a></dd>
+<dt>Wrong?</dt><dd><a href="mailto:?subject=Correction%3A%20Orum%20pricing&amp;body=Company%3A%20Orum%0ASource%20page%3A%20https%3A//www.orum.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></dd>
+</dl>
+<h2>Proof</h2>
+<ul class="proof"><li>Our saved copy of the source page: 2026-12-20</li><li>SHA-256 fingerprint of that copy: <code>fc8cddc9b8550f8ae0ef190da4d17d3052e93b31e2d030a36c0b256abd2a35d0</code></li></ul>
+<p class="muted small">What a fingerprint is: <a href="../../how-we-verify/">how we check prices</a>.</p>
+<h2>Price history</h2>
+<div class="tablewrap"><table class="index"><thead><tr><th>Date</th><th>Entry price</th><th>How we know</th><th>Source</th></tr></thead><tbody><tr><td data-label="Date">2026-12-20</td><td data-label="Entry price">Not public (demo only)</td><td data-label="How we know">price index (changed only through an approved review)</td><td data-label="Source"><a href="https://www.orum.com/pricing" rel="nofollow noopener">Source</a></td></tr></tbody></table></div>
+
+<h2>Recent checked changes</h2>
+<div class="feed"><p class="muted">No checked price, plan or deadline changes yet.</p></div>
+<h2>Pages we read every day</h2><ul><li>Pricing page: <a href="https://www.orum.com/pricing" rel="nofollow noopener">https://www.orum.com/pricing</a></li><li>Changelog page: <a href="https://www.orum.com/product-updates" rel="nofollow noopener">https://www.orum.com/product-updates</a></li><li>Blog page: <a href="https://www.orum.com/blog" rel="nofollow noopener">https://www.orum.com/blog</a></li></ul>
+<p class="muted">Prices as published by Orum. We are not affiliated with Orum.</p></div></main>
+<footer><div class="wrap"><p class="stamp">Price checked by a person on 2026-12-20. <a href="https://www.orum.com/pricing" rel="nofollow noopener">Source</a>.</p>
+<p>Prices as published by each company, checked by a person on the date shown. We are not affiliated with any company listed.
+<a href="../../how-we-verify/">How we check prices</a> · <a href="../../feed.xml">Feed</a> · <a href="https://trackcompetition.com">About trackcompetition</a></p>
+<p><a class="cta" href="https://trackcompetition.com">Get a free monthly report on your competitors' prices</a></p></div></footer>
+
+</body></html>

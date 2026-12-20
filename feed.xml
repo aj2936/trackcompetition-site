@@ -4,5 +4,11 @@
 <subtitle>Checked price changes and deadlines at AI sales tools. Each entry links to its source.</subtitle>
 <id>https://aj2936.github.io/trackcompetition-site/feed.xml</id>
 <link rel="self" href="https://aj2936.github.io/trackcompetition-site/feed.xml"/><link href="https://aj2936.github.io/trackcompetition-site/"/>
-<updated>2026-12-20T15:13:03Z</updated><author><name>trackcompetition</name></author>
+<updated>2026-12-20T06:00:00Z</updated><author><name>trackcompetition</name></author>
+<entry><title>Clay: deadline 2026-12-31</title><id>urn:trackcompetition:deadline:3b0d86a0c7a98690</id><link href="https://aj2936.github.io/trackcompetition-site/deadlines/#d-3b0d86a0c7a98690"/>
+<updated>2026-12-20T06:00:00Z</updated><summary>“Legacy Starter, Explorer, and Pro plans include a set of features built for modern plans at no extra cost, through December 31, 2026.” Source: https://university.clay.com/docs/legacy-plans</summary></entry>
+<entry><title>Lavender: deadline 2026-12-31</title><id>urn:trackcompetition:deadline:72154567e118e22d</id><link href="https://aj2936.github.io/trackcompetition-site/deadlines/#d-72154567e118e22d"/>
+<updated>2026-12-20T06:00:00Z</updated><summary>“The email coach retires December 31, 2026” Source: https://lavender.ai/coach</summary></entry>
+<entry><title>Salesloft: deadline 2027-01-31</title><id>urn:trackcompetition:deadline:ff61b0ac4e93084b</id><link href="https://aj2936.github.io/trackcompetition-site/deadlines/#d-ff61b0ac4e93084b"/>
+<updated>2026-12-20T06:00:00Z</updated><summary>“Salesloft is retiring Drift, its conversational marketing product, on January 31, 2027.” Source: https://help.salesloft.com/s/article/Drift-Sunset-FAQ</summary></entry>
 </feed>
