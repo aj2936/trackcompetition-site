@@ -8,91 +8,236 @@
 <meta property="og:type" content="website"><meta property="og:url" content="https://aj2936.github.io/trackcompetition-site/pricing-index/">
 <meta property="og:site_name" content="trackcompetition">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#14213D">
+<meta name="theme-color" content="#0b1830">
+<link rel="preload" href="../assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" type="application/atom+xml" title="AI sales tool price changes and deadlines" href="../feed.xml">
 <link rel="alternate" type="application/rss+xml" title="AI sales tool price and plan changes" href="../changes/feed.xml">
 <style>
-:root { --navy:#14213D; --paper:#F7F6F2; --green:#1F6F5C; --ink:#1d2433; --muted:#4f586a; --line:#dedbd2; }
-* { box-sizing:border-box; }
-html { -webkit-text-size-adjust:100%; }
-body { margin:0; background:var(--paper); color:var(--ink);
-       font:18px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-a { color:var(--green); }
-.wrap { max-width:1120px; margin:0 auto; padding:0 16px; }
-.top { background:var(--navy); color:#fff; }
-.top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:14px; padding-bottom:14px; flex-wrap:wrap; }
-.logo { color:#fff; text-decoration:none; font-weight:700; letter-spacing:-.02em; font-size:20px; }
-.logo b { color:#7fd1b3; }
-.top nav { display:flex; flex-wrap:wrap; gap:4px 18px; }
-.top nav a { color:#fff; text-decoration:none; font-size:16px; padding:6px 0; }
-main { padding:36px 0 56px; }
-h1 { color:var(--navy); font-size:clamp(28px,4vw,40px); line-height:1.15; margin:0 0 12px; letter-spacing:-.01em; }
-h2 { color:var(--navy); font-size:24px; margin:36px 0 12px; }
-.lead { font-size:19px; max-width:760px; margin:0 0 16px; }
-.note { background:#fff; border:1px solid var(--line); border-left:5px solid var(--green); padding:12px 16px; margin:18px 0 24px; max-width:860px; }
-.filters { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 14px; }
-.filters label { font-size:15px; color:var(--muted); display:flex; flex-direction:column; gap:4px; }
-.filters select, .filters input { font:inherit; font-size:16px; padding:8px 10px; border:1px solid #c9c5b9; border-radius:4px; background:#fff; min-width:170px; }
-.count { color:var(--muted); font-size:15px; margin:0 0 8px; }
-.tablewrap { overflow-x:auto; background:#fff; border:1px solid var(--line); }
-table { border-collapse:collapse; width:100%; font-size:16px; }
-th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
-th { background:#efede6; color:var(--navy); font-size:14px; text-transform:uppercase; letter-spacing:.04em; white-space:nowrap; }
-th button { all:unset; cursor:pointer; }
-th button::after { content:" ↕"; color:#9a9688; }
-th[aria-sort="ascending"] button::after { content:" ↑"; color:var(--navy); }
-th[aria-sort="descending"] button::after { content:" ↓"; color:var(--navy); }
-td.muted, .muted { color:var(--muted); }
-td.small { font-size:14px; min-width:180px; max-width:300px; }
-.pill { display:inline-block; font-size:13px; padding:1px 8px; border-radius:10px; background:#e7f1ec; color:var(--green); white-space:nowrap; }
-.pill.no { background:#eee; color:#555; }
-.feed article { background:#fff; border:1px solid var(--line); padding:16px 18px; margin:0 0 14px; }
-.feed h3 { margin:0 0 6px; font-size:19px; color:var(--navy); }
-.tag { display:inline-block; font-size:13px; font-weight:600; color:#fff; background:var(--green); padding:2px 8px; border-radius:3px; }
-.tag.deadline_or_sunset { background:#9b2c2c; }
-.diff { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; font-size:15px; }
-.diff div { border:1px solid var(--line); padding:8px 10px; overflow-wrap:anywhere; }
-.diff .b { background:#fbf3f2; } .diff .a { background:#f1f8f4; }
-.diff strong { display:block; font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
-dl.facts { display:grid; grid-template-columns:max-content 1fr; gap:6px 18px; background:#fff; border:1px solid var(--line); padding:16px 18px; max-width:760px; box-sizing:border-box; }
-dl.facts dt { color:var(--muted); } dl.facts dd { margin:0; min-width:0; overflow-wrap:anywhere; }
-.skip { position:absolute; left:-9999px; top:0; background:#fff; color:var(--navy); padding:8px 12px; z-index:10; }
-.skip:focus { left:8px; top:8px; }
-a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible { outline:3px solid #f0b429; outline-offset:2px; }
-.stampline { font-size:16px; color:var(--muted); margin:-4px 0 16px; }
-.stamp { color:var(--ink); }
-ul.proof { background:#fff; border:1px solid var(--line); padding:12px 16px 12px 34px; max-width:760px; font-size:15px; }
-ul.proof code { overflow-wrap:anywhere; word-break:break-all; font-size:13px; }
-ul.plain li { margin:0 0 8px; }
-main li { overflow-wrap:anywhere; }
-.small { font-size:14px; }
-details summary { cursor:pointer; color:var(--green); font-size:14px; padding:4px 0; min-height:24px; }
-footer { border-top:1px solid var(--line); padding:22px 0 40px; color:var(--muted); font-size:15px; }
-.cta { display:inline-block; background:var(--green); color:#fff; padding:11px 18px; border-radius:4px; text-decoration:none; font-weight:600; }
-@media (max-width:700px) {
-  body { font-size:16px; } .lead { font-size:17px; }
-  .diff { grid-template-columns:1fr; }
-  .filters label { flex:1 1 100%; } .filters select, .filters input { min-width:0; width:100%; }
-  table.index thead { display:none; }
-  table.index, table.index tbody, table.index tr, table.index td { display:block; width:100%; }
-  table.index tr { border-bottom:1px solid var(--line); padding:8px 0; }
-  table.index td { border:0; padding:3px 12px; }
-  table.index td[data-label]::before { content:attr(data-label) ": "; color:var(--muted); font-size:14px; }
-  table.index td.name { font-size:18px; font-weight:600; }
+@font-face{font-family:"Inter Tight";src:url(../assets/fonts/inter-tight.woff2) format("woff2");font-weight:400 720;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(../assets/fonts/jetbrains-mono.woff2) format("woff2");font-weight:400 600;font-display:swap}
+:root{--ink:#0b1830;--ink2:#112240;--ink3:#1b2f52;--paper:#f6f4ee;--paper2:#ece9e0;--sheet:#fbfaf6;
+--text:#0b1830;--muted:#4a5571;--rule:#d5d1c5;--rule-ink:#283a5e;--on-ink:#f3f0e8;--on-ink-muted:#a9b6d0;
+--hot:#b3261e;--warm:#8a4b00;--up:#136b40;--down:#b3261e;
+--hot-ink:#ff9d8c;--warm-ink:#f4c06a;--up-ink:#82dcaa;--down-ink:#ff9d8c;
+--sans:"Inter Tight",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font:18px/1.55 var(--sans);font-kerning:normal}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.mono,code,.num{font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;letter-spacing:0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--paper);color:var(--ink);padding:10px 14px;z-index:10}
+.skip:focus{left:8px;top:8px}
+/* header and status line */
+.top{background:var(--ink);color:var(--on-ink)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:4px 24px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.logo{color:var(--on-ink);text-decoration:none;font-size:22px;letter-spacing:-.035em;font-weight:400;padding:4px 0}
+.logo b{font-weight:700}
+.top nav{display:flex;flex-wrap:wrap;margin:0 -10px}
+.top nav a{color:var(--on-ink);text-decoration:none;font-size:16px;padding:8px 10px}
+.top nav a:hover{text-decoration:underline}
+.top nav a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.status{background:var(--ink2);color:var(--on-ink-muted);border-top:1px solid var(--rule-ink);border-bottom:1px solid var(--rule-ink);font:13px/1.5 var(--mono);font-variant-numeric:tabular-nums}
+.status .wrap{display:flex;flex-wrap:wrap;gap:2px 22px;padding-top:7px;padding-bottom:7px}
+.status b{color:var(--on-ink);font-weight:600}
+/* type */
+main{padding:44px 0 64px}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:0 0 14px;max-width:24ch;text-wrap:balance}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;letter-spacing:-.02em;font-weight:700;margin:44px 0 14px}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.01em;margin:0 0 6px}
+p{margin:0 0 14px}
+.lead{font-size:20px;line-height:1.5;max-width:40em;margin:0 0 18px}
+.muted,td.muted{color:var(--muted)}
+.small{font-size:15px}
+.crumbs{font-size:15px;color:var(--muted);margin:0 0 10px}
+.note{border-left:3px solid var(--ink);background:var(--sheet);padding:12px 16px;margin:18px 0 24px;max-width:52em;font-size:17px}
+.stampline{font-size:17px;color:var(--muted);margin:-2px 0 20px}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin:0 0 22px}
+.links a{padding:2px 0}
+/* buttons */
+.btn{display:inline-block;background:var(--ink);color:var(--on-ink);font-weight:650;text-decoration:none;padding:13px 20px;border-radius:2px;line-height:1.3}
+.btn:hover{background:var(--ink3)}
+.dark .btn{background:var(--paper);color:var(--ink)}
+.dark .btn:hover{background:#fff}
+/* data colours: meaning only */
+.u-hot{color:var(--hot)}.u-warm{color:var(--warm)}.p-up{color:var(--up)}.p-down{color:var(--down)}
+.dark .u-hot{color:var(--hot-ink)}.dark .u-warm{color:var(--warm-ink)}.dark .p-up{color:var(--up-ink)}.dark .p-down{color:var(--down-ink)}
+/* tables */
+.tablewrap{overflow-x:auto;border-top:2px solid var(--ink);background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--rule);vertical-align:baseline}
+thead th{font-weight:650;font-size:14px;color:var(--muted);white-space:nowrap;background:var(--paper2)}
+tbody tr:hover{background:var(--paper2)}
+td.num,td.date{font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-size:15px;white-space:nowrap}
+td.name{font-weight:650}
+td.small{font-size:15px;min-width:170px;max-width:300px}
+.amt{font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-weight:600;display:inline-block;min-width:8.5ch;text-align:right;margin-right:10px}
+.unit{color:var(--muted);font-size:15px}
+th button{all:unset;cursor:pointer;min-height:24px;display:inline-block}
+th button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+th button::after{content:" \2195";color:var(--muted)}
+th[aria-sort="ascending"] button::after{content:" \2191";color:var(--text)}
+th[aria-sort="descending"] button::after{content:" \2193";color:var(--text)}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.filters label{font-size:15px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.filters select,.filters input{font:inherit;font-size:16px;color:var(--text);padding:9px 10px;border:1px solid #8e8a7e;border-radius:2px;background:#fff;min-width:180px}
+.count{color:var(--muted);font:14px var(--mono);margin:0 0 8px}
+.pill{font:13px var(--mono);white-space:nowrap}
+/* home: hero and tape */
+.dark{background:var(--ink);color:var(--on-ink)}
+.home main{padding:0}
+.hero{padding:52px 0 60px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:start}
+.hero .wrap>div:first-child{padding-top:8px}
+.hero h1{font-size:clamp(40px,5.4vw,66px);line-height:.98;letter-spacing:-.04em;margin:0 0 22px;max-width:12ch}
+.hero .sub{color:var(--on-ink-muted);font-size:20px;line-height:1.5;max-width:30em;margin:0 0 28px}
+.hero .sub b{color:var(--on-ink);font-weight:600}
+.hero .after{margin:16px 0 0;font-size:16px;color:var(--on-ink-muted)}
+.hero .after a{color:var(--on-ink)}
+.tape{border:1px solid var(--rule-ink);background:var(--ink2)}
+.tape-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 14px;padding:12px 16px;border-bottom:1px solid var(--rule-ink)}
+.tape-head h2{font-size:17px;letter-spacing:-.005em;margin:0;font-weight:650}
+.tape-head p{margin:0;font:13px var(--mono);color:var(--on-ink-muted)}
+.tape table{font-size:15px;background:transparent}
+.tape thead th{background:transparent;color:var(--on-ink-muted);font-weight:500;font-size:13px;padding:8px 12px;border-bottom:1px solid var(--rule-ink)}
+.tape tbody th{text-align:left;font-weight:650;font-size:14px;color:var(--on-ink);padding:14px 12px 6px;border-bottom:1px solid var(--rule-ink)}
+.tape td{padding:9px 12px;border-bottom:1px solid var(--rule-ink)}
+.tape tbody tr:hover{background:var(--ink3)}
+.tape td.date{font-size:13.5px;color:var(--on-ink-muted)}
+.tape td.co{font-weight:650;white-space:nowrap}
+.tape td.move{font-family:var(--mono);font-size:14px;white-space:nowrap;text-align:right;font-weight:600}
+.tape a.src{display:block;width:max-content;max-width:100%;margin-top:3px;color:var(--on-ink-muted);font:13px var(--mono);overflow-wrap:anywhere}
+.tape a.src:hover{color:var(--on-ink)}
+.tape th.move{text-align:right}
+.tape .q{color:var(--on-ink)}
+.tape-foot{padding:10px 16px;font-size:14px;color:var(--on-ink-muted);margin:0}
+.tape-foot a{color:var(--on-ink)}
+.sec{padding:64px 0;border-bottom:1px solid var(--rule)}
+.sec h2{font-size:clamp(28px,3.3vw,42px);line-height:1.05;letter-spacing:-.03em;margin:0 0 12px;max-width:20ch}
+.sec .intro{font-size:19px;max-width:38em;color:var(--muted);margin:0 0 34px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.cols.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cols>div{padding:16px 22px 6px;border-left:1px solid var(--rule)}
+.cols>div:first-child{border-left:0;padding-left:0}
+.cols .n{font:13px var(--mono);color:var(--muted);display:block;margin:0 0 10px}
+.cols h3{font-size:21px;margin:0 0 8px}
+.cols p{font-size:17px;margin:0 0 10px}
+.record{margin:34px 0 0;border:1px solid var(--rule);background:var(--sheet);padding:16px 18px;max-width:900px}
+.record h3{font-size:16px;margin:0 0 10px}
+.record dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px;margin:0;font-size:16px}
+.record dt{color:var(--muted)}
+.record dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.record code{font-size:14px;word-break:break-all}
+.cta-band{padding:60px 0}
+.cta-band .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
+.cta-band h2{font-size:clamp(30px,3.6vw,46px);line-height:1.02;letter-spacing:-.035em;margin:0 0 14px;max-width:16ch}
+.cta-band p{color:var(--on-ink-muted);font-size:19px;max-width:34em;margin:0}
+.cta-band .act p{font-size:16px;margin:12px 0 0}
+/* deadlines */
+.dl{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 28px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.dl:first-child{border-top:2px solid var(--ink)}
+.dl .left{font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero}
+.dl .days{font-size:46px;line-height:1;font-weight:600;letter-spacing:-.03em;display:block}
+.dl .lbl{font-size:14px;color:var(--muted);display:block;margin:6px 0 0}
+.dl .when{font-size:15px;display:block;margin:10px 0 0}
+.dl h2,.dl h3{font-size:24px;line-height:1.2;letter-spacing:-.015em;margin:0 0 8px}
+blockquote{margin:6px 0 12px;padding:2px 0 2px 16px;border-left:3px solid var(--ink);font-size:19px}
+.meta{font-size:16px;color:var(--muted)}
+/* changes */
+.feed article{border-bottom:1px solid var(--rule);padding:20px 0}
+.feed article:first-child{border-top:2px solid var(--ink)}
+.feed h3{margin:0 0 6px}
+.tag{font:600 13px var(--mono);border:1px solid currentColor;padding:1px 6px;border-radius:2px;white-space:nowrap}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;font-size:16px}
+.diff div{border:1px solid var(--rule);padding:8px 12px;overflow-wrap:anywhere;background:var(--sheet)}
+.diff .b{border-left:3px solid var(--down)}.diff .a{border-left:3px solid var(--up)}
+.diff strong{display:block;font-size:14px;color:var(--muted);font-weight:600}
+/* company facts and proof */
+dl.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0;border-top:2px solid var(--ink);max-width:880px;margin:0;background:var(--sheet)}
+dl.facts dt,dl.facts dd{padding:9px 14px;border-bottom:1px solid var(--rule);margin:0}
+dl.facts dt{color:var(--muted);font-size:16px}
+dl.facts dd{min-width:0;overflow-wrap:anywhere}
+ul.proof{border:1px solid var(--rule);background:var(--sheet);padding:12px 16px 12px 34px;max-width:880px;font-size:16px}
+ul.proof code{overflow-wrap:anywhere;word-break:break-all;font-size:14px}
+ul.plain{padding-left:20px}ul.plain li{margin:0 0 8px}
+main li{overflow-wrap:anywhere}
+.prose{max-width:44em}
+details summary{cursor:pointer;font-size:15px;padding:4px 0;min-height:24px;text-decoration:underline;text-underline-offset:3px}
+/* footer */
+footer{background:var(--ink);color:var(--on-ink-muted);font-size:16px;padding:34px 0 44px}
+footer a{color:var(--on-ink)}
+footer .btn{background:var(--paper);color:var(--ink)}footer .btn:hover{background:#fff}
+footer .stamp{color:var(--on-ink);font:14px/1.6 var(--mono)}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px 40px;align-items:center;border-top:1px solid var(--rule-ink);padding-top:20px;margin-top:18px}
+footer p{margin:0 0 8px;max-width:48em}
+@media (max-width:900px){
+  .hero .wrap,.cta-band .wrap{grid-template-columns:1fr;gap:34px}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cols>div:nth-child(3){border-left:0;padding-left:0}
+  .cols.three{grid-template-columns:1fr}
+  .cols.three>div{border-left:0;padding-left:0;border-top:1px solid var(--rule)}
+  .cols.three>div:first-child{border-top:0}
 }
-@media print { .top nav, .filters, footer .cta { display:none; } body { background:#fff; } }
+@media (max-width:700px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  main{padding:30px 0 48px}
+  .lead,.sec .intro,.hero .sub,.cta-band p{font-size:17px}
+  .top nav{margin:0 -8px}.top nav a{padding:6px 8px;font-size:15px}
+  .status{font-size:12px}
+  .hero{padding:34px 0 40px}
+  .hero h1{font-size:40px}
+  .sec{padding:44px 0}
+  .cols{grid-template-columns:1fr}
+  .cols>div,.cols>div:nth-child(3){border-left:0;padding:16px 0 6px;border-top:1px solid var(--rule)}
+  .cols>div:first-child{border-top:0}
+  .tape thead{display:none}
+  .tape table,.tape tbody{display:block}
+  .tape tbody tr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:10px;row-gap:2px;padding:10px 14px;border-bottom:1px solid var(--rule-ink)}
+  .tape tbody tr.grp{display:block;padding:0}
+  .tape tbody th{display:block;padding:14px 14px 6px}
+  .tape td{display:block;padding:0;border:0}
+  .tape td.date{grid-column:1;grid-row:1}
+  .tape td.co{grid-column:2;grid-row:1}
+  .tape td.move{grid-column:3;grid-row:1}
+  .tape td.what{grid-column:1/-1;grid-row:2;font-size:15px;margin-top:2px}
+  .diff{grid-template-columns:1fr}
+  .dl{grid-template-columns:1fr;gap:12px}
+  .dl .days{font-size:38px;display:inline}
+  .dl .lbl{display:inline;margin-left:8px}
+  dl.facts{grid-template-columns:1fr}
+  dl.facts dt{border-bottom:0;padding-bottom:0;font-size:14px}
+  .filters label{flex:1 1 100%}.filters select,.filters input{min-width:0;width:100%}
+  table.index thead{display:none}
+  table.index,table.index tbody{display:block;width:100%}
+  table.index tr{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;border-bottom:1px solid var(--rule);padding:12px}
+  table.index td{display:block;border:0;padding:0;font-size:15px;min-width:0;max-width:100%}
+  table.index td.full,table.index td.name{flex:1 1 100%}
+  table.index td.small{min-width:0;max-width:100%}
+  table.index td[data-label]::before{content:attr(data-label) ": ";color:var(--muted);font:14px var(--sans)}
+  table.index td.nolabel::before,table.index td.name::before{content:none}
+  table.index td.name{font-size:18px}
+  table.index td.full.nolabel{font-size:16px}
+  .amt{min-width:0;text-align:left;margin-right:6px}
+}
+@media print{.top nav,.status,.filters,footer .btn{display:none}body{background:#fff}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "AI sales tool pricing index", "description": "Entry prices of 80 AI sales, outbound and data tools, each checked against the company's own pricing page.", "url": "https://aj2936.github.io/trackcompetition-site/pricing-index/", "dateModified": "2026-12-20", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "trackcompetition", "url": "https://trackcompetition.com"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://aj2936.github.io/trackcompetition-site/data/price_index.csv"}], "variableMeasured": ["entry price", "pricing model", "free plan or trial", "date checked"]}</script>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><a class="logo" href="../">track<b>competition</b></a>
-<nav aria-label="Main"><a href="../pricing-index/">Pricing index</a><a href="../category/">Cheapest by job</a><a href="../deadlines/">Deadlines</a><a href="../changes/">Changes</a><a href="../how-we-verify/">How we check</a></nav></div></header>
+<nav aria-label="Main"><a href="../pricing-index/" aria-current="page">Price index</a><a href="../category/">Cheapest by job</a><a href="../deadlines/">Deadlines</a><a href="../changes/">Changes</a><a href="../how-we-verify/">How we check</a></nav></div></header>
+<div class="status"><div class="wrap"><span><b>92</b> tools read daily</span><span><b>80</b> prices checked</span><span><b>3</b> open deadlines</span><span>Next: <b>Clay</b> in <b>11</b> days</span><span>Updated <b>20 Dec 2026</b></span></div></div>
 <main id="main"><div class="wrap"><h1>AI sales tool pricing compared</h1>
 <p class="lead">80 AI sales, outbound and data tools, each with a price checked against the company's own pricing page.</p>
 <div class="note"><strong>How to read this table.</strong> Prices are as published by each company.
 The date each one was checked is in the "Checked" column. 12 more companies are still being checked. They appear here once their price has been checked against the company's own pricing page.
 "Entry price" sorts by rough monthly cost. We are not affiliated with any company listed.
 See something wrong? Use "Report a correction". <a href="../how-we-verify/">How we check prices</a>.</div>
-<p><a href="../category/">Compare tools that do the same job, cheapest first</a></p>
+<p class="links"><a href="../category/">Compare tools that do the same job, cheapest first</a>
+<a href="../data/price_index.csv">Download all prices (CSV)</a></p>
 <div class="filters">
 <label>Category<select id="f-cat"><option value="">All categories</option><option value="AI sales agents">AI sales agents</option><option value="Buyer intent and website visitors">Buyer intent and website visitors</option><option value="Calls and coaching">Calls and coaching</option><option value="Cold email">Cold email</option><option value="Data and enrichment">Data and enrichment</option><option value="Inbound and routing">Inbound and routing</option><option value="LinkedIn automation">LinkedIn automation</option><option value="Sales engagement">Sales engagement</option><option value="Sales workflows and AI">Sales workflows and AI</option></select></label>
 <label>Free plan or trial<select id="f-free"><option value="">Any</option><option value="free">Free plan</option><option value="try">Free to try</option><option value="none">Nothing free listed</option><option value="unknown">Not stated</option></select></label>
@@ -105,650 +250,653 @@ See something wrong? Use "Report a correction". <a href="../how-we-verify/">How 
 <th><button>Pricing model</button></th><th><button>Free plan or trial</button></th><th><button>Checked</button></th><th>Source</th><th>Wrong?</th>
 </tr></thead><tbody><tr data-name="11x" data-cat="AI sales agents" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/11x/">11x</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000002417.00">$2,417 a month (Inbound Chat, billed annually)</td>
-<td data-label="Pricing model" class="small">Annual, priced per product: outbound (Alice) from $36,000 a year, inbound voice from $5,333 a month, inbound chat from $2,417 a month</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://11x.ai/products/julian/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%2011x%20pricing&amp;body=Company%3A%2011x%0ASource%20page%3A%20https%3A//11x.ai/products/julian/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="1mind" data-cat="AI sales agents" data-free="none" data-price="not-public">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000002417.00"><span class="amt">$2,417</span> <span class="unit">a month (Inbound Chat, billed annually)</span></td>
+<td data-label="Pricing model" class="small full">Annual, priced per product: outbound (Alice) from $36,000 a year, inbound voice from $5,333 a month, inbound chat from $2,417 a month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://11x.ai/products/julian/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%2011x%20pricing&amp;body=Company%3A%2011x%0ASource%20page%3A%20https%3A//11x.ai/products/julian/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="1mind" data-cat="AI sales agents" data-free="none" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/1mind/">1mind</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">Not published; no pricing page on site</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.1mind.com/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%201mind%20pricing&amp;body=Company%3A%201mind%0ASource%20page%3A%20https%3A//www.1mind.com/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="actively ai" data-cat="AI sales agents" data-free="none" data-price="not-public">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">Not published; no pricing page on site</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.1mind.com/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%201mind%20pricing&amp;body=Company%3A%201mind%0ASource%20page%3A%20https%3A//www.1mind.com/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="actively ai" data-cat="AI sales agents" data-free="none" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/actively-ai/">Actively AI</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">Not published; no pricing page on site</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.actively.ai/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Actively%20AI%20pricing&amp;body=Company%3A%20Actively%20AI%0ASource%20page%3A%20https%3A//www.actively.ai/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="aisdr" data-cat="AI sales agents" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">Not published; no pricing page on site</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.actively.ai/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Actively%20AI%20pricing&amp;body=Company%3A%20Actively%20AI%0ASource%20page%3A%20https%3A//www.actively.ai/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="aisdr" data-cat="AI sales agents" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/aisdr/">AiSDR</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000001.50">$1.50 per person prospected</td>
-<td data-label="Pricing model" class="small">Pay as you go, billed daily; custom team plans (1,000+ people a month) on quarterly contracts</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">No free plan; sign-up without a card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://aisdr.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20AiSDR%20pricing&amp;body=Company%3A%20AiSDR%0ASource%20page%3A%20https%3A//aisdr.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="alta" data-cat="AI sales agents" data-free="none" data-price="not-public">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000001.50"><span class="amt">$1.50</span> <span class="unit">per person prospected</span></td>
+<td data-label="Pricing model" class="small full">Pay as you go, billed daily; custom team plans (1,000+ people a month) on quarterly contracts</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">No free plan; sign-up without a card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://aisdr.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20AiSDR%20pricing&amp;body=Company%3A%20AiSDR%0ASource%20page%3A%20https%3A//aisdr.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="alta" data-cat="AI sales agents" data-free="none" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/alta/">Alta</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">Usage-based, by quote</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.altahq.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Alta%20pricing&amp;body=Company%3A%20Alta%0ASource%20page%3A%20https%3A//www.altahq.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="amplemarket" data-cat="Sales engagement" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">Usage-based, by quote</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.altahq.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Alta%20pricing&amp;body=Company%3A%20Alta%0ASource%20page%3A%20https%3A//www.altahq.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="amplemarket" data-cat="Sales engagement" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/amplemarket/">Amplemarket</a></td>
-<td data-label="Category">Sales engagement</td>
-<td data-label="Entry price" data-sort="00000000600.00">$600 a month (Startup, 2 users, annual term)</td>
-<td data-label="Pricing model" class="small">Annual plans by team size: Startup $600 a month; Growth and Elite custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">7-day trial on request</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.amplemarket.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Amplemarket%20pricing&amp;body=Company%3A%20Amplemarket%0ASource%20page%3A%20https%3A//www.amplemarket.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="apollo.io" data-cat="Sales engagement" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Sales engagement</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000600.00"><span class="amt">$600</span> <span class="unit">a month (Startup, 2 users, annual term)</span></td>
+<td data-label="Pricing model" class="small full">Annual plans by team size: Startup $600 a month; Growth and Elite custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">7-day trial on request</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.amplemarket.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Amplemarket%20pricing&amp;body=Company%3A%20Amplemarket%0ASource%20page%3A%20https%3A//www.amplemarket.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="apollo.io" data-cat="Sales engagement" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/apollo-io/">Apollo.io</a></td>
-<td data-label="Category">Sales engagement</td>
-<td data-label="Entry price" data-sort="00000000049.00">$49 per seat a month (Basic, billed annually)</td>
-<td data-label="Pricing model" class="small">Per seat with credits: Free, Basic $49, Professional $79 billed annually, Organization custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (900 credits); 14-day trial on Professional</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.apollo.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Apollo.io%20pricing&amp;body=Company%3A%20Apollo.io%0ASource%20page%3A%20https%3A//www.apollo.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="artisan" data-cat="AI sales agents" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Sales engagement</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000049.00"><span class="amt">$49</span> <span class="unit">per seat a month (Basic, billed annually)</span></td>
+<td data-label="Pricing model" class="small full">Per seat with credits: Free, Basic $49, Professional $79 billed annually, Organization custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (900 credits); 14-day trial on Professional</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.apollo.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Apollo.io%20pricing&amp;body=Company%3A%20Apollo.io%0ASource%20page%3A%20https%3A//www.apollo.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="artisan" data-cat="AI sales agents" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/artisan/">Artisan</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000250.00">$250 a month (Intern, billed annually)</td>
-<td data-label="Pricing model" class="small">Credits: Free, Intern $250, Employee $600 a month billed annually; larger teams by quote</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (300 credits a month); trial on paid plans</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.artisan.co/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Artisan%20pricing&amp;body=Company%3A%20Artisan%0ASource%20page%3A%20https%3A//www.artisan.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="bettercontact" data-cat="Data and enrichment" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000250.00"><span class="amt">$250</span> <span class="unit">a month (Intern, billed annually)</span></td>
+<td data-label="Pricing model" class="small full">Credits: Free, Intern $250, Employee $600 a month billed annually; larger teams by quote</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (300 credits a month); trial on paid plans</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.artisan.co/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Artisan%20pricing&amp;body=Company%3A%20Artisan%0ASource%20page%3A%20https%3A//www.artisan.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="bettercontact" data-cat="Data and enrichment" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/bettercontact/">BetterContact</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000015.00">$15 a month (Starter, 200 credits)</td>
-<td data-label="Pricing model" class="small">Credits, charged only for valid data: Starter $15, Pro from $49, Enterprise from $799 a month; 2 months free on annual</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">50 free credits, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://bettercontact.rocks/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20BetterContact%20pricing&amp;body=Company%3A%20BetterContact%0ASource%20page%3A%20https%3A//bettercontact.rocks/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="bitscale" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000015.00"><span class="amt">$15</span> <span class="unit">a month (Starter, 200 credits)</span></td>
+<td data-label="Pricing model" class="small full">Credits, charged only for valid data: Starter $15, Pro from $49, Enterprise from $799 a month; 2 months free on annual</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">50 free credits, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://bettercontact.rocks/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20BetterContact%20pricing&amp;body=Company%3A%20BetterContact%0ASource%20page%3A%20https%3A//bettercontact.rocks/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="bitscale" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/bitscale/">Bitscale</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000349.00">$349 a month (Growth, billed monthly)</td>
-<td data-label="Pricing model" class="small">Credits: Free, Growth $349, Booster $799 a month, Enterprise custom ($15,000 a year and up); 10% off annual</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (200 credits)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.bitscale.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Bitscale%20pricing&amp;body=Company%3A%20Bitscale%0ASource%20page%3A%20https%3A//www.bitscale.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="clay" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000349.00"><span class="amt">$349</span> <span class="unit">a month (Growth, billed monthly)</span></td>
+<td data-label="Pricing model" class="small full">Credits: Free, Growth $349, Booster $799 a month, Enterprise custom ($15,000 a year and up); 10% off annual</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (200 credits)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.bitscale.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Bitscale%20pricing&amp;body=Company%3A%20Bitscale%0ASource%20page%3A%20https%3A//www.bitscale.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="clay" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/clay/">Clay</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000050.00">$50 a month (Flex, monthly billing only)</td>
-<td data-label="Pricing model" class="small">Actions plus data credits: Free, Flex $50, Launch $167, Growth $446 a month (Launch and Growth at the annual-discount rate), Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (500 actions, 100 data credits a month); 14-day trial</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.clay.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Clay%20pricing&amp;body=Company%3A%20Clay%0ASource%20page%3A%20https%3A//www.clay.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="cognism" data-cat="Data and enrichment" data-free="none" data-price="not-public">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000050.00"><span class="amt">$50</span> <span class="unit">a month (Flex, monthly billing only)</span></td>
+<td data-label="Pricing model" class="small full">Actions plus data credits: Free, Flex $50, Launch $167, Growth $446 a month (Launch and Growth at the annual-discount rate), Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (500 actions, 100 data credits a month); 14-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.clay.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Clay%20pricing&amp;body=Company%3A%20Clay%0ASource%20page%3A%20https%3A//www.clay.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="cognism" data-cat="Data and enrichment" data-free="none" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/cognism/">Cognism</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">By quote: Standard and Pro, 5 seats included, credits per revealed contact</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed (free data sample)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.cognism.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Cognism%20pricing&amp;body=Company%3A%20Cognism%0ASource%20page%3A%20https%3A//www.cognism.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="common room" data-cat="Buyer intent and website visitors" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">By quote: Standard and Pro, 5 seats included, credits per revealed contact</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed (free data sample)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.cognism.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Cognism%20pricing&amp;body=Company%3A%20Cognism%0ASource%20page%3A%20https%3A//www.cognism.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="common room" data-cat="Buyer intent and website visitors" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/common-room/">Common Room</a></td>
-<td data-label="Category">Buyer intent and website visitors</td>
-<td data-label="Entry price" data-sort="00000002500.00">$2,500 a month (Essential, 5 seats, billed annually)</td>
-<td data-label="Pricing model" class="small">Annual plans with seats and credits: Essential $2,500 a month, Advanced and Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.commonroom.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Common%20Room%20pricing&amp;body=Company%3A%20Common%20Room%0ASource%20page%3A%20https%3A//www.commonroom.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="databar" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Buyer intent and website visitors</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000002500.00"><span class="amt">$2,500</span> <span class="unit">a month (Essential, 5 seats, billed annually)</span></td>
+<td data-label="Pricing model" class="small full">Annual plans with seats and credits: Essential $2,500 a month, Advanced and Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.commonroom.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Common%20Room%20pricing&amp;body=Company%3A%20Common%20Room%0ASource%20page%3A%20https%3A//www.commonroom.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="databar" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/databar/">Databar</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000099.00">$99 a month (Build, 5,000 credits)</td>
-<td data-label="Pricing model" class="small">Credits: Free, Build $99, Scale $495 a month, Enterprise custom; 12% off annual</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (150 credits); 14-day trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://databar.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Databar%20pricing&amp;body=Company%3A%20Databar%0ASource%20page%3A%20https%3A//databar.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="default" data-cat="Inbound and routing" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000099.00"><span class="amt">$99</span> <span class="unit">a month (Build, 5,000 credits)</span></td>
+<td data-label="Pricing model" class="small full">Credits: Free, Build $99, Scale $495 a month, Enterprise custom; 12% off annual</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (150 credits); 14-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://databar.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Databar%20pricing&amp;body=Company%3A%20Databar%0ASource%20page%3A%20https%3A//databar.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="default" data-cat="Inbound and routing" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/default/">Default</a></td>
-<td data-label="Category">Inbound and routing</td>
-<td data-label="Entry price" data-sort="00000001000.00">$12,000 a year (Growth), plus seats from $240 per user a year</td>
-<td data-label="Pricing model" class="small">Annual platform fee plus seats: Growth $12,000, Enterprise $25,000; seats $240 or $540 per user a year</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://default.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Default%20pricing&amp;body=Company%3A%20Default%0ASource%20page%3A%20https%3A//default.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="demandbase" data-cat="Buyer intent and website visitors" data-free="unknown" data-price="not-public">
+<td data-label="Category" class="nolabel">Inbound and routing</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000001000.00"><span class="amt">$12,000</span> <span class="unit">a year (Growth), plus seats from $240 per user a year</span></td>
+<td data-label="Pricing model" class="small full">Annual platform fee plus seats: Growth $12,000, Enterprise $25,000; seats $240 or $540 per user a year</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://default.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Default%20pricing&amp;body=Company%3A%20Default%0ASource%20page%3A%20https%3A//default.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="demandbase" data-cat="Buyer intent and website visitors" data-free="unknown" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/demandbase/">Demandbase</a></td>
-<td data-label="Category">Buyer intent and website visitors</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public</span></td>
-<td data-label="Pricing model" class="small">–</td>
-<td data-label="Free plan or trial" class="small" data-sort="unknown">–</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.demandbase.com/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Demandbase%20pricing&amp;body=Company%3A%20Demandbase%0ASource%20page%3A%20https%3A//www.demandbase.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="dripify" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Buyer intent and website visitors</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public</span></td>
+<td data-label="Pricing model" class="small full">–</td>
+<td data-label="Free plan or trial" class="small full" data-sort="unknown">–</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.demandbase.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Demandbase%20pricing&amp;body=Company%3A%20Demandbase%0ASource%20page%3A%20https%3A//www.demandbase.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="dripify" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/dripify/">Dripify</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000059.00">$59 per user a month (Pro, billed annually; $79 monthly)</td>
-<td data-label="Pricing model" class="small">Per user: Pro $59, Advanced $79 a month billed annually, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">7-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://dripify.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Dripify%20pricing&amp;body=Company%3A%20Dripify%0ASource%20page%3A%20https%3A//dripify.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="dropcontact" data-cat="Data and enrichment" data-free="unknown" data-price="not-public">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000059.00"><span class="amt">$59</span> <span class="unit">per user a month (Pro, billed annually; $79 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per user: Pro $59, Advanced $79 a month billed annually, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">7-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://dripify.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Dripify%20pricing&amp;body=Company%3A%20Dripify%0ASource%20page%3A%20https%3A//dripify.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="dropcontact" data-cat="Data and enrichment" data-free="unknown" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/dropcontact/">Dropcontact</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public</span></td>
-<td data-label="Pricing model" class="small">–</td>
-<td data-label="Free plan or trial" class="small" data-sort="unknown">–</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.dropcontact.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Dropcontact%20pricing&amp;body=Company%3A%20Dropcontact%0ASource%20page%3A%20https%3A//www.dropcontact.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="dux-soup" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public</span></td>
+<td data-label="Pricing model" class="small full">–</td>
+<td data-label="Free plan or trial" class="small full" data-sort="unknown">–</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.dropcontact.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Dropcontact%20pricing&amp;body=Company%3A%20Dropcontact%0ASource%20page%3A%20https%3A//www.dropcontact.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="dux-soup" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/dux-soup/">Dux-Soup</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000041.25">$41.25 per seat a month (Stacked local, billed annually; $55 monthly)</td>
-<td data-label="Pricing model" class="small">Per seat: Stacked local $41.25, Stacked cloud $74.17 a month billed annually</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free trial (length not stated)</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.dux-soup.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Dux-Soup%20pricing&amp;body=Company%3A%20Dux-Soup%0ASource%20page%3A%20https%3A//www.dux-soup.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="expandi" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000041.25"><span class="amt">$41.25</span> <span class="unit">per seat a month (Stacked local, billed annually; $55 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per seat: Stacked local $41.25, Stacked cloud $74.17 a month billed annually</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free trial (length not stated)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.dux-soup.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Dux-Soup%20pricing&amp;body=Company%3A%20Dux-Soup%0ASource%20page%3A%20https%3A//www.dux-soup.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="expandi" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/expandi/">Expandi</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000079.00">$79 per LinkedIn account a month (Solo, billed annually; $99 monthly)</td>
-<td data-label="Pricing model" class="small">Per LinkedIn account, cheaper with volume: $69 at 2 to 10 accounts, $49 at 25 to 50 (billed annually)</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">7-day trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://expandi.io/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Expandi%20pricing&amp;body=Company%3A%20Expandi%0ASource%20page%3A%20https%3A//expandi.io/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="factors.ai" data-cat="Buyer intent and website visitors" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000079.00"><span class="amt">$79</span> <span class="unit">per LinkedIn account a month (Solo, billed annually; $99 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per LinkedIn account, cheaper with volume: $69 at 2 to 10 accounts, $49 at 25 to 50 (billed annually)</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">7-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://expandi.io/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Expandi%20pricing&amp;body=Company%3A%20Expandi%0ASource%20page%3A%20https%3A//expandi.io/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="factors.ai" data-cat="Buyer intent and website visitors" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/factors-ai/">Factors.ai</a></td>
-<td data-label="Category">Buyer intent and website visitors</td>
-<td data-label="Entry price" data-sort="00000000199.00">$199 a month (Lite)</td>
-<td data-label="Pricing model" class="small">Flat: Lite $199 a month; Basic $6,000, Growth $20,000, Enterprise from $36,000 a year</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free trial on Lite, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.factors.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Factors.ai%20pricing&amp;body=Company%3A%20Factors.ai%0ASource%20page%3A%20https%3A//www.factors.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="floqer" data-cat="Data and enrichment" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Buyer intent and website visitors</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000199.00"><span class="amt">$199</span> <span class="unit">a month (Lite)</span></td>
+<td data-label="Pricing model" class="small full">Flat: Lite $199 a month; Basic $6,000, Growth $20,000, Enterprise from $36,000 a year</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free trial on Lite, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.factors.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Factors.ai%20pricing&amp;body=Company%3A%20Factors.ai%0ASource%20page%3A%20https%3A//www.factors.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="floqer" data-cat="Data and enrichment" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/floqer/">Floqer</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000049.00">$49 a month (3,630 credits)</td>
-<td data-label="Pricing model" class="small">Credits, unlimited seats: $49 to $999 a month; Enterprise custom; 10% off annual</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free with 100 credits</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://floqer.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Floqer%20pricing&amp;body=Company%3A%20Floqer%0ASource%20page%3A%20https%3A//floqer.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="freckle" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000049.00"><span class="amt">$49</span> <span class="unit">a month (3,630 credits)</span></td>
+<td data-label="Pricing model" class="small full">Credits, unlimited seats: $49 to $999 a month; Enterprise custom; 10% off annual</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free with 100 credits</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://floqer.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Floqer%20pricing&amp;body=Company%3A%20Floqer%0ASource%20page%3A%20https%3A//floqer.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="freckle" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/freckle/">Freckle</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000099.00">$99 a month (Build, starting price)</td>
-<td data-label="Pricing model" class="small">Credits: Free, Build from $99, Scale from $699, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan with 250 credits</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.freckle.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Freckle%20pricing&amp;body=Company%3A%20Freckle%0ASource%20page%3A%20https%3A//www.freckle.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="fullenrich" data-cat="Data and enrichment" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000099.00"><span class="amt">$99</span> <span class="unit">a month (Build, starting price)</span></td>
+<td data-label="Pricing model" class="small full">Credits: Free, Build from $99, Scale from $699, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan with 250 credits</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.freckle.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Freckle%20pricing&amp;body=Company%3A%20Freckle%0ASource%20page%3A%20https%3A//www.freckle.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="fullenrich" data-cat="Data and enrichment" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/fullenrich/">FullEnrich</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000026.00">$26 a month (Pro, 500 credits, billed annually; $29 monthly)</td>
-<td data-label="Pricing model" class="small">Credits: Pro scales from 500 to 100,000 credits a month, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free trial (50 credits, no card)</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://fullenrich.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20FullEnrich%20pricing&amp;body=Company%3A%20FullEnrich%0ASource%20page%3A%20https%3A//fullenrich.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="gojiberry" data-cat="AI sales agents" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000026.00"><span class="amt">$26</span> <span class="unit">a month (Pro, 500 credits, billed annually; $29 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Credits: Pro scales from 500 to 100,000 credits a month, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free trial (50 credits, no card)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://fullenrich.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20FullEnrich%20pricing&amp;body=Company%3A%20FullEnrich%0ASource%20page%3A%20https%3A//fullenrich.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="gojiberry" data-cat="AI sales agents" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/gojiberry/">Gojiberry</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000099.00">$99 a month (Pro, billed monthly)</td>
-<td data-label="Pricing model" class="small">Flat: Pro $99 a month, Custom by quote; 20% off annual</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free trial (length not stated)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://gojiberry.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Gojiberry%20pricing&amp;body=Company%3A%20Gojiberry%0ASource%20page%3A%20https%3A//gojiberry.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="gong" data-cat="Calls and coaching" data-free="unknown" data-price="not-public">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000099.00"><span class="amt">$99</span> <span class="unit">a month (Pro, billed monthly)</span></td>
+<td data-label="Pricing model" class="small full">Flat: Pro $99 a month, Custom by quote; 20% off annual</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free trial (length not stated)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://gojiberry.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Gojiberry%20pricing&amp;body=Company%3A%20Gojiberry%0ASource%20page%3A%20https%3A//gojiberry.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="gong" data-cat="Calls and coaching" data-free="unknown" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/gong/">Gong</a></td>
-<td data-label="Category">Calls and coaching</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public</span></td>
-<td data-label="Pricing model" class="small">–</td>
-<td data-label="Free plan or trial" class="small" data-sort="unknown">–</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.gong.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Gong%20pricing&amp;body=Company%3A%20Gong%0ASource%20page%3A%20https%3A//www.gong.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="heyreach" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Calls and coaching</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public</span></td>
+<td data-label="Pricing model" class="small full">–</td>
+<td data-label="Free plan or trial" class="small full" data-sort="unknown">–</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.gong.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Gong%20pricing&amp;body=Company%3A%20Gong%0ASource%20page%3A%20https%3A//www.gong.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="heyreach" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/heyreach/">HeyReach</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000064.00">$64 per sender a month (Growth, billed yearly; $79 monthly)</td>
-<td data-label="Pricing model" class="small">Per LinkedIn sender; $59 per sender at 10+ senders; Agency from $999, Unlimited $2,999 a month</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.heyreach.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20HeyReach%20pricing&amp;body=Company%3A%20HeyReach%0ASource%20page%3A%20https%3A//www.heyreach.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="hubspot data enrichment (breeze, formerly clearbit)" data-cat="Data and enrichment" data-free="unknown" data-price="shown">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000064.00"><span class="amt">$64</span> <span class="unit">per sender a month (Growth, billed yearly; $79 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per LinkedIn sender; $59 per sender at 10+ senders; Agency from $999, Unlimited $2,999 a month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.heyreach.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20HeyReach%20pricing&amp;body=Company%3A%20HeyReach%0ASource%20page%3A%20https%3A//www.heyreach.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="hubspot data enrichment (breeze, formerly clearbit)" data-cat="Data and enrichment" data-free="unknown" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/hubspot-data-enrichment-breeze-formerly-clearbit/">HubSpot data enrichment (Breeze, formerly Clearbit)</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000020.00">$20 per seat a month (Starter Core Seat, includes enriched data)</td>
-<td data-label="Pricing model" class="small">Per seat: Starter $20, Professional $50, Enterprise $75 a month; extra HubSpot Credits $0.01 each</td>
-<td data-label="Free plan or trial" class="small" data-sort="unknown">–</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://legal.hubspot.com/hubspot-product-and-services-catalog" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20HubSpot%20data%20enrichment%20%28Breeze%2C%20formerly%20Clearbit%29%20pricing&amp;body=Company%3A%20HubSpot%20data%20enrichment%20%28Breeze%2C%20formerly%20Clearbit%29%0ASource%20page%3A%20https%3A//legal.hubspot.com/hubspot-product-and-services-catalog%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="instantly" data-cat="Cold email" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000020.00"><span class="amt">$20</span> <span class="unit">per seat a month (Starter Core Seat, includes enriched data)</span></td>
+<td data-label="Pricing model" class="small full">Per seat: Starter $20, Professional $50, Enterprise $75 a month; extra HubSpot Credits $0.01 each</td>
+<td data-label="Free plan or trial" class="small full" data-sort="unknown">–</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://legal.hubspot.com/hubspot-product-and-services-catalog" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20HubSpot%20data%20enrichment%20%28Breeze%2C%20formerly%20Clearbit%29%20pricing&amp;body=Company%3A%20HubSpot%20data%20enrichment%20%28Breeze%2C%20formerly%20Clearbit%29%0ASource%20page%3A%20https%3A//legal.hubspot.com/hubspot-product-and-services-catalog%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="instantly" data-cat="Cold email" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/instantly/">Instantly</a></td>
-<td data-label="Category">Cold email</td>
-<td data-label="Entry price" data-sort="00000000047.00">$47 a month (Growth, billed monthly)</td>
-<td data-label="Pricing model" class="small">Flat plans by volume; lead credits sold separately from $47 a month; bundles from $94 a month</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed on the pricing page</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://instantly.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Instantly%20pricing&amp;body=Company%3A%20Instantly%0ASource%20page%3A%20https%3A//instantly.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="jeeva ai" data-cat="AI sales agents" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Cold email</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000047.00"><span class="amt">$47</span> <span class="unit">a month (Growth, billed monthly)</span></td>
+<td data-label="Pricing model" class="small full">Flat plans by volume; lead credits sold separately from $47 a month; bundles from $94 a month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed on the pricing page</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://instantly.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Instantly%20pricing&amp;body=Company%3A%20Instantly%0ASource%20page%3A%20https%3A//instantly.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="jeeva ai" data-cat="AI sales agents" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/jeeva-ai/">Jeeva AI</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000095.00">$95 a month (Growth, 1 seat, billed annually)</td>
-<td data-label="Pricing model" class="small">Per seat with credits: Free, Growth $95, Scale $239 a month billed annually, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.jeeva.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Jeeva%20AI%20pricing&amp;body=Company%3A%20Jeeva%20AI%0ASource%20page%3A%20https%3A//www.jeeva.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="kaspr" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000095.00"><span class="amt">$95</span> <span class="unit">a month (Growth, 1 seat, billed annually)</span></td>
+<td data-label="Pricing model" class="small full">Per seat with credits: Free, Growth $95, Scale $239 a month billed annually, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.jeeva.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Jeeva%20AI%20pricing&amp;body=Company%3A%20Jeeva%20AI%0ASource%20page%3A%20https%3A//www.jeeva.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="kaspr" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/kaspr/">Kaspr</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000059.00">€59 per user a month (Starter)</td>
-<td data-label="Pricing model" class="small">Per user with credits: Free, Starter €59, Business €99 a month, Enterprise by quote</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (15 B2B email, 5 phone credits a month)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.kaspr.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Kaspr%20pricing&amp;body=Company%3A%20Kaspr%0ASource%20page%3A%20https%3A//www.kaspr.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="klenty" data-cat="Sales engagement" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000059.00"><span class="amt">€59</span> <span class="unit">per user a month (Starter)</span></td>
+<td data-label="Pricing model" class="small full">Per user with credits: Free, Starter €59, Business €99 a month, Enterprise by quote</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (15 B2B email, 5 phone credits a month)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.kaspr.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Kaspr%20pricing&amp;body=Company%3A%20Kaspr%0ASource%20page%3A%20https%3A//www.kaspr.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="klenty" data-cat="Sales engagement" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/klenty/">Klenty</a></td>
-<td data-label="Category">Sales engagement</td>
-<td data-label="Entry price" data-sort="00000000100.00">$100 a month (Business, 8,000 prospects, billed annually)</td>
-<td data-label="Pricing model" class="small">By prospect volume, unlimited users: $100 (8,000 prospects) to $1,200 a month (150,000); dialer add-on from $100 a month</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.klenty.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Klenty%20pricing&amp;body=Company%3A%20Klenty%0ASource%20page%3A%20https%3A//www.klenty.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="la growth machine" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Sales engagement</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000100.00"><span class="amt">$100</span> <span class="unit">a month (Business, 8,000 prospects, billed annually)</span></td>
+<td data-label="Pricing model" class="small full">By prospect volume, unlimited users: $100 (8,000 prospects) to $1,200 a month (150,000); dialer add-on from $100 a month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.klenty.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Klenty%20pricing&amp;body=Company%3A%20Klenty%0ASource%20page%3A%20https%3A//www.klenty.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="la growth machine" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/la-growth-machine/">La Growth Machine</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000050.00">€50 per identity a month (Basic, billed yearly; €60 monthly)</td>
-<td data-label="Pricing model" class="small">Per identity: Basic €50, Pro €100, Ultimate €150 a month billed yearly, excluding VAT</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://lagrowthmachine.com/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20La%20Growth%20Machine%20pricing&amp;body=Company%3A%20La%20Growth%20Machine%0ASource%20page%3A%20https%3A//lagrowthmachine.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="landbase" data-cat="AI sales agents" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000050.00"><span class="amt">€50</span> <span class="unit">per identity a month (Basic, billed yearly; €60 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per identity: Basic €50, Pro €100, Ultimate €150 a month billed yearly, excluding VAT</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://lagrowthmachine.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20La%20Growth%20Machine%20pricing&amp;body=Company%3A%20La%20Growth%20Machine%0ASource%20page%3A%20https%3A//lagrowthmachine.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="landbase" data-cat="AI sales agents" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/landbase/">Landbase</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000049.00">$49 a month (Personal, 1,000 credits)</td>
-<td data-label="Pricing model" class="small">Credits: Personal $49, Business $499 a month, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">1,000 free credits, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://landbase.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Landbase%20pricing&amp;body=Company%3A%20Landbase%0ASource%20page%3A%20https%3A//landbase.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leadbay" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000049.00"><span class="amt">$49</span> <span class="unit">a month (Personal, 1,000 credits)</span></td>
+<td data-label="Pricing model" class="small full">Credits: Personal $49, Business $499 a month, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">1,000 free credits, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://landbase.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Landbase%20pricing&amp;body=Company%3A%20Landbase%0ASource%20page%3A%20https%3A//landbase.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leadbay" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/leadbay/">Leadbay</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000016.00">$16 a month (More, billed yearly; $20 monthly)</td>
-<td data-label="Pricing model" class="small">Usage-based with per-record prices: Free, More $16, Much More $80, Mad Max $160 a month billed yearly</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan ($10 of data a month, no card)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://leadbay.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Leadbay%20pricing&amp;body=Company%3A%20Leadbay%0ASource%20page%3A%20https%3A//leadbay.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leadfeeder (dealfront)" data-cat="Buyer intent and website visitors" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000016.00"><span class="amt">$16</span> <span class="unit">a month (More, billed yearly; $20 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Usage-based with per-record prices: Free, More $16, Much More $80, Mad Max $160 a month billed yearly</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan ($10 of data a month, no card)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://leadbay.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Leadbay%20pricing&amp;body=Company%3A%20Leadbay%0ASource%20page%3A%20https%3A//leadbay.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leadfeeder (dealfront)" data-cat="Buyer intent and website visitors" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/leadfeeder-dealfront/">Leadfeeder (Dealfront)</a></td>
-<td data-label="Category">Buyer intent and website visitors</td>
-<td data-label="Entry price" data-sort="00000000079.00">€79 a month (Discover, up to 50 companies, annual; €113 monthly)</td>
-<td data-label="Pricing model" class="small">By identified companies: Lite free, Discover from €79, Activate from €369, Scale from €599 a month on annual billing, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (Lite); 14-day trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.leadfeeder.com/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Leadfeeder%20%28Dealfront%29%20pricing&amp;body=Company%3A%20Leadfeeder%20%28Dealfront%29%0ASource%20page%3A%20https%3A//www.leadfeeder.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leadiq" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Buyer intent and website visitors</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000079.00"><span class="amt">€79</span> <span class="unit">a month (Discover, up to 50 companies, annual; €113 monthly)</span></td>
+<td data-label="Pricing model" class="small full">By identified companies: Lite free, Discover from €79, Activate from €369, Scale from €599 a month on annual billing, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (Lite); 14-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.leadfeeder.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Leadfeeder%20%28Dealfront%29%20pricing&amp;body=Company%3A%20Leadfeeder%20%28Dealfront%29%0ASource%20page%3A%20https%3A//www.leadfeeder.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leadiq" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/leadiq/">LeadIQ</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000015.00">$15 a month (Pro, 2,400 credits a year, billed annually; $20 monthly)</td>
-<td data-label="Pricing model" class="small">Credits, up to 5 users included: Free, Pro from $15 a month billed annually, Enterprise by quote</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (50 credits); 30-day trial on any plan</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://leadiq.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20LeadIQ%20pricing&amp;body=Company%3A%20LeadIQ%0ASource%20page%3A%20https%3A//leadiq.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leandata" data-cat="Inbound and routing" data-free="unknown" data-price="not-public">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000015.00"><span class="amt">$15</span> <span class="unit">a month (Pro, 2,400 credits a year, billed annually; $20 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Credits, up to 5 users included: Free, Pro from $15 a month billed annually, Enterprise by quote</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (50 credits); 30-day trial on any plan</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://leadiq.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20LeadIQ%20pricing&amp;body=Company%3A%20LeadIQ%0ASource%20page%3A%20https%3A//leadiq.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="leandata" data-cat="Inbound and routing" data-free="unknown" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/leandata/">LeanData</a></td>
-<td data-label="Category">Inbound and routing</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public</span></td>
-<td data-label="Pricing model" class="small">–</td>
-<td data-label="Free plan or trial" class="small" data-sort="unknown">–</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.leandata.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20LeanData%20pricing&amp;body=Company%3A%20LeanData%0ASource%20page%3A%20https%3A//www.leandata.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="lemlist" data-cat="Cold email" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Inbound and routing</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public</span></td>
+<td data-label="Pricing model" class="small full">–</td>
+<td data-label="Free plan or trial" class="small full" data-sort="unknown">–</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.leandata.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20LeanData%20pricing&amp;body=Company%3A%20LeanData%0ASource%20page%3A%20https%3A//www.leandata.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="lemlist" data-cat="Cold email" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/lemlist/">lemlist</a></td>
-<td data-label="Category">Cold email</td>
-<td data-label="Entry price" data-sort="00000000055.00">$55 a month (Email, billed yearly; $69 monthly)</td>
-<td data-label="Pricing model" class="small">Flat plans: Email $55, Multichannel $87 a month billed yearly, Enterprise custom; data and signals as add-ons</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial (30-day promo running)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.lemlist.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20lemlist%20pricing&amp;body=Company%3A%20lemlist%0ASource%20page%3A%20https%3A//www.lemlist.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="linked helper" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Cold email</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000055.00"><span class="amt">$55</span> <span class="unit">a month (Email, billed yearly; $69 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Flat plans: Email $55, Multichannel $87 a month billed yearly, Enterprise custom; data and signals as add-ons</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial (30-day promo running)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.lemlist.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20lemlist%20pricing&amp;body=Company%3A%20lemlist%0ASource%20page%3A%20https%3A//www.lemlist.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="linked helper" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/linked-helper/">Linked Helper</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000008.25">$8.25 per license a month (local storage, starting price); cloud from $16.50</td>
-<td data-label="Pricing model" class="small">Per license, prepaid: Standard or Pro for 1 to 12 months, up to 45% off at 12 months; Standard is $15 month to month</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.linkedhelper.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Linked%20Helper%20pricing&amp;body=Company%3A%20Linked%20Helper%0ASource%20page%3A%20https%3A//www.linkedhelper.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="lusha" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000008.25"><span class="amt">$8.25</span> <span class="unit">per license a month (local storage, starting price); cloud from $16.50</span></td>
+<td data-label="Pricing model" class="small full">Per license, prepaid: Standard or Pro for 1 to 12 months, up to 45% off at 12 months; Standard is $15 month to month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.linkedhelper.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Linked%20Helper%20pricing&amp;body=Company%3A%20Linked%20Helper%0ASource%20page%3A%20https%3A//www.linkedhelper.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="lusha" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/lusha/">Lusha</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000037.45">$37.45 a month (Starter, billed annually; $49.90 monthly)</td>
-<td data-label="Pricing model" class="small">Credits: Free, Starter $37.45, Pro $52.45, Premium $299.95 a month billed annually, Scale custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (40 credits a month)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.lusha.com/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Lusha%20pricing&amp;body=Company%3A%20Lusha%0ASource%20page%3A%20https%3A//www.lusha.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="mailshake" data-cat="Cold email" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000037.45"><span class="amt">$37.45</span> <span class="unit">a month (Starter, billed annually; $49.90 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Credits: Free, Starter $37.45, Pro $52.45, Premium $299.95 a month billed annually, Scale custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (40 credits a month)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.lusha.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Lusha%20pricing&amp;body=Company%3A%20Lusha%0ASource%20page%3A%20https%3A//www.lusha.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="mailshake" data-cat="Cold email" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/mailshake/">Mailshake</a></td>
-<td data-label="Category">Cold email</td>
-<td data-label="Entry price" data-sort="00000000029.00">$29 a month (Starter, billed monthly)</td>
-<td data-label="Pricing model" class="small">Flat plans: Starter $29, Email Outreach $49, Sales Engagement $99 a month; Agency by quote; cheaper on annual</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None (payment upfront)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://mailshake.com/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Mailshake%20pricing&amp;body=Company%3A%20Mailshake%0ASource%20page%3A%20https%3A//mailshake.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="marketbetter" data-cat="AI sales agents" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">Cold email</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000029.00"><span class="amt">$29</span> <span class="unit">a month (Starter, billed monthly)</span></td>
+<td data-label="Pricing model" class="small full">Flat plans: Starter $29, Email Outreach $49, Sales Engagement $99 a month; Agency by quote; cheaper on annual</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None (payment upfront)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://mailshake.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Mailshake%20pricing&amp;body=Company%3A%20Mailshake%0ASource%20page%3A%20https%3A//mailshake.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="marketbetter" data-cat="AI sales agents" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/marketbetter/">MarketBetter</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000999.00">$999 a month (Growth; $11,988 a year billed annually)</td>
-<td data-label="Pricing model" class="small">Flat with unlimited users plus AI and enrichment credits: Growth $999, Scale $2,499 a month, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://marketbetter.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20MarketBetter%20pricing&amp;body=Company%3A%20MarketBetter%0ASource%20page%3A%20https%3A//marketbetter.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="meetalfred" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000999.00"><span class="amt">$999</span> <span class="unit">a month (Growth; $11,988 a year billed annually)</span></td>
+<td data-label="Pricing model" class="small full">Flat with unlimited users plus AI and enrichment credits: Growth $999, Scale $2,499 a month, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://marketbetter.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20MarketBetter%20pricing&amp;body=Company%3A%20MarketBetter%0ASource%20page%3A%20https%3A//marketbetter.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="meetalfred" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/meetalfred/">MeetAlfred</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000039.00">$39 per seat a month (LinkedIn Only, billed annually; $59 monthly)</td>
-<td data-label="Pricing model" class="small">Per seat: LinkedIn Only $39, Multi-Channel $49, Agency $59 a month billed annually (3 seats minimum on Agency), Unlimited custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">7-day trial (30-day promo in December)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://meetalfred.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20MeetAlfred%20pricing&amp;body=Company%3A%20MeetAlfred%0ASource%20page%3A%20https%3A//meetalfred.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="monaco" data-cat="AI sales agents" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000039.00"><span class="amt">$39</span> <span class="unit">per seat a month (LinkedIn Only, billed annually; $59 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per seat: LinkedIn Only $39, Multi-Channel $49, Agency $59 a month billed annually (3 seats minimum on Agency), Unlimited custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">7-day trial (30-day promo in December)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://meetalfred.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20MeetAlfred%20pricing&amp;body=Company%3A%20MeetAlfred%0ASource%20page%3A%20https%3A//meetalfred.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="monaco" data-cat="AI sales agents" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/monaco/">Monaco</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="zw">$10,000 upfront commit (1,000,000 credits)</td>
-<td data-label="Pricing model" class="small">Usage-based: $10,000 in credits upfront, then monthly pay as you go; no seat or platform fee</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.monaco.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Monaco%20pricing&amp;body=Company%3A%20Monaco%0ASource%20page%3A%20https%3A//www.monaco.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="nooks" data-cat="Calls and coaching" data-free="none" data-price="not-public">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zw"><span class="amt">$10,000</span> <span class="unit">upfront commit (1,000,000 credits)</span></td>
+<td data-label="Pricing model" class="small full">Usage-based: $10,000 in credits upfront, then monthly pay as you go; no seat or platform fee</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.monaco.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Monaco%20pricing&amp;body=Company%3A%20Monaco%0ASource%20page%3A%20https%3A//www.monaco.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="nooks" data-cat="Calls and coaching" data-free="none" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/nooks/">Nooks</a></td>
-<td data-label="Category">Calls and coaching</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">Custom quote</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.nooks.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Nooks%20pricing&amp;body=Company%3A%20Nooks%0ASource%20page%3A%20https%3A//www.nooks.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="ocean.io" data-cat="Data and enrichment" data-free="try" data-price="not-public">
+<td data-label="Category" class="nolabel">Calls and coaching</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">Custom quote</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.nooks.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Nooks%20pricing&amp;body=Company%3A%20Nooks%0ASource%20page%3A%20https%3A//www.nooks.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="ocean.io" data-cat="Data and enrichment" data-free="try" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/ocean-io/">Ocean.io</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">Annual plans by market size: Starter, Growth, Enterprise; no prices shown</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free trial (Starter)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://ocean.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Ocean.io%20pricing&amp;body=Company%3A%20Ocean.io%0ASource%20page%3A%20https%3A//ocean.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="octave" data-cat="Sales workflows and AI" data-free="try" data-price="not-public">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">Annual plans by market size: Starter, Growth, Enterprise; no prices shown</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free trial (Starter)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://ocean.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Ocean.io%20pricing&amp;body=Company%3A%20Ocean.io%0ASource%20page%3A%20https%3A//ocean.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="octave" data-cat="Sales workflows and AI" data-free="try" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/octave/">Octave</a></td>
-<td data-label="Category">Sales workflows and AI</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">Flat annual platform fee plus metered credits; no prices shown</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Trial on request</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.octavehq.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Octave%20pricing&amp;body=Company%3A%20Octave%0ASource%20page%3A%20https%3A//www.octavehq.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="origami" data-cat="AI sales agents" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Sales workflows and AI</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">Flat annual platform fee plus metered credits; no prices shown</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Trial on request</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.octavehq.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Octave%20pricing&amp;body=Company%3A%20Octave%0ASource%20page%3A%20https%3A//www.octavehq.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="origami" data-cat="AI sales agents" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/origami/">Origami</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000099.00">$99 a month (Starter)</td>
-<td data-label="Pricing model" class="small">Monthly plans with usage included: Starter $99, Pro $299, Max $499 a month</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">7-day trial, card required</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://origami.chat/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Origami%20pricing&amp;body=Company%3A%20Origami%0ASource%20page%3A%20https%3A//origami.chat/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="orum" data-cat="Calls and coaching" data-free="try" data-price="not-public">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000099.00"><span class="amt">$99</span> <span class="unit">a month (Starter)</span></td>
+<td data-label="Pricing model" class="small full">Monthly plans with usage included: Starter $99, Pro $299, Max $499 a month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">7-day trial, card required</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://origami.chat/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Origami%20pricing&amp;body=Company%3A%20Origami%0ASource%20page%3A%20https%3A//origami.chat/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="orum" data-cat="Calls and coaching" data-free="try" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/orum/">Orum</a></td>
-<td data-label="Category">Calls and coaching</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">By quote, per package and number of users; 9 seats minimum</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free trial (500 dials)</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.orum.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Orum%20pricing&amp;body=Company%3A%20Orum%0ASource%20page%3A%20https%3A//www.orum.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="outreach" data-cat="Sales engagement" data-free="none" data-price="not-public">
+<td data-label="Category" class="nolabel">Calls and coaching</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">By quote, per package and number of users; 9 seats minimum</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free trial (500 dials)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.orum.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Orum%20pricing&amp;body=Company%3A%20Orum%0ASource%20page%3A%20https%3A//www.orum.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="outreach" data-cat="Sales engagement" data-free="none" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/outreach/">Outreach</a></td>
-<td data-label="Category">Sales engagement</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">Per user by quote, no platform fee; four Amplify packages with AI credits</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.outreach.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Outreach%20pricing&amp;body=Company%3A%20Outreach%0ASource%20page%3A%20https%3A//www.outreach.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="overloop" data-cat="Sales engagement" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Sales engagement</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">Per user by quote, no platform fee; four Amplify packages with AI credits</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.outreach.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Outreach%20pricing&amp;body=Company%3A%20Outreach%0ASource%20page%3A%20https%3A//www.outreach.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="overloop" data-cat="Sales engagement" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/overloop/">Overloop</a></td>
-<td data-label="Category">Sales engagement</td>
-<td data-label="Entry price" data-sort="00000000069.00">$69 per user a month (Starter)</td>
-<td data-label="Pricing model" class="small">Per user with credits: Starter $69, Growth $99 a month, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">7-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://overloop.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Overloop%20pricing&amp;body=Company%3A%20Overloop%0ASource%20page%3A%20https%3A//overloop.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="phantombuster" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Sales engagement</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000069.00"><span class="amt">$69</span> <span class="unit">per user a month (Starter)</span></td>
+<td data-label="Pricing model" class="small full">Per user with credits: Starter $69, Growth $99 a month, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">7-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://overloop.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Overloop%20pricing&amp;body=Company%3A%20Overloop%0ASource%20page%3A%20https%3A//overloop.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="phantombuster" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/phantombuster/">PhantomBuster</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000056.00">$56 a month (Start, $672 billed annually)</td>
-<td data-label="Pricing model" class="small">Flat with unlimited users, by automation slots and run time: Start $56, Grow $128, Scale $352 a month billed annually</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://phantombuster.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20PhantomBuster%20pricing&amp;body=Company%3A%20PhantomBuster%0ASource%20page%3A%20https%3A//phantombuster.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="prospeo" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000056.00"><span class="amt">$56</span> <span class="unit">a month (Start, $672 billed annually)</span></td>
+<td data-label="Pricing model" class="small full">Flat with unlimited users, by automation slots and run time: Start $56, Grow $128, Scale $352 a month billed annually</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://phantombuster.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20PhantomBuster%20pricing&amp;body=Company%3A%20PhantomBuster%0ASource%20page%3A%20https%3A//phantombuster.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="prospeo" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/prospeo/">Prospeo</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000037.00">$37 per user a month (Starter, billed yearly; $49 monthly)</td>
-<td data-label="Pricing model" class="small">Per user with credits: Free, Starter $37, Growth $74, Pro $187 a month billed yearly</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (100 credits a month)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://prospeo.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Prospeo%20pricing&amp;body=Company%3A%20Prospeo%0ASource%20page%3A%20https%3A//prospeo.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="qualified" data-cat="Inbound and routing" data-free="none" data-price="not-public">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000037.00"><span class="amt">$37</span> <span class="unit">per user a month (Starter, billed yearly; $49 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per user with credits: Free, Starter $37, Growth $74, Pro $187 a month billed yearly</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (100 credits a month)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://prospeo.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Prospeo%20pricing&amp;body=Company%3A%20Prospeo%0ASource%20page%3A%20https%3A//prospeo.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="qualified" data-cat="Inbound and routing" data-free="none" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/qualified/">Qualified</a></td>
-<td data-label="Category">Inbound and routing</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">By quote: Premier, Enterprise, Ultimate, sized by web sessions and email contacts</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.qualified.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Qualified%20pricing&amp;body=Company%3A%20Qualified%0ASource%20page%3A%20https%3A//www.qualified.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="quickmail" data-cat="Cold email" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Inbound and routing</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">By quote: Premier, Enterprise, Ultimate, sized by web sessions and email contacts</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.qualified.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Qualified%20pricing&amp;body=Company%3A%20Qualified%0ASource%20page%3A%20https%3A//www.qualified.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="quickmail" data-cat="Cold email" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/quickmail/">QuickMail</a></td>
-<td data-label="Category">Cold email</td>
-<td data-label="Entry price" data-sort="00000000049.00">$49 a month (Starter)</td>
-<td data-label="Pricing model" class="small">Flat monthly plans by volume: Starter $49, Growth $99, Agency $299 a month</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://quickmail.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20QuickMail%20pricing&amp;body=Company%3A%20QuickMail%0ASource%20page%3A%20https%3A//quickmail.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="rb2b" data-cat="Buyer intent and website visitors" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Cold email</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000049.00"><span class="amt">$49</span> <span class="unit">a month (Starter)</span></td>
+<td data-label="Pricing model" class="small full">Flat monthly plans by volume: Starter $49, Growth $99, Agency $299 a month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://quickmail.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20QuickMail%20pricing&amp;body=Company%3A%20QuickMail%0ASource%20page%3A%20https%3A//quickmail.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="rb2b" data-cat="Buyer intent and website visitors" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/rb2b/">RB2B</a></td>
-<td data-label="Category">Buyer intent and website visitors</td>
-<td data-label="Entry price" data-sort="00000000079.00">$79 a month (Starter, 300 resolutions)</td>
-<td data-label="Pricing model" class="small">By monthly resolutions: Free, Starter $79, Pro from $149, Pro+ from $199 a month</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (150 company-level resolutions a month); 7-day Pro+ trial</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.rb2b.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20RB2B%20pricing&amp;body=Company%3A%20RB2B%0ASource%20page%3A%20https%3A//www.rb2b.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="regie.ai" data-cat="AI sales agents" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Buyer intent and website visitors</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000079.00"><span class="amt">$79</span> <span class="unit">a month (Starter, 300 resolutions)</span></td>
+<td data-label="Pricing model" class="small full">By monthly resolutions: Free, Starter $79, Pro from $149, Pro+ from $199 a month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (150 company-level resolutions a month); 7-day Pro+ trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.rb2b.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20RB2B%20pricing&amp;body=Company%3A%20RB2B%0ASource%20page%3A%20https%3A//www.rb2b.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="regie.ai" data-cat="AI sales agents" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/regie-ai/">Regie.ai</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000041.00">$41 a month (Pro, 1 person, billed annually; $49 monthly)</td>
-<td data-label="Pricing model" class="small">Credits: Free, Pro $41, Team $125 per seat a month billed annually (2 seats minimum), Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (1,000 one-time credits per person)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://regie.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Regie.ai%20pricing&amp;body=Company%3A%20Regie.ai%0ASource%20page%3A%20https%3A//regie.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="relevance ai" data-cat="Sales workflows and AI" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000041.00"><span class="amt">$41</span> <span class="unit">a month (Pro, 1 person, billed annually; $49 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Credits: Free, Pro $41, Team $125 per seat a month billed annually (2 seats minimum), Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (1,000 one-time credits per person)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://regie.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Regie.ai%20pricing&amp;body=Company%3A%20Regie.ai%0ASource%20page%3A%20https%3A//regie.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="relevance ai" data-cat="Sales workflows and AI" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/relevance-ai/">Relevance AI</a></td>
-<td data-label="Category">Sales workflows and AI</td>
-<td data-label="Entry price" data-sort="00000000019.00">$19 a month (Pro, billed annually; $29 monthly)</td>
-<td data-label="Pricing model" class="small">Actions plus vendor credits: Pro $19, Team $234 a month billed annually, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">No free plan (retired)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://relevanceai.com/docs/get-started/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Relevance%20AI%20pricing&amp;body=Company%3A%20Relevance%20AI%0ASource%20page%3A%20https%3A//relevanceai.com/docs/get-started/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="reply.io" data-cat="Sales engagement" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Sales workflows and AI</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000019.00"><span class="amt">$19</span> <span class="unit">a month (Pro, billed annually; $29 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Actions plus vendor credits: Pro $19, Team $234 a month billed annually, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">No free plan (retired)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://relevanceai.com/docs/get-started/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Relevance%20AI%20pricing&amp;body=Company%3A%20Relevance%20AI%0ASource%20page%3A%20https%3A//relevanceai.com/docs/get-started/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="reply.io" data-cat="Sales engagement" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/reply-io/">Reply.io</a></td>
-<td data-label="Category">Sales engagement</td>
-<td data-label="Entry price" data-sort="00000000049.00">$49 per user a month (Email Volume, billed annually; $59 monthly)</td>
-<td data-label="Pricing model" class="small">Per user: Email Volume $49, Multichannel $89 billed annually; Jason AI SDR from $500 a month; Christmas promo running (Email Volume $35)</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://reply.io/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Reply.io%20pricing&amp;body=Company%3A%20Reply.io%0ASource%20page%3A%20https%3A//reply.io/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="rocketreach" data-cat="Data and enrichment" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">Sales engagement</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000049.00"><span class="amt">$49</span> <span class="unit">per user a month (Email Volume, billed annually; $59 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per user: Email Volume $49, Multichannel $89 billed annually; Jason AI SDR from $500 a month; Christmas promo running (Email Volume $35)</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://reply.io/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Reply.io%20pricing&amp;body=Company%3A%20Reply.io%0ASource%20page%3A%20https%3A//reply.io/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="rocketreach" data-cat="Data and enrichment" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/rocketreach/">RocketReach</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000033.00">$33 a month (Essentials, $399 billed annually; $69 monthly)</td>
-<td data-label="Pricing model" class="small">Per user with lookups: Essentials $33, Pro $75, Ultimate $142 a month billed annually, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://rocketreach.co/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20RocketReach%20pricing&amp;body=Company%3A%20RocketReach%0ASource%20page%3A%20https%3A//rocketreach.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="salesforge" data-cat="Cold email" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000033.00"><span class="amt">$33</span> <span class="unit">a month (Essentials, $399 billed annually; $69 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per user with lookups: Essentials $33, Pro $75, Ultimate $142 a month billed annually, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://rocketreach.co/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20RocketReach%20pricing&amp;body=Company%3A%20RocketReach%0ASource%20page%3A%20https%3A//rocketreach.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="salesforge" data-cat="Cold email" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/salesforge/">Salesforge</a></td>
-<td data-label="Category">Cold email</td>
-<td data-label="Entry price" data-sort="00000000048.00">$48 a month (Pro, billed monthly)</td>
-<td data-label="Pricing model" class="small">Flat plans: Pro $48, Growth $96 a month; AI SDR Agent Frank from $499 a month; 39% annual promo running (Pro $29.20)</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.salesforge.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Salesforge%20pricing&amp;body=Company%3A%20Salesforge%0ASource%20page%3A%20https%3A//www.salesforge.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="saleshandy" data-cat="Cold email" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Cold email</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000048.00"><span class="amt">$48</span> <span class="unit">a month (Pro, billed monthly)</span></td>
+<td data-label="Pricing model" class="small full">Flat plans: Pro $48, Growth $96 a month; AI SDR Agent Frank from $499 a month; 39% annual promo running (Pro $29.20)</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.salesforge.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Salesforge%20pricing&amp;body=Company%3A%20Salesforge%0ASource%20page%3A%20https%3A//www.salesforge.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="saleshandy" data-cat="Cold email" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/saleshandy/">Saleshandy</a></td>
-<td data-label="Category">Cold email</td>
-<td data-label="Entry price" data-sort="00000000034.00">$34 a month (Starter, 1 user, billed annually; $41 monthly)</td>
-<td data-label="Pricing model" class="small">Flat plans by volume: Starter $34, Pro $76, Scale $149 a month billed annually, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">7-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.saleshandy.com/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Saleshandy%20pricing&amp;body=Company%3A%20Saleshandy%0ASource%20page%3A%20https%3A//www.saleshandy.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="salesloft" data-cat="Sales engagement" data-free="none" data-price="not-public">
+<td data-label="Category" class="nolabel">Cold email</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000034.00"><span class="amt">$34</span> <span class="unit">a month (Starter, 1 user, billed annually; $41 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Flat plans by volume: Starter $34, Pro $76, Scale $149 a month billed annually, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">7-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.saleshandy.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Saleshandy%20pricing&amp;body=Company%3A%20Saleshandy%0ASource%20page%3A%20https%3A//www.saleshandy.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="salesloft" data-cat="Sales engagement" data-free="none" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/salesloft/">Salesloft</a></td>
-<td data-label="Category">Sales engagement</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">Per user by quote: three packages plus per-seat add-ons</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.salesloft.com/plans" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Salesloft%20pricing&amp;body=Company%3A%20Salesloft%0ASource%20page%3A%20https%3A//www.salesloft.com/plans%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="salesrobot" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Sales engagement</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">Per user by quote: three packages plus per-seat add-ons</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.salesloft.com/plans" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Salesloft%20pricing&amp;body=Company%3A%20Salesloft%0ASource%20page%3A%20https%3A//www.salesloft.com/plans%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="salesrobot" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/salesrobot/">SalesRobot</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000039.00">$39 per LinkedIn account a month (Basic, billed annually; $59 monthly)</td>
-<td data-label="Pricing model" class="small">Per LinkedIn account: Basic, Advanced, Professional; separate email plans from $43 per user a month</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.salesrobot.co/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20SalesRobot%20pricing&amp;body=Company%3A%20SalesRobot%0ASource%20page%3A%20https%3A//www.salesrobot.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="seamless.ai" data-cat="Data and enrichment" data-free="try" data-price="not-public">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000039.00"><span class="amt">$39</span> <span class="unit">per LinkedIn account a month (Basic, billed annually; $59 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per LinkedIn account: Basic, Advanced, Professional; separate email plans from $43 per user a month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.salesrobot.co/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20SalesRobot%20pricing&amp;body=Company%3A%20SalesRobot%0ASource%20page%3A%20https%3A//www.salesrobot.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="seamless.ai" data-cat="Data and enrichment" data-free="try" data-price="not-public">
 <td class="name" data-label="Company"><a href="../company/seamless-ai/">Seamless.AI</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
-<td data-label="Pricing model" class="small">By quote; no prices on the pricing page</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free sign-up (terms not on the pricing page)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://seamless.ai/pricing-inquiry" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Seamless.AI%20pricing&amp;body=Company%3A%20Seamless.AI%0ASource%20page%3A%20https%3A//seamless.ai/pricing-inquiry%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="skylead" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="zz"><span class="muted">Not public (demo only)</span></td>
+<td data-label="Pricing model" class="small full">By quote; no prices on the pricing page</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free sign-up (terms not on the pricing page)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://seamless.ai/pricing-inquiry" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Seamless.AI%20pricing&amp;body=Company%3A%20Seamless.AI%0ASource%20page%3A%20https%3A//seamless.ai/pricing-inquiry%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="skylead" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/skylead/">Skylead</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000100.00">$100 per seat a month (All-in-one)</td>
-<td data-label="Pricing model" class="small">Per seat: All-in-one $100; Agency promo $999 for 25 seats or $1,999 unlimited seats a month; 2 months free on annual</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">7-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://skylead.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Skylead%20pricing&amp;body=Company%3A%20Skylead%0ASource%20page%3A%20https%3A//skylead.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="smartlead" data-cat="Cold email" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000100.00"><span class="amt">$100</span> <span class="unit">per seat a month (All-in-one)</span></td>
+<td data-label="Pricing model" class="small full">Per seat: All-in-one $100; Agency promo $999 for 25 seats or $1,999 unlimited seats a month; 2 months free on annual</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">7-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://skylead.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Skylead%20pricing&amp;body=Company%3A%20Skylead%0ASource%20page%3A%20https%3A//skylead.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="smartlead" data-cat="Cold email" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/smartlead/">Smartlead</a></td>
-<td data-label="Category">Cold email</td>
-<td data-label="Entry price" data-sort="00000000039.00">$39 a month (Base, billed monthly)</td>
-<td data-label="Pricing model" class="small">Flat plans by volume: Base $39, Pro $94, Unlimited Smart $174, Unlimited Prime $379 a month; 17% off annual</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free trial, no card (length not stated)</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.smartlead.ai/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Smartlead%20pricing&amp;body=Company%3A%20Smartlead%0ASource%20page%3A%20https%3A//www.smartlead.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="smartreach.io" data-cat="Sales engagement" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Cold email</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000039.00"><span class="amt">$39</span> <span class="unit">a month (Base, billed monthly)</span></td>
+<td data-label="Pricing model" class="small full">Flat plans by volume: Base $39, Pro $94, Unlimited Smart $174, Unlimited Prime $379 a month; 17% off annual</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free trial, no card (length not stated)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.smartlead.ai/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Smartlead%20pricing&amp;body=Company%3A%20Smartlead%0ASource%20page%3A%20https%3A//www.smartlead.ai/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="smartreach.io" data-cat="Sales engagement" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/smartreach-io/">SmartReach.io</a></td>
-<td data-label="Category">Sales engagement</td>
-<td data-label="Entry price" data-sort="00000000029.00">$29 a month (Email Outreach Basic, billed monthly)</td>
-<td data-label="Pricing model" class="small">Flat plans: Email Outreach from $29, Sales Engagement from $39 a month; up to 11% off annual</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://smartreach.io/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20SmartReach.io%20pricing&amp;body=Company%3A%20SmartReach.io%0ASource%20page%3A%20https%3A//smartreach.io/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="snov.io" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Sales engagement</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000029.00"><span class="amt">$29</span> <span class="unit">a month (Email Outreach Basic, billed monthly)</span></td>
+<td data-label="Pricing model" class="small full">Flat plans: Email Outreach from $29, Sales Engagement from $39 a month; up to 11% off annual</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://smartreach.io/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20SmartReach.io%20pricing&amp;body=Company%3A%20SmartReach.io%0ASource%20page%3A%20https%3A//smartreach.io/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="snov.io" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/snov-io/">Snov.io</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000049.00">$49 a month (Starter, billed monthly; $36.75 with the 25% annual discount)</td>
-<td data-label="Pricing model" class="small">Credits and recipients: Starter $49, Pro from $119, Ultra $799 a month; LinkedIn add-on from $69 per slot a month</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free trial plan (50 credits, renews monthly)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://snov.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Snov.io%20pricing&amp;body=Company%3A%20Snov.io%0ASource%20page%3A%20https%3A//snov.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="surfe" data-cat="Data and enrichment" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000049.00"><span class="amt">$49</span> <span class="unit">a month (Starter, billed monthly; $36.75 with the 25% annual discount)</span></td>
+<td data-label="Pricing model" class="small full">Credits and recipients: Starter $49, Pro from $119, Ultra $799 a month; LinkedIn add-on from $69 per slot a month</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free trial plan (50 credits, renews monthly)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://snov.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Snov.io%20pricing&amp;body=Company%3A%20Snov.io%0ASource%20page%3A%20https%3A//snov.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="surfe" data-cat="Data and enrichment" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/surfe/">Surfe</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000039.00">$39 per user a month (Essential, billed annually; $49 monthly)</td>
-<td data-label="Pricing model" class="small">Per user: Free, Essential $39, Pro $79 a month billed annually, Enterprise custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free plan (20 emails, 5 mobiles a month)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.surfe.com/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Surfe%20pricing&amp;body=Company%3A%20Surfe%0ASource%20page%3A%20https%3A//www.surfe.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="topo" data-cat="AI sales agents" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000039.00"><span class="amt">$39</span> <span class="unit">per user a month (Essential, billed annually; $49 monthly)</span></td>
+<td data-label="Pricing model" class="small full">Per user: Free, Essential $39, Pro $79 a month billed annually, Enterprise custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free plan (20 emails, 5 mobiles a month)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.surfe.com/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Surfe%20pricing&amp;body=Company%3A%20Surfe%0ASource%20page%3A%20https%3A//www.surfe.com/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="topo" data-cat="AI sales agents" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/topo/">Topo</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000129.00">$129 per seat a month (Team, 3 seats minimum)</td>
-<td data-label="Pricing model" class="small">Per seat with credits, billed annually per Topo&#x27;s own comparison page: Team $129, Enterprise custom (10+ seats)</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.topo.io/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Topo%20pricing&amp;body=Company%3A%20Topo%0ASource%20page%3A%20https%3A//www.topo.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="unify" data-cat="Buyer intent and website visitors" data-free="free" data-price="shown">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000129.00"><span class="amt">$129</span> <span class="unit">per seat a month (Team, 3 seats minimum)</span></td>
+<td data-label="Pricing model" class="small full">Per seat with credits, billed annually per Topo&#x27;s own comparison page: Team $129, Enterprise custom (10+ seats)</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.topo.io/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Topo%20pricing&amp;body=Company%3A%20Topo%0ASource%20page%3A%20https%3A//www.topo.io/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="unify" data-cat="Buyer intent and website visitors" data-free="free" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/unify/">Unify</a></td>
-<td data-label="Category">Buyer intent and website visitors</td>
-<td data-label="Entry price" data-sort="00000000020.00">$20 per seat a month (Base)</td>
-<td data-label="Pricing model" class="small">Per seat: Free, Base $20, Pro $60, Business custom</td>
-<td data-label="Free plan or trial" class="small" data-sort="free">Free for up to 3 seats; 14-day Pro trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.unifygtm.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Unify%20pricing&amp;body=Company%3A%20Unify%0ASource%20page%3A%20https%3A//www.unifygtm.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="usergems" data-cat="Buyer intent and website visitors" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">Buyer intent and website visitors</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000020.00"><span class="amt">$20</span> <span class="unit">per seat a month (Base)</span></td>
+<td data-label="Pricing model" class="small full">Per seat: Free, Base $20, Pro $60, Business custom</td>
+<td data-label="Free plan or trial" class="small full" data-sort="free">Free for up to 3 seats; 14-day Pro trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.unifygtm.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Unify%20pricing&amp;body=Company%3A%20Unify%0ASource%20page%3A%20https%3A//www.unifygtm.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="usergems" data-cat="Buyer intent and website visitors" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/usergems/">UserGems</a></td>
-<td data-label="Category">Buyer intent and website visitors</td>
-<td data-label="Entry price" data-sort="00000003333.33">$40,000 a year (Core), plus $3,000 implementation</td>
-<td data-label="Pricing model" class="small">Annual plans with credits: Core $40,000, Advanced $75,000, Elite $150,000 a year</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.usergems.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20UserGems%20pricing&amp;body=Company%3A%20UserGems%0ASource%20page%3A%20https%3A//www.usergems.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="valley" data-cat="AI sales agents" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">Buyer intent and website visitors</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000003333.33"><span class="amt">$40,000</span> <span class="unit">a year (Core), plus $3,000 implementation</span></td>
+<td data-label="Pricing model" class="small full">Annual plans with credits: Core $40,000, Advanced $75,000, Elite $150,000 a year</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.usergems.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20UserGems%20pricing&amp;body=Company%3A%20UserGems%0ASource%20page%3A%20https%3A//www.usergems.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="valley" data-cat="AI sales agents" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/valley/">Valley</a></td>
-<td data-label="Category">AI sales agents</td>
-<td data-label="Entry price" data-sort="00000000149.00">$149 a month (self-serve)</td>
-<td data-label="Pricing model" class="small">Flat monthly, paid upfront; done-for-you Valley Studios $1,000 a month plus $50 per interested reply</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None (7-day money-back guarantee)</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.joinvalley.co/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Valley%20pricing&amp;body=Company%3A%20Valley%0ASource%20page%3A%20https%3A//www.joinvalley.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="vector" data-cat="Buyer intent and website visitors" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">AI sales agents</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000149.00"><span class="amt">$149</span> <span class="unit">a month (self-serve)</span></td>
+<td data-label="Pricing model" class="small full">Flat monthly, paid upfront; done-for-you Valley Studios $1,000 a month plus $50 per interested reply</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None (7-day money-back guarantee)</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.joinvalley.co/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Valley%20pricing&amp;body=Company%3A%20Valley%0ASource%20page%3A%20https%3A//www.joinvalley.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="vector" data-cat="Buyer intent and website visitors" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/vector/">Vector</a></td>
-<td data-label="Category">Buyer intent and website visitors</td>
-<td data-label="Entry price" data-sort="00000003000.00">$36,000 a year (starting price)</td>
-<td data-label="Pricing model" class="small">Annual contract, unlimited seats, priced by site traffic and ad spend</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-20">2026-12-20</td>
-<td data-label="Source"><a href="https://www.vector.co/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Vector%20pricing&amp;body=Company%3A%20Vector%0ASource%20page%3A%20https%3A//www.vector.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="waalaxy" data-cat="LinkedIn automation" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Buyer intent and website visitors</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000003000.00"><span class="amt">$36,000</span> <span class="unit">a year (starting price)</span></td>
+<td data-label="Pricing model" class="small full">Annual contract, unlimited seats, priced by site traffic and ad spend</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-20">2026-12-20</td>
+<td data-label="Source" class="nolabel"><a href="https://www.vector.co/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Vector%20pricing&amp;body=Company%3A%20Vector%0ASource%20page%3A%20https%3A//www.vector.co/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="waalaxy" data-cat="LinkedIn automation" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/waalaxy/">Waalaxy</a></td>
-<td data-label="Category">LinkedIn automation</td>
-<td data-label="Entry price" data-sort="00000000019.00">$19 per user a month (Pro, billed monthly, US price)</td>
-<td data-label="Pricing model" class="small">Per user: Pro $19, Advanced $39, Business $69 a month (US prices; euro prices differ), 20% off yearly; Enterprise by quote</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.waalaxy.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Waalaxy%20pricing&amp;body=Company%3A%20Waalaxy%0ASource%20page%3A%20https%3A//www.waalaxy.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="warmly" data-cat="Buyer intent and website visitors" data-free="none" data-price="shown">
+<td data-label="Category" class="nolabel">LinkedIn automation</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000019.00"><span class="amt">$19</span> <span class="unit">per user a month (Pro, billed monthly, US price)</span></td>
+<td data-label="Pricing model" class="small full">Per user: Pro $19, Advanced $39, Business $69 a month (US prices; euro prices differ), 20% off yearly; Enterprise by quote</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.waalaxy.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Waalaxy%20pricing&amp;body=Company%3A%20Waalaxy%0ASource%20page%3A%20https%3A//www.waalaxy.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="warmly" data-cat="Buyer intent and website visitors" data-free="none" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/warmly/">Warmly</a></td>
-<td data-label="Category">Buyer intent and website visitors</td>
-<td data-label="Entry price" data-sort="00000000833.33">$10,000 a year (AI Web-Deanonymization, starting price; or $4,875 a quarter)</td>
-<td data-label="Pricing model" class="small">Priced per product: web ID from $10,000, inbound chat from $20,000, inbound autopilot from $30,000 a year</td>
-<td data-label="Free plan or trial" class="small" data-sort="none">None listed</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.warmly.ai/p/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Warmly%20pricing&amp;body=Company%3A%20Warmly%0ASource%20page%3A%20https%3A//www.warmly.ai/p/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="woodpecker" data-cat="Cold email" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Buyer intent and website visitors</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000833.33"><span class="amt">$10,000</span> <span class="unit">a year (AI Web-Deanonymization, starting price; or $4,875 a quarter)</span></td>
+<td data-label="Pricing model" class="small full">Priced per product: web ID from $10,000, inbound chat from $20,000, inbound autopilot from $30,000 a year</td>
+<td data-label="Free plan or trial" class="small full" data-sort="none">None listed</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.warmly.ai/p/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Warmly%20pricing&amp;body=Company%3A%20Warmly%0ASource%20page%3A%20https%3A//www.warmly.ai/p/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="woodpecker" data-cat="Cold email" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/woodpecker/">Woodpecker</a></td>
-<td data-label="Category">Cold email</td>
-<td data-label="Entry price" data-sort="00000000029.00">$29 a month (LinkedIn, billed monthly); email from $39</td>
-<td data-label="Pricing model" class="small">By channel and volume: LinkedIn $29, Email $39, Multichannel $68 a month, Scale custom; 40% annual promo running</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">14-day trial, no card</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://woodpecker.co/pricing/" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20Woodpecker%20pricing&amp;body=Company%3A%20Woodpecker%0ASource%20page%3A%20https%3A//woodpecker.co/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="zoominfo" data-cat="Data and enrichment" data-free="try" data-price="shown">
+<td data-label="Category" class="nolabel">Cold email</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000029.00"><span class="amt">$29</span> <span class="unit">a month (LinkedIn, billed monthly); email from $39</span></td>
+<td data-label="Pricing model" class="small full">By channel and volume: LinkedIn $29, Email $39, Multichannel $68 a month, Scale custom; 40% annual promo running</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">14-day trial, no card</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://woodpecker.co/pricing/" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20Woodpecker%20pricing&amp;body=Company%3A%20Woodpecker%0ASource%20page%3A%20https%3A//woodpecker.co/pricing/%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr><tr data-name="zoominfo" data-cat="Data and enrichment" data-free="try" data-price="shown">
 <td class="name" data-label="Company"><a href="../company/zoominfo/">ZoomInfo</a></td>
-<td data-label="Category">Data and enrichment</td>
-<td data-label="Entry price" data-sort="00000000250.00">$3,000 a year (Starter, starting price)</td>
-<td data-label="Pricing model" class="small">Annual credit packages with unlimited users: Starter from $3,000, Pro from $10,000 a year, Enterprise by quote; unmetered option</td>
-<td data-label="Free plan or trial" class="small" data-sort="try">Free trial</td>
-<td data-label="Checked" data-sort="2026-12-19">2026-12-19</td>
-<td data-label="Source"><a href="https://www.zoominfo.com/pricing" rel="nofollow noopener">Source</a></td>
-<td data-label="Wrong?"><a href="mailto:?subject=Correction%3A%20ZoomInfo%20pricing&amp;body=Company%3A%20ZoomInfo%0ASource%20page%3A%20https%3A//www.zoominfo.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr></tbody></table></div>
-<p class="muted" style="margin-top:14px">Data: <a href="../data/price_index.csv">price_index.csv</a> · Page built 2026-12-20.</p></div></main>
-<footer><div class="wrap"><p class="stamp">Prices last checked against each company's own pricing page on 2026-12-20. Every price links to its source.</p>
-<p>Prices as published by each company, checked against the company's own pricing page on the date shown. We are not affiliated with any company listed.
-<a href="../how-we-verify/">How we check prices</a> · <a href="../feed.xml">Feed</a> · <a href="https://trackcompetition.com">About trackcompetition</a></p>
-<p><a class="cta" href="https://trackcompetition.com">Get a free monthly report on your competitors' prices</a></p></div></footer>
+<td data-label="Category" class="nolabel">Data and enrichment</td>
+<td data-label="Entry price" class="full nolabel" data-sort="00000000250.00"><span class="amt">$3,000</span> <span class="unit">a year (Starter, starting price)</span></td>
+<td data-label="Pricing model" class="small full">Annual credit packages with unlimited users: Starter from $3,000, Pro from $10,000 a year, Enterprise by quote; unmetered option</td>
+<td data-label="Free plan or trial" class="small full" data-sort="try">Free trial</td>
+<td data-label="Checked" class="date" data-sort="2026-12-19">2026-12-19</td>
+<td data-label="Source" class="nolabel"><a href="https://www.zoominfo.com/pricing" rel="nofollow noopener">Source</a></td>
+<td data-label="Wrong?" class="nolabel"><a href="mailto:?subject=Correction%3A%20ZoomInfo%20pricing&amp;body=Company%3A%20ZoomInfo%0ASource%20page%3A%20https%3A//www.zoominfo.com/pricing%0AWhat%20is%20wrong%3A%0A">Report a correction</a></td></tr></tbody></table></div>
+<p class="muted small" style="margin-top:14px">Data: <a href="../data/price_index.csv">price_index.csv</a> · Page built <span class="mono">2026-12-20</span>.</p></div></main>
+<footer><div class="wrap">
+<p class="stamp">Prices last checked against each company's own pricing page on 2026-12-20. Every price links to its source.</p>
+<p>Prices as published by each company, checked against the company's own pricing page on the date shown.
+We are not affiliated with any company listed.</p>
+<div class="row"><p><a href="../how-we-verify/">How we check</a> · <a href="../pricing-index/">Price index</a> ·
+<a href="../data/price_index.csv">Download the data</a> · <a href="../feed.xml">Feed</a></p>
+<a class="btn" href="https://trackcompetition.com">Get a free report on your 5 rivals</a></div></div></footer>
 <script>
 (function(){
   var table=document.getElementById('index'); if(!table) return;
