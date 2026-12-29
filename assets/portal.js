@@ -1,7 +1,7 @@
 /* The client portal, after decryption: menu, search, filters, days left, clock, print, sign out.
    This file is public: never write a client name or a finding in it. */
 (function () {
-  var d = document, root = d.documentElement, own = /internal\.html$/.test(location.pathname) ? '_own' : '',
+  var d = document, root = d.documentElement, own = /internal\.html$/.test(location.pathname) ? '_own' : ((/\/app\/([0-9a-f]{16})\//.exec(location.pathname) || [])[1] || ''),
     KEY = 'tc_portal_key' + own, UNTIL = 'tc_portal_until' + own;        /* a second password has its own place */
   function $(id) { return d.getElementById(id); }
   function all(q, el) { return [].slice.call((el || d).querySelectorAll(q)); }
@@ -22,7 +22,7 @@
   var out = $('signout');
   if (out) out.addEventListener('click', function () {
     [window.sessionStorage, window.localStorage].forEach(function (s) { try { s.removeItem(KEY); s.removeItem(UNTIL); } catch (e) {} });
-    location.replace(own ? 'internal.html' : 'index.html');
+    location.replace(own === '_own' ? 'internal.html' : 'index.html');
   });
   var pr = $('print');
   if (pr) pr.addEventListener('click', function () { all('details').forEach(function (x) { x.open = true; }); window.print(); });
